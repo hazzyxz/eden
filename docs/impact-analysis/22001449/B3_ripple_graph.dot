@@ -1,0 +1,61 @@
+digraph Ripple {
+  rankdir=LR; nodesep=0.25; ranksep=1.1;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=9, color="#555555"];
+  label="Ripple effect of CR: block duplicate top-level organisation names\n(red = origin of change, arrow = change propagates to)";
+  labelloc=t; fontname="Helvetica"; fontsize=14;
+
+  subgraph cluster_sis { label="SIS (Level 0) - modify"; style=filled; color="#ffe0e0";
+    S1 [label="configure() org_organisation\norg.py L628-646", fillcolor="#ff9999"];
+    S2 [label="NEW org_organisation_onvalidation()\norg.py ~L883", fillcolor="#ff9999"];
+    S3 [label="org_organisation.name\norg.py L366-372", fillcolor="#ff9999"];
+    S4 [label="prep() branch flag\norg.py L7267-7288", fillcolor="#ff9999"];
+  }
+  subgraph cluster_l1 { label="Level 1"; style=filled; color="#fff3d6";
+    A [label="Import engine validate()\nimporter.py L1622-1718", fillcolor="#ffd27f"];
+    B [label="org_OrganisationDuplicate\norg.py L8390", fillcolor="#ffd27f"];
+    C [label="org_organisation_branch table\norg.py L1157", fillcolor="#ffd27f"];
+    D [label="org_organisation_onaccept\norg.py L883-898", fillcolor="#ffd27f"];
+    E [label="auth.py s3_import_prep\nL2244, L2262 (direct insert)", fillcolor="#ffd27f"];
+    F [label="auth.py s3_link_to_organisation\nL3378 (direct insert)", fillcolor="#ffd27f"];
+    G [label="org_search_ac / org_organisation_requires\norg.py L968", fillcolor="#ffd27f"];
+    H [label="unit_tests/s3db/org.py", fillcolor="#ffd27f"];
+    I [label="languages/*.py (47 files)", fillcolor="#ffd27f"];
+    J [label="settings.org.branches\ndefault/config.py L833", fillcolor="#ffd27f"];
+  }
+  subgraph cluster_l2 { label="Level 2"; style=filled; color="#e0f0ff";
+    K [label="org_branch_onaccept\norg.py L1208", fillcolor="#99ccff"];
+    L [label="org_update_root_organisation\norg.py L8324", fillcolor="#99ccff"];
+    M [label="Admin user import\ncontrollers/admin.py L384", fillcolor="#99ccff"];
+    N [label="s3_link_user (registration)\nauth.py L2995", fillcolor="#99ccff"];
+    O [label="Org dropdowns in other modules\nhrm.py, project.py, asset.py ...", fillcolor="#99ccff"];
+  }
+
+  S1 -> S2 [label="registers", style=dashed];
+  S4 -> S2 [label="call", style=dashed];
+  S2 -> S3 [label="data", style=solid];
+
+  S2 -> A [label="call", style=dashed];
+  S2 -> B [label="data / co-change", style=solid];
+  S2 -> C [label="data", style=solid];
+  S2 -> D [label="call", style=dashed];
+  S3 -> E [label="data", style=solid];
+  S3 -> F [label="data", style=solid];
+  S3 -> G [label="data", style=solid];
+  S2 -> H [label="co-change", style=dotted, color="#2a7fff"];
+  S2 -> I [label="configuration", style=dotted, color="#999999"];
+  S4 -> J [label="configuration", style=dotted, color="#999999"];
+
+  C -> K [label="call", style=dashed];
+  K -> L [label="call", style=dashed];
+  E -> M [label="call", style=dashed];
+  F -> N [label="call", style=dashed];
+  G -> O [label="call", style=dashed];
+
+  subgraph cluster_legend { label="Legend"; style=rounded; color="#999999"; fontsize=11;
+    node [shape=plaintext, style="", fontsize=10];
+    k1 [label="data dependency"]; k2 [label="call / control dependency"]; k3 [label="co-change (git history)"]; k4 [label="configuration"];
+    k1e [label=""]; k2e [label=""]; k3e [label=""]; k4e [label=""];
+    k1 -> k1e [style=solid]; k2 -> k2e [style=dashed]; k3 -> k3e [style=dotted, color="#2a7fff"]; k4 -> k4e [style=dotted, color="#999999"];
+  }
+}
