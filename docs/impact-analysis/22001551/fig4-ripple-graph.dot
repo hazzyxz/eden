@@ -1,0 +1,37 @@
+digraph ripple {
+  rankdir=LR; fontname=Helvetica; labelloc=t;
+  label="Ripple effect of CR: volunteers must be at least 16 (arrow = change ripples to; edge label = dependency type)";
+  node [shape=box, style="rounded,filled", fontname=Helvetica, fontsize=11];
+  edge [fontname=Helvetica, fontsize=9];
+
+  subgraph cluster_sis { label="SIS (modify)"; style=filled; color="#fde2e2";
+    S1 [label="S1 hrm_human_resource_onvalidation (new)\n+ register in HRModel configure\nmodules/s3db/hrm.py:932-953", fillcolor="#f8a5a5"];
+    S2 [label="S2 get_hrm_vol_min_age() (new, default 16)\nmodules/s3cfg.py (~4323)", fillcolor="#f8a5a5"];
+    S3 [label="S3 DOB calendar widgets (12+ -> 16+)\nmodules/s3db/vol.py:1446, 1647", fillcolor="#f8a5a5"];
+  }
+  subgraph cluster_l1 { label="Level 1 (retest)"; style=filled; color="#fff3cd";
+    A [label="BasicCRUD create / update\ncore/methods/crud.py:237, 886", fillcolor="#ffe08a"];
+    B [label="ImportItem.validate\ncore/resource/importer.py:1700-1718", fillcolor="#ffe08a"];
+    C [label="PersonSelector.validate / create_person\ncore/ui/selectors.py:2974-3044  (DIS: orphan row)", fillcolor="#ffe08a"];
+    D [label="pr_person.date_of_birth (person form)\ns3db/pr.py:846  DIS: modify", fillcolor="#f8a5a5", style="rounded,filled,bold"];
+    E [label="vol_volunteer_controller / vol_person_controller\ns3db/vol.py:1312, 1477", fillcolor="#ffe08a"];
+    F [label="hrm_human_resource_onaccept\ns3db/hrm.py:6347", fillcolor="#ffe08a"];
+    G [label="RLPPTM extra onvalidation\ntemplates/RLPPTM/customise/hrm.py:232", fillcolor="#ffe08a"];
+  }
+  subgraph cluster_l2 { label="Level 2 (retest)"; style=filled; color="#e2f0d9";
+    H [label="vol controller: volunteer(), person()\ncontrollers/vol.py:47-55", fillcolor="#b6d7a8"];
+    I [label="CSV volunteer import\nstatic/formats/s3csv/hrm/person.xsl:643, 764-770", fillcolor="#b6d7a8"];
+    J [label="Sync / XML import\ncore/sync/adapters/eden.py", fillcolor="#b6d7a8"];
+    K [label="Staff creation (type 1) must stay unaffected\ncontrollers/hrm.py, hrm_human_resource_controller", fillcolor="#b6d7a8"];
+  }
+  FP [label="FPIS: staff DOB widget\nhrm.py:8726 (hrm_person_controller)", fillcolor="#dddddd", style="rounded,filled,dashed"];
+
+  S2 -> S1 [label="config"]; S2 -> S3 [label="config"];
+  S1 -> A [label="call"]; S1 -> B [label="call"]; S1 -> D [label="data (reads DOB)"];
+  S1 -> F [label="call (runs only if valid)"]; S1 -> G [label="config (chained)"];
+  C -> D [label="data (writes DOB first)"]; S1 -> C [label="data"];
+  S3 -> E [label="call"];
+  A -> H [label="call"]; E -> H [label="call"]; A -> K [label="call"];
+  B -> I [label="call"]; B -> J [label="call"];
+  S3 -> FP [style=dashed, label="looks similar"];
+}
