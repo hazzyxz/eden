@@ -1424,7 +1424,18 @@ class RequestModel(DataModel):
         """
             Represent a Request
 
-            TODO document parameters
+            Args:
+                req_id: the req_req record ID
+                row: the req_req Row, if already loaded
+                     (needs the date, req_ref and site_id fields)
+                show_link: render the request as a link to the request
+                pdf: link to the PDF form of the request instead
+                     (only used with show_link)
+
+            Returns:
+                the request reference (or "site - date" if the request
+                has no reference), as a link if show_link is True
+
             TODO S3Represent
         """
 
@@ -2719,7 +2730,19 @@ $.filterOptionsS3({
     @staticmethod
     def req_quantity_represent(quantity, qtype, show_link=True):
         """
-            TODO better docstring
+            Represent a commit, transit or fulfil quantity of a request item
+
+            Args:
+                quantity: the quantity
+                qtype: which quantity it is: "commit", "transit" or "fulfil"
+                show_link: add a toggle next to the quantity, which shows
+                           the related commit, send or receive items
+                           (see static/scripts/S3/s3.supply.js)
+
+            Returns:
+                the quantity, with the toggle if show_link is True and
+                the request item quantities are not writable
+
             TODO There should be better control of this feature - currently this only works
                  with req_items which are being matched by commit / send / recv
         """
@@ -4012,10 +4035,17 @@ class CommitSkillModel(DataModel):
 def req_ref_represent(value, show_link=True, pdf=False):
     """
         Represent for the Request Reference
-        if show_link is True then it will generate a link to the record
-        if pdf is True then it will generate a link to the PDF
 
-        TODO document parameters
+        Args:
+            value: the request reference (req_req.req_ref)
+            show_link: render the reference as a link to the request
+            pdf: link to the PDF form of the request instead
+                 (only used with show_link)
+
+        Returns:
+            the reference as a link, or in bold if show_link is False
+            or the request cannot be found
+
         TODO S3Represent
     """
 
