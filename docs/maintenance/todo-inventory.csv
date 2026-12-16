@@ -1,0 +1,1541 @@
+file,line,group,kind,text
+controllers/admin.py,318,marker,@ToDo,@ToDo: Merge these with the code in s3aaa.py and use CustomForm to implement
+controllers/admin.py,361,marker,@ToDo,@ToDo: Ensure this reads existing values & creates/updates when saved
+controllers/admin.py,431,marker,@ToDo,@ToDo: Prevent multiple records for the same domain
+controllers/asset.py,206,marker,@ToDo,@ToDo: Tweak the search comment
+controllers/budget.py,6,marker,@ToDo,@ToDo: Rewrite to use Inventory for Items
+controllers/budget.py,7,marker,@ToDo,@ToDo: Rewrite to use HRM for Staff
+controllers/budget.py,8,marker,@ToDo,@ToDo: Rewrite to remove the dependency on Geraldo
+controllers/budget.py,59,marker,@ToDo,@todo: link to gis_location
+controllers/budget.py,67,marker,@ToDo,@todo: link to supply items
+controllers/budget.py,104,marker,@ToDo,@todo: link to hrm_job_title (?)
+controllers/cap.py,47,marker,TODO,TODO move this into info model
+controllers/cap.py,91,marker,TODO,TODO improve docstring
+controllers/cap.py,95,marker,TODO,"s3.filter = (FS(""scope"") == ""Public"") # TODO do this in the prep of alert()"
+controllers/cap.py,183,marker,@ToDo,@ToDo: fix JSON representation's ability to use component list_fields
+controllers/cap.py,284,marker,TODO,"TODO Action buttons should be postp, not prep"
+controllers/cap.py,307,marker,TODO,TODO explain this section
+controllers/cap.py,401,marker,TODO,"TODO move this into a separate function, probably in model"
+controllers/cap.py,493,marker,@ToDo,@ToDo: Support multiple Locations
+controllers/cap.py,755,marker,TODO,Check for prepopulate # TODO DRY this with corresponding section in template/X/info
+controllers/cap.py,841,marker,TODO,TODO: Move inside correct component context (None?)
+controllers/cap.py,991,marker,TODO,TODO why is this in postp not prep?
+controllers/cap.py,1029,marker,TODO,"- shouldn't ever be called TODO if it shouldn't be called, then why does it exist?"
+controllers/cap.py,1035,marker,TODO,TODO Explain this (using raw values?)
+controllers/cap.py,1058,marker,TODO,"TODO Explain info_prep, and why would it ever return anything falsy?"
+controllers/cap.py,1061,marker,TODO,TODO explain this
+controllers/cap.py,1074,marker,TODO,TODO explain this
+controllers/cap.py,1079,marker,TODO,TODO explain this
+controllers/cap.py,1093,marker,TODO,- should only be accessed from mobile client # TODO Should? Clients won't read comments!
+controllers/cap.py,1120,marker,TODO,"TODO what's this? (no real point with it, never called)"
+controllers/cap.py,1149,marker,@ToDo,TODO why this @ToDo?
+controllers/cap.py,1150,marker,@ToDo,@ToDo: fix JSON representation's ability to use component list_fields
+controllers/cap.py,1302,marker,TODO,Should only be accessed for defining area template # TODO Should? => filter?
+controllers/cap.py,1347,marker,TODO,TODO DRY this (alternative not override)
+controllers/cap.py,1359,marker,TODO,TODO DRY this (alternative not override)
+controllers/cap.py,1469,marker,TODO,""""""" Output json for priority field (TODO explain better) """""""
+controllers/cap.py,1472,marker,TODO,TODO move this into warning priority model
+controllers/cap.py,1479,marker,TODO,TODO Proper query? (exclude deleted records?)
+controllers/cms.py,432,marker,@ToDo,@ToDo: Convert to dataList
+controllers/cms.py,498,marker,@ToDo,@ToDo: Better Mechanism: Another field in cms_series?
+controllers/cms.py,623,marker,@ToDo,@todo: allow configuration (?)
+controllers/cms.py,673,marker,@ToDo,@ToDo: deployment_setting
+controllers/cms.py,735,marker,@ToDo,@ToDo: deployment_setting (use same one used to activate?)
+controllers/cms.py,746,marker,@ToDo,@ToDo: deployment_setting
+controllers/cms.py,753,marker,@ToDo,@ToDo: deployment_setting
+controllers/cr.py,315,marker,@ToDo,@ToDo: Create this function!
+controllers/default.py,70,marker,@ToDo,@ToDo: cache this result in session
+controllers/default.py,803,marker,@ToDo,@ToDo: Proper Widget to do this inline
+controllers/default.py,929,marker,@ToDo,@ToDo: Avoid redirect
+controllers/default.py,1048,marker,@ToDo,@ToDo: move this code to /modules/s3/s3aaa.py:login()?
+controllers/default.py,1055,marker,@ToDo,@ToDo: move this code to /modules/s3/s3aaa.py:register()?
+controllers/default.py,1230,marker,@ToDo,@ToDo: This path manipulation is very OS specific.
+controllers/deploy.py,148,marker,@ToDo,@ToDo: These should really be in customise_ in IFRC template
+controllers/deploy.py,469,marker,@ToDo,@ToDo: Generalise for alternate gateways
+controllers/deploy.py,470,marker,@ToDo,@ToDo: Port to _compose_form
+controllers/deploy.py,583,marker,@ToDo,@ToDo: restrict in postp to change this action button
+controllers/deploy.py,653,marker,@ToDo,@ToDo: Block all methods but CREATE => what next_url?
+controllers/deploy.py,688,marker,@ToDo,@ToDo: Filter to those which have been unable to be automatically
+controllers/deploy.py,690,marker,@ToDo,@ToDo: Filter to those coming into the specific account used for
+controllers/deploy.py,692,marker,@ToDo,@ToDo: Provide a mechanism (Action button?) to link a mail manually to
+controllers/deploy.py,791,marker,@ToDo,@ToDo: Allow selection of a specific Channel for Alerts
+controllers/event.py,50,marker,@ToDo,# @ToDo: Filter Locations available based on Event Locations
+controllers/event.py,54,marker,@ToDo,# @ToDo: Filter Locations available based on Event Locations
+controllers/event.py,58,marker,@ToDo,# @ToDo: Filter Locations available based on Event Locations
+controllers/event.py,245,marker,@ToDo,@ToDo: S3PoIWidget() instead to pickup the passed Lat/Lon/WKT
+controllers/gis.py,169,marker,@ToDo,@ToDo: Support Menus / Popups
+controllers/gis.py,230,marker,@ToDo,@ToDo: Generalise with feature/tablename?
+controllers/gis.py,334,marker,@ToDo,@ToDo: Hierarchical filter working on id
+controllers/gis.py,356,marker,@ToDo,@ToDo: Migrate to Field.Method
+controllers/gis.py,485,marker,@ToDo,@ToDo: Support Polygons here
+controllers/gis.py,541,marker,@ToDo,@ToDo: Style isn't taking effect since gis_feature_type isn't in the attributes
+controllers/gis.py,587,marker,TODO,ToDo: Make this recursive - want descendants not just direct children!
+controllers/gis.py,620,marker,@ToDo,@ToDo: Don't allow users to add locked Lx levels unless they are MAP_ADMIN
+controllers/gis.py,621,marker,@ToDo,@ToDo: Dynamic filtering based on selected level (taking into account strict or not)
+controllers/gis.py,682,marker,@ToDo,@ToDo: DRY with LocationSelector _locations()
+controllers/gis.py,844,marker,@ToDo,@ToDo: Translate options using gis_hierarchy_name?
+controllers/gis.py,885,marker,@ToDo,@ToDo
+controllers/gis.py,1383,marker,@ToDo,@ToDo: Make this call an API function which can then also be used by CLI scripts (like msg_channel_enable)
+controllers/gis.py,1402,marker,@ToDo,@ToDo: Make this call an API function which can then also be used by CLI scripts (like msg_channel_disable)
+controllers/gis.py,2386,marker,@ToDo,@ToDo: onaccept to write any modified data back to the attached shapefile
+controllers/gis.py,2940,marker,@ToDo,@ToDo: S3PoIWidget() instead to pickup the passed Lat/Lon/WKT
+controllers/gis.py,2977,marker,@ToDo,@ToDo: Allow multiple PoI layers
+controllers/gis.py,3128,marker,@ToDo,@ToDo: Most recent location is marked using a bigger Marker.
+controllers/gis.py,3129,marker,@ToDo,@ToDo: Move to CRUDMethod (will then use AAA etc).
+controllers/gis.py,3253,marker,@ToDo,@ToDo
+controllers/gis.py,3268,marker,@ToDo,@ToDo: if not found then calls out to 3rd party services
+controllers/gis.py,3308,marker,@ToDo,@ToDo: make this accessible by Anonymous users?
+controllers/gis.py,3315,marker,@ToDo,@ToDo: make this role-dependent
+controllers/gis.py,3350,marker,@ToDo,@ToDo: DRY with one in location()
+controllers/gis.py,3379,marker,@ToDo,@ToDo: Does map make sense if the user is updating a group?
+controllers/gis.py,3542,marker,@ToDo,@ToDo: Get working
+controllers/gis.py,3551,marker,@ToDo,@ToDo: Optimise to a single query of table
+controllers/gis.py,3608,marker,@ToDo,@ToDo: Read Projection (we generally use 900913 & no way to edit this yet)
+controllers/gis.py,3612,marker,@ToDo,@ToDo: Read Layers
+controllers/gis.py,3645,marker,@ToDo,@ToDo: Read Metadata (no way of editing this yet)
+controllers/gis.py,3665,marker,@ToDo,@ToDo: Projection (we generally use 900913 & no way to edit this yet)
+controllers/gis.py,3725,marker,@ToDo,@ToDo: Metadata (no way of editing this yet)
+controllers/gis.py,3750,marker,@ToDo,@ToDo: Projection (unlikely to change)
+controllers/gis.py,3810,marker,@ToDo,@ToDo: Metadata (no way of editing this yet)
+controllers/gis.py,3840,marker,@ToDo,"@ToDo: Set the viewport based on the Track, if one is specified"
+controllers/gis.py,3905,marker,@ToDo,@ToDo: Link to map_service_catalogue to prevent Open Proxy abuse
+controllers/gis.py,3911,marker,@ToDo,@ToDo: Better query (single query by instance_type)
+controllers/gis.py,3914,marker,@ToDo,@ToDo: Check url2/url3 for relevant instance_types
+controllers/gis.py,3985,marker,@ToDo,@ToDo?: Allow any content type from allowed hosts (any port)
+controllers/hms.py,237,marker,@ToDo,@ToDo: Create this function!
+controllers/hrm.py,168,marker,@ToDo,@ToDo: Remove this now that we have it in Events?
+controllers/inv.py,465,marker,@ToDo,@todo need to roll back commitments
+controllers/inv.py,586,marker,@ToDo,@todo need to roll back commitments
+controllers/inv.py,912,marker,@ToDo,@todo: web2py Rows.as_dict function could be extended to enable this functionality instead
+controllers/inv.py,1064,marker,@ToDo,@todo what to do if the quantity cancelled doesn't exist?
+controllers/inv.py,1110,marker,@ToDo,@todo potential problem in that the send id should be the same for all track items but is not explicitly checked
+controllers/inv.py,1127,marker,@ToDo,@ToDo: Optimise by reading these 2 in a single DB query
+controllers/inv.py,1586,marker,@ToDo,@ToDo: Create this function!
+controllers/irs.py,125,marker,@ToDo,@ToDo: The default photo not the 1st
+controllers/irs.py,134,marker,@ToDo,@ToDo: capture the size on upload & have controller resize where-required on-download
+controllers/irs.py,142,marker,@ToDo,@ToDo: Add 'Dispatch' button to send OpenGeoSMS
+controllers/med.py,429,marker,TODO,TODO extend form to allow complete data entry in-place
+controllers/member.py,111,marker,@ToDo,@ToDo: Allow Members to have a CV without enabling HRM?
+controllers/msg.py,104,marker,@ToDo,@ToDo: Replace 2 queries with Join
+controllers/msg.py,487,marker,@ToDo,@ToDo: Set message log to actioned
+controllers/msg.py,506,marker,@ToDo,@ToDo: Update to new model
+controllers/org.py,386,marker,@ToDo,@ToDo: Create this function!
+controllers/pr.py,241,marker,@ToDo,@ToDo: Document which workflow uses this?
+controllers/proc.py,11,marker,@ToDo,@ToDo: Extend to
+controllers/project.py,262,marker,@ToDo,@ToDo:
+controllers/project.py,807,marker,@ToDo,@ToDo: Why is this needed? To have no rheader?
+controllers/project.py,818,marker,@ToDo,@ToDo: This should be a deployment setting
+controllers/project.py,894,marker,@ToDo,"@ToDo: Use URL filter instead, but the Search page will have"
+controllers/project.py,948,marker,@ToDo,@ToDo: Filter
+controllers/project.py,955,marker,@ToDo,@ToDo: Filter
+controllers/req.py,78,marker,@ToDo,"@ToDo: Move this elsewhere, like s3aaa or s3db/org"
+controllers/req.py,156,marker,@ToDo,@ToDo: Need to get this done later after being opened by Types?
+controllers/req.py,274,marker,@ToDo,@ToDo: Avoid DB updates in GETs
+controllers/req.py,350,marker,@ToDo,@ToDo: Fix for Link Table
+controllers/req.py,510,marker,@ToDo,@ToDo: deployment_setting to determine which exact rule to apply?
+controllers/req.py,583,marker,TODO,"TODO do not redirect if site is not required,"
+controllers/req.py,652,marker,@ToDo,@ToDo: Make this customisable between Site/Org
+controllers/req.py,653,marker,@ToDo,@ToDo: is_affiliated() once Org is possible
+controllers/req.py,704,marker,@ToDo,"@ToDo: Assets do? (Well, a 'From Site')"
+controllers/req.py,717,marker,@ToDo,@ToDo: Non-Item requests shouldn't be bound to a Facility?
+controllers/req.py,817,marker,@ToDo,@ToDo: DRY
+controllers/req.py,948,marker,@ToDo,@ToDo: Handle icons
+controllers/req.py,970,marker,@ToDo,@ToDo: DRY
+controllers/req.py,1167,marker,@ToDo,s3.no_sspag = True # pagination won't work with 2 datatables on one page @todo: test
+controllers/req.py,1226,marker,TODO,TODO Filter out fulfilled Skills?
+controllers/req.py,1235,marker,@ToDo,@ToDo: Do this based on active gis_config/gis_hierarchy
+controllers/req.py,1472,marker,@ToDo,@ToDo: Assets do?
+controllers/req.py,1630,marker,TODO,TODO Rewrite as CRUDMethod
+controllers/req.py,1638,marker,TODO,TODO Rewrite as CRUDMethod
+controllers/req.py,1650,marker,TODO,TODO Rewrite as CRUDMethod
+controllers/supply.py,93,marker,@ToDo,@ToDo: Also prevent setting to any of the categories of which this is an ancestor
+controllers/sync.py,245,marker,TODO,TODO adapt tooltips to context
+controllers/transport.py,146,marker,@ToDo,@ToDo: Create this function!
+controllers/vol.py,391,marker,@ToDo,@ToDo: Check widget options (currently this branch is never taken)
+controllers/water.py,50,marker,@ToDo,@ToDo: The default photo not the 1st
+controllers/water.py,54,marker,@ToDo,@ToDo: capture the size on upload & have controller resize where-required on-download
+controllers/xforms.py,57,marker,@ToDo,@todo: implement
+controllers/xforms.py,74,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,125,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,141,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,156,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,225,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,244,marker,TODO,ToDo (similar to IS_IN_SET)?
+controllers/xforms.py,248,marker,TODO,ToDo
+controllers/xforms.py,318,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,335,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,348,marker,@ToDo,"@ToDo: rewrite this to go via CRUDResource for proper Auth checking, Audit."
+controllers/xforms.py,350,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,374,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,385,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,410,marker,@ToDo,"@todo: re-implement in S3XForms, deprecate"
+controllers/xforms.py,413,marker,@ToDo,@ToDo: Something better than this crude check
+controllers/xforms.py,464,marker,@ToDo,@todo: deprecate
+controllers/xforms.py,480,marker,@ToDo,@todo: deprecate
+docs/source/conf.py,9,name/text,,"If extensions (or modules to document with autodoc) are in another directory,"
+docs/source/conf.py,32,name/text,,"extensions = ['sphinx.ext.autodoc', 'sphinx.ext.napoleon']"
+languages/bs.py,793,translation,,'After clicking on the Vote button ... (#TODO [String]) Please select the one item from each pair that you prefer ove...
+languages/bs.py,5508,translation,,"'Ordered list ... (#TODO [String])': 'Uerđena lista ... (#TODO [String])',"
+languages/bs.py,8563,translation,,"'Your current ordered list ... (#TODO [String])': 'Vaša trenutna lista narudžbi ... (#TODO [String])',"
+languages/es.py,8,translation,,"""Address of an image to use for this Layer in the Legend. This allows use of a controlled static image rather than qu..."
+languages/es.py,33,translation,,"""If this setting is enabled then all deleted records are just flagged as deleted instead of being really deleted. The..."
+languages/es.py,54,translation,,"""Press the 'Delete Old' button to have all records which reference this one be repointed at the new one & then the ol..."
+languages/es.py,59,translation,,"""Select this if all specific locations need a parent at the deepest level of the location hierarchy. For example, if ..."
+languages/es.py,60,translation,,"""Select this if all specific locations need a parent location in the location hierarchy. This can assist in setting u..."
+languages/es.py,73,translation,,"""To search for a body, enter the ID tag number of the body. You may use % as wildcard. Press 'Search' without input t..."
+languages/es.py,74,translation,,"""To search for a hospital, enter any of the names or IDs of the hospital, or the organization name or acronym, separa..."
+languages/es.py,75,translation,,"""To search for a hospital, enter any part of the name or ID. You may use % as wildcard. Press 'Search' without input ..."
+languages/es.py,76,translation,,"""To search for a location, enter the name. You may use % as wildcard. Press 'Search' without input to list all locati..."
+languages/es.py,77,translation,,"""To search for a member, enter any portion of the name of the person or group. You may use % as wildcard. Press 'Sear..."
+languages/es.py,96,translation,,"""You can search by by group name, description or comments and by organization name or acronym. You may use % as wildc..."
+languages/es.py,97,translation,,"""You can search by course name, venue name or event comments. You may use % as wildcard. Press 'Search' without input..."
+languages/es.py,99,translation,,"""You can search by trainee name, course name or comments. You may use % as wildcard. Press 'Search' without input to ..."
+languages/es.py,227,translation,,"'Actionable by all targeted recipients': 'Recurribles por todos los destinatarios seleccionados',"
+languages/es.py,653,translation,,'After clicking on the Vote button ... (#TODO [String]) Please select the one item from each pair that you prefer ove...
+languages/es.py,682,translation,,"'All Inbound & Outbound Messages are stored here': 'Todos los mensajes entrantes y salientes se almacenan aquí',"
+languages/es.py,684,translation,,"'All Pledges': 'Todos los compromisos',"
+languages/es.py,686,translation,,"'All Requested Items': 'Todos los Insumos Solicitados',"
+languages/es.py,687,translation,,"'All Resources': 'Todos los recursos',"
+languages/es.py,688,translation,,'All data is able to be shared with other sites in real time.': 'Todos los datos se pueden compartir con otros sitios...
+languages/es.py,689,translation,,'All data provided by the Sahana Software Foundation from this site is licenced under a Creative Commons Attribution ...
+languages/es.py,690,translation,,"'All selected': 'Todo seleccionado',"
+languages/es.py,691,translation,,"'All': 'Todo',"
+languages/es.py,1144,translation,,'Capturing organizational information of a relief organization and all the projects they have in the region': 'La cap...
+languages/es.py,1254,translation,,'Choose a new posting based on the new evaluation and team judgement. Severe conditions affecting the whole building ...
+languages/es.py,1267,translation,,"'Clear All': 'Borrar todos',"
+languages/es.py,1334,translation,,"'Combined Method': 'Método combinado',"
+languages/es.py,1335,translation,,'Come back later. Everyone visiting this site is probably experiencing the same problem as you.': 'Vuelve más tarde. ...
+languages/es.py,1459,translation,,"'Contact Method': 'Método de Contacto',"
+languages/es.py,1991,translation,,'Delete all data of this type which the user has permission to before upload. This is designed for workflows where th...
+languages/es.py,2665,translation,,"'Export all Completed Assessment Data': 'Exportar todos los datos de Evaluación Completo',"
+languages/es.py,3073,translation,,'Here you will find all synchronization attempts made by either your machine or foreign machines for data exchange. T...
+languages/es.py,3133,translation,,'How is this person affected by the disaster? (Select all that apply)': '¿Cómo le ha afectado a esta persona el desas...
+languages/es.py,3224,translation,,'If enabled then a log is maintained of all records a user accesses. If disabled then it can still be enabled on a pe...
+languages/es.py,3225,translation,,'If enabled then a log is maintained of all records a user edits. If disabled then it can still be enabled on a per-m...
+languages/es.py,3230,translation,,"'If none are selected, then all are searched.': 'Si no hay ninguno seleccionado, entonces todo se buscan.',"
+languages/es.py,3233,translation,,'If the person counts as essential staff when evacuating all non-essential staff.': 'Si la persona se considera como ...
+languages/es.py,3440,translation,,"'It gives four options: No Sync, Newer Timestamp, Keep All, Replace All': 'Da cuatro opciones: ""no sincronizar"", ""nue..."
+languages/es.py,3626,translation,,"'List All Assets': 'Listar todos los activos',"
+languages/es.py,3627,translation,,"'List All Catalog Items': 'Lista todos los elementos del Catálogo',"
+languages/es.py,3628,translation,,"'List All Commitments': 'Listar todos los Compromisos',"
+languages/es.py,3629,translation,,"'List All Entries': 'Listar todos los registros',"
+languages/es.py,3630,translation,,"'List All Group Memberships': 'Todos los artículos Grupo de Miembros',"
+languages/es.py,3633,translation,,"'List All Received Shipments': 'Lista todos los envíos recibidos.',"
+languages/es.py,3634,translation,,"'List All Records': 'Lista todos los registros',"
+languages/es.py,3635,translation,,"'List All Reports': 'Listar todos los informes',"
+languages/es.py,3636,translation,,"'List All Requested Items': 'Lista todos los elementos solicitados',"
+languages/es.py,3638,translation,,"'List All Sent Shipments': 'Lista de Todos los Envíos Enviados',"
+languages/es.py,3639,translation,,"'List All': 'Lista Todo',"
+languages/es.py,3810,translation,,"'List all': 'Lista todo',"
+languages/es.py,4042,translation,,"'Method used': 'Método empleado',"
+languages/es.py,4043,translation,,"'Methodology': 'Metodología',"
+languages/es.py,4871,translation,,"'Please correct all errors.': 'Por favor, corrija todos los errores.',"
+languages/es.py,4889,translation,,"'Please specify any problems and obstacles with the proper handling of the disease, in detail (in numbers, where appr..."
+languages/es.py,5007,translation,,'Provide an optional sketch of the entire building or damage points. Indicate damage points.': 'Proporcione un esbozo...
+languages/es.py,5193,translation,,"'Replace All': 'Reemplazar todo',"
+languages/es.py,5684,translation,,"'See all': 'Ver todo',"
+languages/es.py,5689,translation,,"'Select All': 'Seleccionar Todos',"
+languages/es.py,6134,translation,,"'Strategic Targeting Methodology': 'Metodología de Selección Estratégica',"
+languages/es.py,6285,translation,,'System keeps track of all Volunteers working in the disaster region. It captures not only the places where they are ...
+languages/es.py,6324,translation,,"'Technical testing only, all recipients disregard': 'Solo pruebas técnicas, ignorar todos los destinatarios',"
+languages/es.py,6398,translation,,'The Shelter Registry tracks all shelters and stores basic details regarding them. It collaborates with other modules...
+languages/es.py,6451,translation,,"'The number of tiles around the visible map to download. Zero means that the 1st page loads faster, higher numbers me..."
+languages/es.py,6500,translation,,"'These are the default settings for all users. To change settings just for you, click': 'Estos son los valores por de..."
+languages/es.py,6770,translation,,"'Uncheck all': 'Desmarcar todos',"
+languages/es.py,6807,translation,,"'Unsupported method': 'Método no soportado',"
+languages/es.py,6939,translation,,"'View All Users': 'Ver todos los usuarios',"
+languages/es.py,6940,translation,,"'View All': 'Ver todos',"
+languages/es.py,7245,translation,,"'Your current ordered list ... (#TODO [String])': 'La actual lista ordenada ... (#TODO [String])',"
+languages/es.py,7274,translation,,"'all records': 'todos los registros',"
+languages/es.py,7275,translation,,"'allows a budget to be developed based on staff & equipment costs, including any admin overheads.': 'permite elaborar..."
+languages/es.py,7302,translation,,"'check all': 'revisar todo',"
+languages/es.py,7330,translation,,"'delete all checked': 'eliminar todos los marcados',"
+languages/es.py,7400,translation,,"'keeps track of all Volunteers working in the disaster region. It captures not only the places where they are active,..."
+languages/es.py,7401,translation,,'keeps track of all incoming tickets allowing them to be categorised & routed to the appropriate place for actioning....
+languages/es.py,7552,translation,,"'uncheck all': 'desmarca todo',"
+languages/it.py,957,translation,,"'Combined Method': 'Metodo combinato',"
+languages/it.py,1037,translation,,"'Contact Method': 'Metodo di Contatto',"
+languages/it.py,3230,translation,,"'Method used': 'Metodo utilizzato',"
+languages/it.py,3619,translation,,"'No contact method found': 'Nessun metodo di contatto trovato',"
+languages/it.py,5605,translation,,"'Unsupported method': 'Metodo non supportato',"
+languages/it.py,5611,translation,,"'Update Method': 'Aggiorna il metodo',"
+languages/pt-br.py,28,translation,,"""Select this if all specific locations need a parent at the deepest level of the location hierarchy. For example, if ..."
+languages/pt-br.py,29,translation,,"""Select this if all specific locations need a parent location in the location hierarchy. This can assist in setting u..."
+languages/pt-br.py,35,translation,,"""To search for a body, enter the ID tag number of the body. You may use % as wildcard. Press 'Search' without input t..."
+languages/pt-br.py,36,translation,,"""To search for a hospital, enter any of the names or IDs of the hospital, or the organization name or acronym, separa..."
+languages/pt-br.py,37,translation,,"""To search for a hospital, enter any of the names or IDs of the hospital, separated by spaces. You may use % as wildc..."
+languages/pt-br.py,38,translation,,"""To search for a location, enter the name. You may use % as wildcard. Press 'Search' without input to list all locati..."
+languages/pt-br.py,84,translation,,"'ANY': 'TODOS',"
+languages/pt-br.py,102,translation,,"'Actionable by all targeted recipients': 'Acionáveis por todos os destinatários de destino',"
+languages/pt-br.py,330,translation,,"'All Resources': 'Todos os recursos',"
+languages/pt-br.py,331,translation,,'All data provided by the Sahana Software Foundation from this site is licenced under a Creative Commons Attribution ...
+languages/pt-br.py,564,translation,,'Capturing organizational information of a relief organization and all the projects they have in the region': 'Captur...
+languages/pt-br.py,640,translation,,'Choose a new posting based on the new evaluation and team judgement. Severe conditions affecting the whole building ...
+languages/pt-br.py,681,translation,,"'Combined Method': 'Método Combinado',"
+languages/pt-br.py,682,translation,,'Come back later. Everyone visiting this site is probably experiencing the same problem as you.': 'Volte mais tarde. ...
+languages/pt-br.py,747,translation,,"'Contact Method': 'Método de Contato',"
+languages/pt-br.py,1429,translation,,"'Find All Matches': 'Localizar todos os equivalentes',"
+languages/pt-br.py,1630,translation,,'How is this person affected by the disaster? (Select all that apply)': 'Como esta pessoa é afetada pelo desastre? (s...
+languages/pt-br.py,1689,translation,,"'If none are selected, then all are searched.': 'Se nenhuma for selecionada, então todos são procurados.',"
+languages/pt-br.py,1931,translation,,"'List All Assets': 'Lista todos os ativos',"
+languages/pt-br.py,1932,translation,,"'List All Catalog Items': 'Lista todos os Itens Do Catálogo',"
+languages/pt-br.py,1933,translation,,"'List All Commitments': 'Lista todos os compromissos',"
+languages/pt-br.py,1935,translation,,"'List All Item Categories': 'Lista todos os itens Categorias',"
+languages/pt-br.py,1938,translation,,"'List All Records': 'Lista todos os registros',"
+languages/pt-br.py,1939,translation,,"'List All Reports': 'Listar todos os Relatórios',"
+languages/pt-br.py,1940,translation,,"'List All Requested Items': 'Lista Todos Os itens solicitados',"
+languages/pt-br.py,1941,translation,,"'List All Requests': 'Lista Todos Os Pedidos',"
+languages/pt-br.py,1942,translation,,"'List All Sent Shipments': 'Listar todos os embarques enviados',"
+languages/pt-br.py,2232,translation,,"'Method used': 'Método utilizado',"
+languages/pt-br.py,2786,translation,,"'Please correct all errors.': 'Por favor corrija todos os erros.',"
+languages/pt-br.py,2885,translation,,'Provide an optional sketch of the entire building or damage points. Indicate damage points.': 'Fornecer um retrato o...
+languages/pt-br.py,3705,translation,,"'Technical testing only, all recipients disregard': 'Apenas teste técnico, todos os recipientes ignorem',"
+languages/pt-br.py,3742,translation,,'The Organization Registry keeps track of all the relief organizations working in the area.': 'O registro Da Organiza...
+languages/pt-br.py,3749,translation,,'The Shelter Registry tracks all shelters and stores basic details regarding them. It collaborates with other modules...
+languages/pt-br.py,3947,translation,,"'Unsupported method': 'Método não Suportado',"
+languages/pt-br.py,4010,translation,,"'View All': 'Visualizar todos',"
+languages/pt-br.py,4139,translation,,"'all records': 'todos os registros',"
+languages/pt-br.py,4163,translation,,"'delete all checked': 'excluir todos marcados',"
+languages/pt-br.py,4199,translation,,'keeps track of all incoming tickets allowing them to be categorised & routed to the appropriate place for actioning....
+languages/pt.py,24,translation,,"""To search for a hospital, enter any of the names or IDs of the hospital, separated by spaces. You may use % as wildc..."
+languages/pt.py,74,translation,,"'Actionable by all targeted recipients': 'Accionável por todos os destinatários alvo',"
+languages/pt.py,246,translation,,"'All Resources': 'todos os recursos',"
+languages/pt.py,247,translation,,'All data provided by the Sahana Software Foundation from this site is licenced under a Creative Commons Attribution ...
+languages/pt.py,248,translation,,"'All': 'Todos',"
+languages/pt.py,426,translation,,'Capturing organizational information of a relief organization and all the projects they have in the region': 'Captur...
+languages/pt.py,469,translation,,'Choose a new posting based on the new evaluation and team judgement. Severe conditions affecting the whole building ...
+languages/pt.py,499,translation,,"'Combined Method': 'Método Combinado',"
+languages/pt.py,500,translation,,'Come back later. Everyone visiting this site is probably experiencing the same problem as you.': 'Por favor tente ma...
+languages/pt.py,547,translation,,"'Contact Method': 'Método de Contacto',"
+languages/pt.py,1274,translation,,"'If none are selected, then all are searched.': 'Se nenhum é seleccionado, então todos são procurados.',"
+languages/pt.py,1479,translation,,"'List All Memberships': 'Listar todos os Membros',"
+languages/pt.py,1480,translation,,"'List All Reports': 'listar todos os Relatórios',"
+languages/pt.py,1697,translation,,"'Method used': 'Método utilizado',"
+languages/pt.py,2551,translation,,"'Select all that apply': 'Seleccionar todos os que se aplicam',"
+languages/pt.py,2826,translation,,"'Technical testing only, all recipients disregard': 'Somente Teste Técnico, todos os destinatários devem ignorar',"
+languages/pt.py,2858,translation,,'The Shelter Registry tracks all shelters and stores basic details regarding them. It collaborates with other modules...
+languages/pt.py,2881,translation,,"'The post variable containing the phone number': 'A variável do método post contendo o número de telefone',"
+languages/pt.py,3012,translation,,"'Unsupported method': 'Método não suportado',"
+languages/pt.py,3180,translation,,"'delete all checked': 'Apagar todos os verificados',"
+languages/pt.py,3216,translation,,'keeps track of all incoming tickets allowing them to be categorised & routed to the appropriate place for actioning....
+languages/sq.py,3440,translation,,"'Methodology': 'Metodologji',"
+models/00_tables.py,62,marker,@ToDo,@ToDo: Consider moving these pseudo FKs into link tables with real FKs
+models/00_tables.py,75,marker,@ToDo,@ToDo: Consider moving these pseudo FKs into link tables with real FKs
+models/00_utils.py,105,marker,@ToDo,@todo: replace by current.menu.override
+models/tasks.py,3,marker,@ToDo,@ToDo: Rewrite a lot of these to use s3db_task or settings_task instead of
+modules/core/aaa/auth.py,162,marker,@ToDo,@ToDo Move these to deployment_settings
+modules/core/aaa/auth.py,242,marker,@ToDo,"org_facility = T(""Facility""), # @ToDo: Use deployment setting for label"
+modules/core/aaa/auth.py,720,marker,@ToDo,@ToDo: an equivalent email_domains for other email providers
+modules/core/aaa/auth.py,1209,marker,@ToDo,@ToDo: Per-User settings
+modules/core/aaa/auth.py,1219,marker,@ToDo,@ToDo: Filter to just Sites & Home Addresses?
+modules/core/aaa/auth.py,1558,marker,@ToDo,@ToDo: Replace with Consent Tracking
+modules/core/aaa/auth.py,1639,marker,@ToDo,@ToDo: Deployment Setting?
+modules/core/aaa/auth.py,2117,marker,@ToDo,@ToDo: Filter org groups to just those belonging to the Org Admin's Org
+modules/core/aaa/auth.py,2118,marker,@ToDo,@ToDo: Dynamically filter groups to just those that the selected Org is a member of
+modules/core/aaa/auth.py,2248,marker,@ToDo,@ToDo: Call onaccept?
+modules/core/aaa/auth.py,2265,marker,@ToDo,@ToDo: Call onaccept?
+modules/core/aaa/auth.py,2661,marker,@ToDo,@ToDo: DEBUG!!!
+modules/core/aaa/auth.py,2811,marker,@ToDo,@ToDo: Allow custom Message construction
+modules/core/aaa/auth.py,3168,marker,@ToDo,@ToDo: Also update home phone? profile image? Groups?
+modules/core/aaa/auth.py,3365,marker,@ToDo,@ToDo: Is it correct to override the organisation entered by the user?
+modules/core/aaa/auth.py,3672,marker,TODO,TODO Support multiple approvers per Org - via Org Admin (or specific Role?)
+modules/core/aaa/auth.py,4967,marker,TODO,"TODO support group UIDs (e.g. ""ADMIN"" instead of 1)"
+modules/core/aaa/auth.py,5736,marker,@ToDo,@ToDo: Restore Realms and add a role/functionality support for Master Data
+modules/core/controller.py,208,marker,@ToDo,@ToDo: deployment_setting to allow Filtering out from
+modules/core/controller.py,960,marker,TODO,TODO update for link table support
+modules/core/formats/card.py,100,marker,FIXME,FIXME is this the correct handling of a dependency failure?
+modules/core/formats/card.py,439,marker,TODO,to add a parameter to account for this horizontal shift (TODO)
+modules/core/formats/pdf.py,619,marker,@ToDo,@todo set these page templates up
+modules/core/formats/pdf.py,901,marker,@ToDo,@todo: support bulleted lists and tables in represents
+modules/core/formats/pdf.py,1115,marker,@ToDo,@todo: support bulleted lists and tables in represents
+modules/core/formats/pdf.py,1191,marker,FIXME,FIXME will not work with RTL-biDiText or any non-text
+modules/core/formats/pdf.py,1629,marker,FIXME,FIXME replace end_col with -1
+modules/core/formats/pdf.py,1864,marker,@ToDo,@ToDo: Allow use of subfolders!
+modules/core/formats/pdf.py,2108,marker,@ToDo,@ToDo: Centre the text across the rows
+modules/core/formats/shp.py,171,marker,@ToDo,@ToDo: migrate to GDAL Python bindings
+modules/core/formats/shp.py,186,marker,@ToDo,@ToDo: Check that the data exists before writing out file
+modules/core/formats/shp.py,247,marker,TODO,TODO Handle encodings within Shapefiles other than UTF-8
+modules/core/formats/shp.py,250,marker,@ToDo,@ToDo: Complete this!
+modules/core/formats/shp.py,269,marker,@ToDo,@ToDo: Check how this would happen
+modules/core/formats/shp.py,279,marker,@ToDo,@ToDo: Bail gracefully
+modules/core/formats/shp.py,303,marker,@ToDo,@ToDo: Don't assume UTF-8
+modules/core/formats/shp.py,311,marker,@ToDo,@ToDo: Convert using XSLT
+modules/core/formats/svg.py,110,marker,@ToDo,@ToDo: PostGIS can extract SVG from DB (like GeoJSON)
+modules/core/formats/svg.py,127,marker,@ToDo,@ToDo: Support multiple records
+modules/core/formats/svg.py,166,marker,@ToDo,@ToDo: Allow customisation of height/width
+modules/core/formats/svg.py,210,marker,@ToDo,@ToDo:
+modules/core/formats/svg.py,226,marker,@ToDo,@ToDo: Anti-Aliased Rounded Corners
+modules/core/formats/svg.py,227,marker,@ToDo,@ToDo: Make optional
+modules/core/formats/svg.py,232,marker,@ToDo,@ToDo: Allow customisation of options
+modules/core/formats/svg.py,237,marker,@ToDo,@ToDo: Add Attributes from list_fields
+modules/core/formats/xls.py,751,marker,@ToDo,@todo: merge+DRY with XLSWriter?
+modules/core/formats/xls.py,752,marker,@ToDo,@todo: support multiple layers (=write multiple sheets)
+modules/core/formats/xls.py,753,marker,@ToDo,@todo: handle huge pivot tables (=exceeding XLS rows/cols limits)
+modules/core/formats/xlsx.py,551,marker,TODO,TODO Support multiple layers (=write multiple sheets)
+modules/core/formats/xml.py,78,marker,@ToDo,@todo: export the realm entity
+modules/core/formats/xml.py,397,marker,@ToDo,"@ToDo: This should be done based on the features, not just the config"
+modules/core/formats/xml.py,624,marker,TODO,TODO Support multiple locations per master resource (e.g. event_event.location)
+modules/core/formats/xml.py,673,marker,@ToDo,@ToDo: KML/GPX/GeoRSS Polygons (or we should also do these outside XSLT)
+modules/core/formats/xml.py,791,marker,@ToDo,@ToDo: KML/GPX/GeoRSS Polygons (or we should also do these outside XSLT)
+modules/core/formats/xml.py,827,marker,@ToDo,@ToDo: Support records with multiple locations
+modules/core/formats/xml.py,897,marker,@ToDo,@ToDo: Support records with multiple locations
+modules/core/formats/xml.py,904,marker,@ToDo,@ToDo: KML/GPX/GeoRSS Polygons (or we should also do these outside XSLT)
+modules/core/formats/xml.py,2065,marker,@ToDo,@ToDo: Don't assume this i18n formatting...
+modules/core/formats/xml.py,2743,marker,TODO,TODO add a character encoding parameter to skip the guessing
+modules/core/gis/base.py,247,marker,TODO,TODO Pass error messages to Result & have JavaScript listen for these
+modules/core/gis/base.py,264,marker,@ToDo,@ToDo: Handle errors
+modules/core/gis/base.py,296,marker,@ToDo,@ToDo Parse detail
+modules/core/gis/base.py,580,marker,@ToDo,@ToDo: Iterate through the results to see if just 1 is within the right bounds
+modules/core/gis/base.py,800,marker,TODO,TODO Support Polygons (separate function?)
+modules/core/gis/base.py,817,marker,@ToDo,@ToDo: Optimised Geospatial routines rather than this crude hack
+modules/core/gis/base.py,1000,marker,TODO,TODO Support Polygons (separate function?)
+modules/core/gis/base.py,1107,name/text,,http://eden.sahanafoundation.org/wiki/HaitiGISToDo#HierarchicalTrees
+modules/core/gis/base.py,1369,marker,@ToDo,@ToDo: Merge configs for Event
+modules/core/gis/base.py,1519,marker,@ToDo,@ToDo: Sort orgs from the hierarchy?
+modules/core/gis/base.py,1601,marker,@ToDo,@ToDo: Config() class
+modules/core/gis/base.py,1624,marker,@ToDo,@ToDo: Do a search of parents to allow this
+modules/core/gis/base.py,1719,marker,@ToDo,@ToDo: Check for an active gis_config region?
+modules/core/gis/base.py,1877,marker,@ToDo,@ToDo: Optimise to not use try/except
+modules/core/gis/base.py,1885,marker,@ToDo,@ToDo: Avoid try/except here!
+modules/core/gis/base.py,1957,marker,@ToDo,@ToDo: Optimise to not use try/except
+modules/core/gis/base.py,1998,marker,@ToDo,except: # @ToDo: need specific exception
+modules/core/gis/base.py,2016,marker,@ToDo,@ToDo: Add any special cases to be able to find the linked location
+modules/core/gis/base.py,2023,marker,@ToDo,@ToDo: Check AAA (do this as a resource filter?)
+modules/core/gis/base.py,2031,marker,@ToDo,@ToDo: provide option to use PostGIS/Spatialite
+modules/core/gis/base.py,2185,marker,@ToDo,@ToDo: Support optional Category (make this a generic filter?)
+modules/core/gis/base.py,2201,marker,@ToDo,@ToDo: Look at more optimal queries for just those fields we need
+modules/core/gis/base.py,2210,marker,@ToDo,@ToDo: Export Rows?
+modules/core/gis/base.py,2215,marker,@ToDo,@ToDo: Optional support for Polygons
+modules/core/gis/base.py,2260,marker,@ToDo,@ToDo: Support optional Category (make this a generic filter?)
+modules/core/gis/base.py,2375,marker,@ToDo,@ToDo: Support multiple locations for a single resource
+modules/core/gis/base.py,2545,marker,@ToDo,@ToDo: Bulk lookup of LatLons for S3XML.latlon()
+modules/core/gis/base.py,2566,marker,@ToDo,@ToDo: Deprecate
+modules/core/gis/base.py,2582,marker,@ToDo,"ftable.popup_fields,  # @ToDo: Deprecate"
+modules/core/gis/base.py,2583,marker,@ToDo,"ftable.style_default, # @ToDo: Rename as no longer really 'style'"
+modules/core/gis/base.py,2611,marker,@ToDo,@ToDo: Consider parsing these from style.popup_format instead
+modules/core/gis/base.py,2689,marker,@ToDo,(@ToDo: Add a JS i18n formatter for the tooltips)
+modules/core/gis/base.py,2694,marker,@ToDo,(@ToDo: Add a JS i18n formatter for the tooltips)
+modules/core/gis/base.py,2817,marker,@ToDo,@ToDo: Proper system rather than this hack_which_works_for_current_usecase
+modules/core/gis/base.py,2835,marker,@ToDo,@ToDo:
+modules/core/gis/base.py,2843,marker,@ToDo,"@ToDo: Support Polygons in KML, GPX & GeoRSS"
+modules/core/gis/base.py,2856,marker,@ToDo,@ToDo: Support records with multiple locations
+modules/core/gis/base.py,2990,marker,@ToDo,@ToDo: allow selection of map_id
+modules/core/gis/base.py,3078,marker,@ToDo,@ToDo: Can we use StringIO instead of cluttering filesystem?
+modules/core/gis/base.py,3079,marker,@ToDo,@ToDo: Allow option of PDF (as well as JPG)
+modules/core/gis/base.py,3142,marker,@ToDo,@ToDo: Vary simplification level & precision by Zoom level
+modules/core/gis/base.py,3212,marker,@ToDo,@ToDo: Vary precision by Lx
+modules/core/gis/base.py,3224,marker,@ToDo,@ToDo: How to get the tolerance to vary by level?
+modules/core/gis/base.py,4017,marker,TODO,TODO rewrite for Py3
+modules/core/gis/base.py,4022,marker,TODO,TODO rewrite for Py3
+modules/core/gis/base.py,4313,marker,@ToDo,@ToDo: Check now that we're doing by level
+modules/core/gis/base.py,4337,marker,TODO,TODO Complete this
+modules/core/gis/base.py,4446,marker,FIXME,FIXME
+modules/core/gis/base.py,4464,marker,FIXME,FIXME
+modules/core/gis/base.py,4584,marker,@ToDo,@ToDo make more extensible still
+modules/core/gis/base.py,4675,marker,@ToDo,@ToDo provide option to use PostGIS/Spatialite
+modules/core/gis/base.py,6100,marker,@ToDo,@ToDo: provide an option to use PostGIS/Spatialite
+modules/core/gis/base.py,6133,marker,@ToDo,@todo: provide an option to use PostGIS/Spatialite
+modules/core/gis/base.py,6147,marker,@ToDo,@ToDo: provide an option to use PostGIS/Spatialite
+modules/core/gis/base.py,6462,marker,TODO,TODO Also add MGRS Search support: http://gxp.opengeo.org/master/examples/mgrs.html
+modules/core/gis/context.py,73,marker,TODO,"""lang"": ""en"", # TODO use session language?"
+modules/core/gis/context.py,209,marker,TODO,TODO prevent duplication?
+modules/core/gis/layers.py,469,marker,@ToDo,@ToDo: Option to force all filters via POST?
+modules/core/gis/layers.py,516,marker,@ToDo,@ToDo: Deprecate
+modules/core/gis/layers.py,629,marker,@ToDo,@ToDo: Call directly without going via HTTP
+modules/core/gis/layers.py,630,marker,@ToDo,@ToDo: Make this async by using S3Task (also use this for the refresh time)
+modules/core/gis/layers.py,645,marker,@ToDo,@ToDo: Need to commit to not have DB locked with SQLite?
+modules/core/gis/layers.py,717,marker,@ToDo,@ToDo: Warning?
+modules/core/gis/layers.py,874,marker,@ToDo,@ToDo: Should we move this folder to static to speed up access to cached content?
+modules/core/gis/layers.py,892,marker,@ToDo,@ToDo: Migrate to gis_cache
+modules/core/gis/layers.py,977,marker,@ToDo,@ToDo: Provide a catalogue of standard layers which are fully-defined
+modules/core/gis/maps.py,55,marker,TODO,TODO make overridable
+modules/core/gis/maps.py,65,marker,TODO,TODO handle missing config.ids
+modules/core/gis/maps.py,110,marker,TODO,TODO Add the SITE_DEFAULT base layer
+modules/core/gis/maps.py,183,marker,TODO,TODO which fields? (don't need meta-fields except id/uuid/layer_id/modified_on)
+modules/core/gis/maps.py,231,marker,TODO,TODO implement
+modules/core/gis/maps.py,254,marker,TODO,TODO defaults
+modules/core/gis/maps.py,278,marker,TODO,TODO handle missing layer_id
+modules/core/gis/maps.py,296,marker,TODO,TODO implement
+modules/core/gis/marker.py,37,marker,TODO,TODO Support Markers in Themes
+modules/core/gis/style.py,55,marker,@ToDo,@ToDo: if-required
+modules/core/gis/style.py,68,marker,@ToDo,@ToDo: if record_id:
+modules/core/gis/widgets.py,295,marker,@ToDo,@ToDo: show_map() opts with fallback to settings
+modules/core/gis/widgets.py,368,marker,@ToDo,@ToDo: Provide explicit option to support multiple maps in a page with different options
+modules/core/gis/widgets.py,404,marker,@ToDo,@ToDo: Use internal Printing or External Service
+modules/core/gis/widgets.py,430,marker,@ToDo,@ToDo: Provide explicit option to support multiple maps in a page with different options
+modules/core/gis/widgets.py,533,marker,@ToDo,@ToDo: Provide explicit option to support multiple maps in a page with different options
+modules/core/gis/widgets.py,592,marker,@ToDo,@ToDo: Action this again (e.g. for DRRPP)
+modules/core/gis/widgets.py,647,marker,@ToDo,@ToDo: Need to fix this?: make the style lookup a different call
+modules/core/gis/widgets.py,753,marker,@ToDo,@ToDo: Provide explicit option to support multiple maps in a page
+modules/core/gis/widgets.py,769,marker,@ToDo,@ToDo: Get these working with new loader
+modules/core/gis/widgets.py,801,marker,@ToDo,@ToDo: Do this conditionally on whether Ext UI is used
+modules/core/gis/widgets.py,920,marker,@ToDo,@ToDo: Move this to Theme
+modules/core/gis/widgets.py,1076,marker,@ToDo,@ToDo: Action this again (e.g. for DRRPP)
+modules/core/gis/widgets.py,1132,marker,@ToDo,@ToDo: Need to fix this?: make the style lookup a different call
+modules/core/gis/widgets.py,1305,marker,@ToDo,@todo: obsolete?
+modules/core/gis/widgets.py,1348,marker,@ToDo,@ToDo: A deployment with many Anonymous Feature Queries being
+modules/core/gis/widgets.py,1367,marker,@ToDo,@ToDo: Maintenance Script to clean out old entries (> 24 hours?)
+modules/core/gis/widgets.py,1434,marker,@ToDo,@ToDo: Single option as Marker.as_json_dict()
+modules/core/gis/widgets.py,1500,marker,@ToDo,@ToDo: Need to fix this?: make the style lookup a different call
+modules/core/gis/widgets.py,1514,marker,@ToDo,@ToDo: Deprecate Legacy
+modules/core/gis/widgets.py,1516,marker,@ToDo,@ToDo: Deprecate Legacy
+modules/core/gis/widgets.py,1527,marker,@ToDo,@ToDo: If-required
+modules/core/gis/widgets.py,1635,marker,@ToDo,@ToDo: Use Context
+modules/core/methods/account.py,47,marker,TODO,TODO consider to redirect to the record
+modules/core/methods/account.py,61,marker,TODO,TODO refactor as strict POST
+modules/core/methods/checkpoint.py,51,marker,TODO,TODO modify to show instructions per event class
+modules/core/methods/checkpoint.py,52,marker,TODO,TODO extend with option to restrict event types per flag
+modules/core/methods/checkpoint.py,198,marker,TODO,TODO Additional form data
+modules/core/methods/checkpoint.py,322,marker,TODO,"""b"": profile picture URL,  # TODO Change into i(mage)"
+modules/core/methods/checkpoint.py,326,marker,TODO,"""d"": action details,       # TODO proper explanation"
+modules/core/methods/checkpoint.py,327,marker,TODO,"""i"": blocked events        # TODO Change into ""r"" (=rules)"
+modules/core/methods/checkpoint.py,403,marker,TODO,TODO show as advice
+modules/core/methods/checkpoint.py,404,marker,TODO,TODO disable action
+modules/core/methods/checkpoint.py,452,marker,TODO,"TODO format as r: {event_code: {m: message, e: earliest}}"
+modules/core/methods/checkpoint.py,520,marker,TODO,TODO Error: person not found
+modules/core/methods/checkpoint.py,525,marker,TODO,TODO Check event type not blocked for that person
+modules/core/methods/checkpoint.py,771,marker,TODO,TODO deprecate?
+modules/core/methods/cico.py,142,marker,@ToDo,# @ToDo: Convert from string
+modules/core/methods/cico.py,154,marker,@ToDo,@ToDo: JSON representation for check-in from mobile devices
+modules/core/methods/cico.py,222,marker,@ToDo,# @ToDo: Convert from string
+modules/core/methods/cico.py,234,marker,@ToDo,@ToDo: JSON representation for check-out from mobile devices
+modules/core/methods/crud.py,1061,marker,TODO,TODO update for link table components
+modules/core/methods/crud.py,1099,marker,@ToDo,@todo: sorting not working yet
+modules/core/methods/crud.py,1146,marker,@ToDo,@todo: propagate the original error
+modules/core/methods/crud.py,1585,marker,@ToDo,@todo: need a better algorithm to determine total_rows
+modules/core/methods/distribution.py,297,marker,TODO,"""b"": profile picture URL,  # TODO Change into i(mage)"
+modules/core/methods/dseries.py,43,marker,TODO,TODO docstring
+modules/core/methods/dseries.py,96,marker,TODO,TODO docstring
+modules/core/methods/dseries.py,107,marker,TODO,TODO docstring
+modules/core/methods/dseries.py,120,marker,TODO,TODO docstring
+modules/core/methods/dseries.py,126,marker,TODO,TODO docstring
+modules/core/methods/gendoc.py,152,marker,TODO,TODO move into method
+modules/core/methods/gendoc.py,223,marker,TODO,TODO Currently not supported for any table other than pr_person
+modules/core/methods/grouped.py,50,marker,@ToDo,@todo: widget method
+modules/core/methods/grouped.py,1476,marker,@ToDo,@todo: call represent for totals
+modules/core/methods/hcrud.py,203,marker,@ToDo,@todo: include CRUD permissions?
+modules/core/methods/hcrud.py,239,marker,@ToDo,@todo: apply all resource filters?
+modules/core/methods/mapview.py,206,marker,@ToDo,@ToDo: Support maps with multiple layers (Dashboards)
+modules/core/methods/merge.py,361,marker,@ToDo,@ToDo: Move to CSS
+modules/core/methods/merge.py,632,marker,@ToDo,@todo: Having the link to the merged record in the confirmation
+modules/core/methods/mobile.py,184,marker,@ToDo,@todo: make c+f configurable?
+modules/core/methods/mobile.py,411,marker,@ToDo,@todo: add instance types if limited in validator
+modules/core/methods/mobile.py,461,marker,@ToDo,@todo: add tooltip to description
+modules/core/methods/mobile.py,463,marker,@ToDo,@todo: if field.represent is a base-class S3Represent
+modules/core/methods/mobile.py,545,marker,@ToDo,@todo: add other types (may require special option key encoding)
+modules/core/methods/mobile.py,598,marker,@ToDo,@todo: implement this
+modules/core/methods/organizer.py,269,marker,TODO,TODO:
+modules/core/methods/organizer.py,276,marker,TODO,TODO correct documentation!
+modules/core/methods/organizer.py,459,marker,TODO,TODO support fields in subtables
+modules/core/methods/organizer.py,465,marker,TODO,TODO support fields in subtables
+modules/core/methods/pois.py,373,marker,@ToDo,"cmd = [""/home/osm/osmosis/bin/osmosis"", # @ToDo: deployment_setting"
+modules/core/methods/presence.py,109,marker,TODO,# TODO offer self-registration at this site
+modules/core/methods/presence.py,116,marker,TODO,TODO offer self-registration at a site of this type
+modules/core/methods/presence.py,847,marker,TODO,TODO deprecate since redundant?
+modules/core/methods/profile.py,51,marker,TODO,TODO Make more configurable:
+modules/core/methods/profile.py,54,marker,TODO,TODO unify datalist and datatable methods with the superclass
+modules/core/methods/profile.py,56,marker,TODO,TODO allow as default handler for interactive single-record-no-method
+modules/core/methods/profile.py,132,marker,@ToDo,@ToDo: Check permissions to the Resource & do
+modules/core/methods/profile.py,146,marker,@ToDo,@ToDo: Check permissions to the Resource & do
+modules/core/methods/profile.py,309,marker,@ToDo,@ToDo:
+modules/core/methods/profile.py,334,marker,TODO,TODO Configurable to use either Disqus or internal Comments
+modules/core/methods/profile.py,348,marker,@ToDo,"comments = ""@ToDo"""
+modules/core/methods/profile.py,574,marker,TODO,TODO fix export formats
+modules/core/methods/profile.py,587,marker,@ToDo,@ToDo: Set the parent so that the fkey gets removed from the list_fields
+modules/core/methods/profile.py,677,marker,@ToDo,@todo: fix base URL (make configurable?) to fix export options
+modules/core/methods/profile.py,927,marker,@ToDo,@ToDo: Check permission to access layer (both controller/function & also within Map Config)
+modules/core/methods/profile.py,1304,marker,@ToDo,@ToDo: Special check for creating resources on Organisation profile
+modules/core/methods/report.py,120,marker,@ToDo,@todo: make configurable:
+modules/core/methods/report.py,253,marker,TODO,TODO: include current date?
+modules/core/methods/report.py,310,marker,@ToDo,@ToDo: We can add sanity-checking using resource.parse_bbox_query() as a guide if-desired
+modules/core/methods/report.py,325,marker,@ToDo,fallback_to_points = True # @ToDo: deployment_setting?
+modules/core/methods/report.py,397,marker,@ToDo,@ToDo: We can add sanity-checking using resource.parse_bbox_query() as a guide if-desired
+modules/core/methods/report.py,482,marker,@ToDo,@todo: make configurable:
+modules/core/methods/report.py,1163,marker,@ToDo,@ToDo: Exclude this string from admin/translate exports
+modules/core/methods/report.py,1482,marker,@ToDo,@todo: docstring
+modules/core/methods/report.py,1500,marker,@ToDo,number of decimals (@todo: consider a default of 6)
+modules/core/methods/report.py,1957,marker,@ToDo,- @ToDo: Support density: 'per sqkm' and 'per population'
+modules/core/methods/report.py,1966,marker,@ToDo,@ToDo: We can add sanity-checking using resource.parse_bbox_query() if-desired
+modules/core/methods/report.py,2013,marker,@ToDo,@ToDo: Handle duplicate names ;)
+modules/core/methods/report.py,2162,marker,@ToDo,@todo: break up into subfunctions
+modules/core/methods/report.py,2361,marker,@ToDo,@todo: lookup report title before constructing from fact labels
+modules/core/methods/report.py,2386,marker,@ToDo,@todo: use report title:
+modules/core/methods/report.py,2978,marker,@ToDo,@todo: this does not work with virtual fields: need
+modules/core/methods/rest.py,70,marker,TODO,TODO support DELETE
+modules/core/methods/rolemgr.py,103,marker,TODO,TODO implement per-target perspective
+modules/core/methods/rolemgr.py,203,marker,TODO,TODO activate when implemented
+modules/core/methods/rolemgr.py,1316,marker,TODO,TODO implement roles importer
+modules/core/methods/rolemgr.py,1557,marker,TODO,Load all dynamic tables (TODO: how does this make sense?)
+modules/core/methods/timeplot.py,120,marker,@ToDo,@todo: add title
+modules/core/methods/timeplot.py,221,marker,@ToDo,@todo: add title
+modules/core/methods/timeplot.py,429,marker,@ToDo,@todo: chart title
+modules/core/methods/timeplot.py,451,marker,@ToDo,@todo: use view template (see S3ReportForm)
+modules/core/methods/xforms.py,72,marker,@ToDo,@todo: apply xform-setting
+modules/core/methods/xforms.py,143,marker,@ToDo,@todo: audit
+modules/core/methods/xforms.py,220,marker,@ToDo,"@todo: support LazyT, and extract hints from"
+modules/core/methods/xforms.py,407,marker,@ToDo,"setstr(""false"", T(""No"")) # @todo: use field-represent instead"
+modules/core/methods/xforms.py,408,marker,@ToDo,"setstr(""true"", T(""Yes"")) # @todo: use field-represent instead"
+modules/core/methods/xforms.py,441,marker,@ToDo,@todo: implement specialized widgets
+modules/core/methods/xforms.py,442,marker,@ToDo,@todo: extend constraint introspection
+modules/core/methods/xforms.py,780,marker,@ToDo,"@todo: introspect title (in caller, then pass-in)"
+modules/core/model/datamodel.py,780,marker,@ToDo,@ToDo: use these as fallback for RHeader Tabs on Web App
+modules/core/model/datamodel.py,811,marker,@ToDo,@todo: fix legacy cases (e.g. renaming the link tables)
+modules/core/model/datamodel.py,812,marker,@ToDo,@todo: raise Exception once all legacy cases are fixed
+modules/core/model/datamodel.py,1231,marker,FIXME,FIXME: add dynamic components for super-table?
+modules/core/model/datamodel.py,1762,marker,@ToDo,@todo: is this really necessary? => caller must roll back
+modules/core/msg/base.py,95,marker,@ToDo,@ToDo: Remove the T from the init() & T upon usage instead
+modules/core/msg/base.py,204,marker,@ToDo,@ToDo: Look at doing a Join?
+modules/core/msg/base.py,253,marker,@ToDo,@ToDo:
+modules/core/msg/base.py,259,marker,@ToDo,@ToDo: re-implement
+modules/core/msg/base.py,272,marker,@ToDo,request.vars.person_id @ToDo
+modules/core/msg/base.py,273,marker,@ToDo,request.vars.group_id  @ToDo
+modules/core/msg/base.py,274,marker,@ToDo,request.vars.hrm_id    @ToDo
+modules/core/msg/base.py,340,marker,@ToDo,@ToDo: Complete this
+modules/core/msg/base.py,355,marker,TODO,TODO contact_method = ALL
+modules/core/msg/base.py,358,marker,TODO,TODO This is not transaction safe
+modules/core/msg/base.py,368,marker,@ToDo,@ToDo: Allow a multi-context lookup here for multi-tenancy?
+modules/core/msg/base.py,401,marker,@ToDo,@ToDo
+modules/core/msg/base.py,447,marker,TODO,"TODO contact_method = ""ALL"""
+modules/core/msg/base.py,609,marker,@ToDo,@ToDo
+modules/core/msg/base.py,711,marker,@ToDo,@ToDo
+modules/core/msg/base.py,866,marker,@ToDo,@ToDo: Store notification in outbox if-required
+modules/core/msg/base.py,867,marker,@ToDo,@ToDo: Implement other methods for GCM as required
+modules/core/msg/base.py,882,marker,@ToDo,@ToDo: Handle for canonical when required
+modules/core/msg/base.py,885,marker,@ToDo,@ToDo: Replace registration_id with canonical_id
+modules/core/msg/base.py,928,marker,@ToDo,@ToDo: Include Channel Info
+modules/core/msg/base.py,1056,marker,@ToDo,@ToDo: Should we try parents? Or would that not be granular enough anyway?
+modules/core/msg/base.py,1125,marker,@ToDo,@ToDo: Check for Organisation-specific Gateway
+modules/core/msg/base.py,1359,marker,TODO,TODO If there is a need to collect from non-compliant mailers
+modules/core/msg/base.py,1362,marker,TODO,"TODO If delete_from_server is false, we don't want to download the"
+modules/core/msg/base.py,1695,marker,@ToDo,@ToDo: Do we really have to download *all* messages every time
+modules/core/msg/base.py,1958,marker,@ToDo,@ToDo: Enclosures
+modules/core/msg/base.py,1992,marker,@ToDo,@ToDo: Enclosures
+modules/core/msg/base.py,2105,marker,@ToDo,@ToDo: Use API
+modules/core/msg/base.py,2131,marker,@ToDo,@ToDo: A 2nd Filter form
+modules/core/msg/base.py,2259,marker,@ToDo,@ToDo
+modules/core/msg/base.py,2262,marker,@ToDo,@ToDo
+modules/core/msg/base.py,2265,marker,@ToDo,@ToDo
+modules/core/msg/base.py,2280,marker,@ToDo,# @ToDo
+modules/core/msg/base.py,2339,marker,@ToDo,@ToDo: Lookup the type
+modules/core/msg/base.py,2347,marker,@ToDo,@ToDo: Loop through members
+modules/core/msg/base.py,2349,marker,@ToDo,@ToDo: This should display all the Recipients (truncated with option to see all)
+modules/core/msg/base.py,2364,marker,@ToDo,@ToDo A new widget (tree?) required to handle multiple persons and groups
+modules/core/msg/base.py,2453,marker,@ToDo,@ToDo: Port SMS maxLength from alert_create_script() in controllers/deploy.py
+modules/core/resource/data.py,1180,marker,@ToDo,@ToDo: Don't convert unformatted numbers to strings
+modules/core/resource/data.py,1293,marker,TODO,"TODO migrate use-cases to .<key> notation, then deprecate"
+modules/core/resource/exporter.py,50,marker,TODO,TODO implement audit
+modules/core/resource/query.py,1454,marker,@ToDo,@todo: implement
+modules/core/resource/query.py,2014,marker,@ToDo,@todo: apply AIRegex if configured
+modules/core/resource/query.py,3076,marker,@ToDo,"@todo: for duplicate labels, show the table name"
+modules/core/resource/resource.py,555,marker,TODO,TODO Bulk updater
+modules/core/resource/resource.py,677,marker,FIXME,FIXME this is probably wrong => should load
+modules/core/resource/resource.py,683,marker,FIXME,FIXME use exposed.values()
+modules/core/resource/rfilter.py,154,marker,@ToDo,@todo: Alternative concept (inconsistent?):
+modules/core/resource/rfilter.py,211,marker,TODO,TODO document the expected signature of filter methods
+modules/core/resource/rfilter.py,217,marker,@ToDo,@todo: implement hooks
+modules/core/resource/rtb.py,394,marker,TODO,TODO solve this:
+modules/core/resource/rtb.py,461,marker,TODO,TODO do not export this node if it already is in this master
+modules/core/resource/rtb.py,505,marker,TODO,TODO can these parameters be avoided?:
+modules/core/resource/rtb.py,526,marker,TODO,hierarchy_link: TODO
+modules/core/resource/rtb.py,560,marker,TODO,"include, exclude = xmlformat.get_fields(target or tablename) # TODO must always use tablename?"
+modules/core/resource/rtb.py,653,marker,TODO,TODO prevent exporting both link table and linked table (only include the linked table)
+modules/core/resource/rtb.py,788,marker,TODO,TODO add accessible query already here (reduces the effort later)?
+modules/core/resource/rtb.py,1285,marker,@ToDo,@ToDo: Do this 1/tree not 1/record
+modules/core/sync/adapters/eden.py,209,marker,@ToDo,@todo: should this be logged in the sync log?
+modules/core/sync/adapters/eden.py,264,marker,@ToDo,@todo: better method to do this?
+modules/core/sync/adapters/eden.py,627,marker,@ToDo,"@todo: - make this the default, allow peer to URL-override?"
+modules/core/sync/adapters/ftp.py,286,marker,@ToDo,@ToDo use CRUD
+modules/core/sync/base.py,279,marker,@ToDo,@ToDo: Option to specify components?
+modules/core/tools/calendar.py,1443,marker,TODO,TODO support day-of-week options (recognize but suppress when parsing)
+modules/core/tools/calendar.py,1562,marker,TODO,TODO support day-of-week options
+modules/core/tools/calendar.py,1615,marker,@ToDo,Date/Time Parser and Formatter (@todo: integrate with S3Calendar)
+modules/core/tools/hierarchy.py,1114,marker,TODO,requested number of levels (TODO make this configurable)
+modules/core/tools/hierarchy.py,1268,marker,TODO,TODO option to add CRUD permissions
+modules/core/tools/hierarchy.py,1321,marker,TODO,TODO pass the input data as list and retain the original
+modules/core/tools/tasks.py,403,marker,@ToDo,@ToDo: Switch to API: self.scheduler.queue_task()
+modules/core/tools/timeseries.py,415,marker,@ToDo,@todo: determine from density of events rather than from
+modules/core/tools/timeseries.py,1376,marker,TODO,TODO integrate in constructor
+modules/core/tools/timeseries.py,1377,marker,TODO,TODO handle self.rule == None
+modules/core/tools/timeseries.py,1474,marker,@ToDo,@todo: continuous periods
+modules/core/tools/tracking.py,264,marker,TODO,TODO Also show Timestamp of when seen there
+modules/core/tools/tracking.py,539,marker,TODO,TODO implement
+modules/core/tools/utils.py,604,marker,@ToDo,@ToDo: DRY this setting with s3.ui.locationselector.js
+modules/core/tools/utils.py,1174,marker,TODO,TODO Add Helper Function for dataTables
+modules/core/tools/utils.py,1175,marker,TODO,TODO Add Helper Function for dataLists
+modules/core/tools/utils.py,1414,marker,@ToDo,@ToDo: Support using pymysql & Warn
+modules/core/tools/validators.py,342,marker,TODO,TODO Audit
+modules/core/tools/validators.py,666,marker,TODO,TODO move padding into theme
+modules/core/tools/validators.py,1994,marker,@ToDo,).first() # @todo: this should be a virtual field
+modules/core/tools/validators.py,2077,marker,@ToDo,"elif isinstance(theset, (tuple, list)):  # @ToDo: Can this be a Rows?"
+modules/core/tools/validators.py,2188,marker,TODO,TODO Code that should only have a single number should
+modules/core/tools/validators.py,2195,marker,TODO,TODO Need to beware of separators used inside phone numbers
+modules/core/tools/validators.py,2198,marker,TODO,"TODO Add tooltip giving list syntax, and warning against above."
+modules/core/ui/autocomplete.py,68,marker,@ToDo,@ToDo: Refreshes all dropdowns as-necessary
+modules/core/ui/autocomplete.py,337,marker,TODO,TODO Add an option to hide the widget completely when using the
+modules/core/ui/dashboard.py,56,marker,@ToDo,@todo: add request owner info (to select the active config)
+modules/core/ui/dashboard.py,63,marker,@ToDo,@todo: implement
+modules/core/ui/dashboard.py,368,marker,@ToDo,@todo: call onaccept?
+modules/core/ui/dashboard.py,378,marker,@ToDo,@todo: call onaccept?
+modules/core/ui/dashboard.py,618,marker,@ToDo,@todo
+modules/core/ui/dashboard.py,623,marker,@ToDo,@todo
+modules/core/ui/dashboard.py,775,marker,@ToDo,@todo: handle the side menu (if any)
+modules/core/ui/dashboard.py,826,marker,@ToDo,@todo: implement
+modules/core/ui/dashboard.py,919,marker,TODO,TODO implement global commands
+modules/core/ui/dashboard.py,1088,marker,@ToDo,@todo: implement authorize-action
+modules/core/ui/dashboard.py,1255,marker,@ToDo,Set view (@todo: implement specific view?)
+modules/core/ui/datatable.py,688,marker,TODO,"TODO sanitize URL => drop extensions from path, remove query part"
+modules/core/ui/forms.py,281,marker,@ToDo,@ToDo: We need a better way of working than this!
+modules/core/ui/forms.py,466,marker,TODO,TODO describe keyword arguments
+modules/core/ui/forms.py,941,marker,@ToDo,@ToDo: limit fields (at least not meta)
+modules/core/ui/icons.py,53,marker,TODO,TODO apply in widgets/crud/profile+datalist layouts etc.
+modules/core/ui/icons.py,54,marker,TODO,TODO better abstract names for the icons to indicate what they
+modules/core/ui/layouts.py,28,marker,@ToDo,@todo: - complete layout implementations
+modules/core/ui/layouts.py,319,marker,@ToDo,@ToDo T:
+modules/core/ui/menus.py,71,marker,@ToDo,@todo: this is very ugly - cleanup or make a better solution
+modules/core/ui/menus.py,72,marker,@ToDo,@todo: probably define the menu explicitly?
+modules/core/ui/navigation.py,1639,marker,@ToDo,@todo: use component hook label/plural as fallback for title
+modules/core/ui/selectors.py,72,marker,TODO,Limitations TODO:
+modules/core/ui/selectors.py,183,marker,@ToDo,@todo: latlon_toggle_mode should default to a deployment setting
+modules/core/ui/selectors.py,289,marker,TODO,TODO Expose configuration options
+modules/core/ui/selectors.py,660,marker,TODO,TODO Country-specific Translations of Labels
+modules/core/ui/selectors.py,737,marker,TODO,TODO DRY with controllers/gis.py ldata()
+modules/core/ui/selectors.py,761,marker,@ToDo,@todo: DRY this:
+modules/core/ui/selectors.py,1236,marker,TODO,TODO: handle multiple LocationSelectors in 1 page
+modules/core/ui/selectors.py,2050,marker,@ToDo,@todo:
+modules/core/ui/selectors.py,2087,marker,@ToDo,@todo: should use callback()
+modules/core/ui/selectors.py,2120,marker,TODO,TODO Audit
+modules/core/ui/selectors.py,2134,marker,@ToDo,@todo: consider a custom INPUT subclass without
+modules/core/ui/selectors.py,3178,marker,@ToDo,@todo: may not need to check whether email is enabled?
+modules/core/ui/selectors.py,3358,marker,@ToDo,@ToDo: Handle updates to Name/DoB/Gender/pe_label
+modules/core/ui/subforms.py,870,marker,@ToDo,@todo: catch uploads during validation errors
+modules/core/ui/subforms.py,1397,marker,@ToDo,@ToDo: Work out generalisation & move to option if-possible
+modules/core/ui/subforms.py,2123,marker,TODO,TODO implement audit
+modules/core/ui/subforms.py,2404,marker,@ToDo,@todo: better error message
+modules/core/ui/widgets.py,1772,marker,@ToDo,@todo: add link_filter here as well
+modules/core/ui/widgets.py,2284,marker,TODO,TODO Replace with https://blueimp.github.io/jQuery-File-Upload/ ?
+modules/core/ui/widgets.py,2285,marker,TODO,TODO Doesn't currently work with Inline Component Forms
+modules/core/ui/widgets.py,3224,marker,TODO,TODO Complete the 'create' feature:
+modules/gcm.py,77,marker,TODO,TODO: Refactor this to be more human-readable
+modules/gcm.py,78,marker,TODO,TODO: Use OrderedDict for the result type to be able to preserve the order of the messages returned by GCM server
+modules/gcm.py,382,marker,TODO,return None  # TODO: Decide a way to return message id without breaking backwards compatibility
+modules/mergejsmf.py,74,marker,TODO,TODO: Allow files to be excluded. e.g. `Crossbrowser/DebugMode.js`?
+modules/mergejsmf.py,75,marker,TODO,TODO: Report error when dependency can not be found rather than KeyError.
+modules/mergejsmf.py,83,marker,TODO,"RE_REQUIRE = ""@requires (.*)\n"" # TODO: Ensure in comment?"
+modules/mergejsmf.py,103,marker,TODO,TODO: Cache?
+modules/mergejsmf.py,189,marker,TODO,TODO: Do import when we walk the directories above?
+modules/mergejsmf.py,201,marker,TODO,"content = open(fullpath, ""U"").read() # TODO: Ensure end of line @ EOF?"
+modules/mergejsmf.py,202,marker,TODO,"files[filepath] = SourceFile(filepath, content) # TODO: Chop path?"
+modules/mergejsmf.py,238,marker,TODO,"content = open(fullpath, ""U"").read() # TODO: Ensure end of line @ EOF?"
+modules/mergejsmf.py,239,marker,TODO,"files[filepath] = SourceFile(filepath, content) # TODO: Chop path?"
+modules/pygsm/gsmmodem.py,314,marker,TODO,TODO: also log this!
+modules/pygsm/pdusmshandler.py,143,marker,TODO,self.modem._log('Error parsing PDU: %s' % pl) # TODO log
+modules/pygsm/textsmshandler.py,154,marker,TODO,"by ""@"" (ASCII 64). TODO: more docs on this, i wrote"
+modules/s3cfg.py,178,marker,@ToDo,@ToDo: Move to self.ui
+modules/s3cfg.py,1195,marker,@ToDo,@ToDo: Set this as the default when running MySQL/PostgreSQL after more testing
+modules/s3cfg.py,1731,marker,@ToDo,@ToDo: Complete the button vs menu vs popup
+modules/s3cfg.py,1732,marker,@ToDo,@ToDo: S3PoIWidget() to allow other resources to pickup the passed Lat/Lon/WKT
+modules/s3cfg.py,4350,marker,@ToDo,@ToDo: Deprecate
+modules/s3cfg.py,5542,marker,@ToDo,@ToDo: Make this do something
+modules/s3cfg.py,5731,marker,@ToDo,@todo: move this documentation to the wiki?
+modules/s3db/act.py,138,marker,TODO,TODO Description?
+modules/s3db/act.py,144,marker,TODO,"TODO Frequency (single occasion, regular activity)"
+modules/s3db/act.py,149,marker,TODO,TODO Time formula? Separate event table?
+modules/s3db/act.py,154,marker,TODO,"TODO Alternatives: location_id, site_id?"
+modules/s3db/act.py,159,marker,TODO,TODO Total Effort (Hours)
+modules/s3db/act.py,160,marker,TODO,TODO Total Costs + Currency
+modules/s3db/act.py,161,marker,TODO,TODO Link to financing sector
+modules/s3db/act.py,162,marker,TODO,TODO Link to financing project/program?
+modules/s3db/act.py,172,marker,TODO,TODO Custom DateFilter (needs special interval filter)
+modules/s3db/act.py,191,marker,TODO,TODO represent including date? place? time_info? sector?
+modules/s3db/act.py,438,marker,TODO,TODO asset_id?
+modules/s3db/act.py,439,marker,TODO,TODO priority
+modules/s3db/act.py,604,marker,TODO,TODO status history
+modules/s3db/act.py,667,marker,TODO,TODO asset_id?
+modules/s3db/act.py,708,marker,TODO,TODO alter options for status filter on my_open_tasks
+modules/s3db/act.py,847,marker,TODO,TODO refactor for issue status history
+modules/s3db/act.py,874,marker,TODO,TODO implement
+modules/s3db/act.py,1220,marker,TODO,"TODO set status date, and possibly previous status"
+modules/s3db/act.py,1234,marker,TODO,TODO make configurable in settings
+modules/s3db/asset.py,145,marker,@ToDo,@ToDo: make this lookup Lazy (also in event.py)
+modules/s3db/asset.py,162,marker,@ToDo,@ToDo: We could set this automatically based on Item Category
+modules/s3db/asset.py,184,marker,@ToDo,@ToDo: deployment_setting
+modules/s3db/asset.py,685,marker,TODO,TODO only if base location has been updated
+modules/s3db/asset.py,811,marker,@ToDo,@ToDo: Have these move when the person moves
+modules/s3db/asset.py,915,marker,@ToDo,@ToDo: Filter to Suppliers
+modules/s3db/asset.py,927,marker,@ToDo,@ToDo: Virtual Fields for Month/Year for Reporting
+modules/s3db/asset.py,935,marker,@ToDo,@ToDo: Validation to ensure not before Start Date
+modules/s3db/asset.py,949,marker,@ToDo,@ToDo: Calculate this from asset_telephone fields
+modules/s3db/asset.py,1153,marker,@ToDo,@ToDo: Check permissions before displaying buttons
+modules/s3db/asset.py,1180,marker,@ToDo,@ToDo: deployment setting to prevent assigning assets before returning them
+modules/s3db/asset.py,1255,marker,@ToDo,@ToDo: Find Person records from their email addresses
+modules/s3db/asset.py,1260,marker,@ToDo,@ToDo: get this working
+modules/s3db/budget.py,218,marker,@ToDo,@todo: take into account when calculating totals
+modules/s3db/budget.py,1338,marker,@ToDo,@todo: implement S3Represent for cost_item_id
+modules/s3db/budget.py,1348,marker,@ToDo,@todo: proper representation method incl.
+modules/s3db/budget.py,1375,marker,@ToDo,@ToDo: make the Time Unit configurable
+modules/s3db/budget.py,1415,marker,TODO,TODO additionally have an onaccept sanitizing overlapping
+modules/s3db/budget.py,1449,marker,@ToDo,@ToDo: Allow this to be broken down by Activity Type (VNRC) or Theme
+modules/s3db/budget.py,1871,marker,@ToDo,@todo: fix this
+modules/s3db/budget.py,1954,marker,@ToDo,@todo: fix this:
+modules/s3db/budget.py,2033,marker,@ToDo,@todo: fix this
+modules/s3db/cap.py,79,marker,@ToDo,@ToDo: Switch to using event_incident_type
+modules/s3db/cap.py,407,marker,@ToDo,@ToDo: Switch to using event_incident_type_id
+modules/s3db/cap.py,494,marker,TODO,"TODO introduce a separate ""recipients""-field (list:reference pr_pentity)"
+modules/s3db/cap.py,536,marker,@ToDo,- @todo: consider to use a list:reference instead
+modules/s3db/cap.py,541,marker,@ToDo,@todo: implement a suitable representation (if using list:reference)
+modules/s3db/cap.py,547,marker,@ToDo,@todo: implement a widget to select from existing alerts
+modules/s3db/cap.py,674,marker,TODO,"TODO: if an alert is already-published, edit should create"
+modules/s3db/cap.py,931,marker,TODO,TODO set approved_on even when approval is not required
+modules/s3db/cap.py,991,marker,TODO,TODO make S3Represent at module level
+modules/s3db/cap.py,1006,marker,@ToDo,"@ToDo: get headline from locale-specific ""info"" instead?"
+modules/s3db/cap.py,1039,marker,TODO,"TODO do not modify a deployment setting in the model,"
+modules/s3db/cap.py,1334,marker,TODO,"TODO: if an alert is already-published, edit should create"
+modules/s3db/cap.py,1626,marker,TODO,- currently unused (TODO: document why)
+modules/s3db/cap.py,1701,marker,TODO,"TODO unclear why this is needed? => document, or remove?"
+modules/s3db/cap.py,1743,marker,@ToDo,@ToDo: move the following to developer wiki/blueprint?
+modules/s3db/cap.py,1770,marker,@ToDo,- @ToDo: add support for CIRCLESTRING WKT
+modules/s3db/cap.py,1953,marker,@ToDo,@ToDo: Use a widget tailored to entering <polygon> and <circle>:
+modules/s3db/cap.py,2028,marker,@ToDo,@ToDo: Provide a mechanism for pre-loading geocodes that are not
+modules/s3db/cap.py,2030,marker,@ToDo,@ToDo: Allow sharing the key-value pairs. Cf. Ruby on Rails tagging
+modules/s3db/cap.py,2046,marker,@ToDo,@ToDo: Allow selecting from a dropdown list of pre-defined
+modules/s3db/cap.py,2051,marker,@ToDo,"@ToDo: Once the geocode system is selected, fetch a list"
+modules/s3db/cap.py,2749,marker,TODO,- currently unused (TODO: document why)
+modules/s3db/cap.py,2844,marker,TODO,""""""" TODO docstring (what is this used for?) """""""
+modules/s3db/cap.py,2977,marker,TODO,"TODO introduce a separate ""recipients""-field (list:reference pr_pentity)"
+modules/s3db/cap.py,3128,marker,TODO,"TODO: avoid changing settings in model, pass directly to"
+modules/s3db/cap.py,3872,marker,@ToDo,@ToDo: Add username and pwd for url
+modules/s3db/cap.py,4024,marker,TODO,and translate it into an addresses-list onaccept (TODO)
+modules/s3db/cap.py,4140,marker,TODO,TODO clean up and move into separate function(s)
+modules/s3db/cap.py,4429,marker,@ToDo,@ToDo: handle the case where we have multiple info segments &/or areas
+modules/s3db/cap.py,4662,marker,TODO,TODO This is pointless:
+modules/s3db/cap.py,4769,marker,TODO,TODO Pointless:
+modules/s3db/cap.py,4791,marker,TODO,TODO ignore_errors gives no benefit because it means to
+modules/s3db/cap.py,5055,marker,@ToDo,Filter widgets (@todo: lookup from cap_area resource config?)
+modules/s3db/cap.py,5331,marker,TODO,TODO make a class method of cap_CloneAlert
+modules/s3db/cap.py,5685,marker,TODO,TODO docstring
+modules/s3db/cap.py,5700,marker,TODO,TODO explain return value and use as decorator
+modules/s3db/cms.py,134,marker,@ToDo,Multiple Roles (@ToDo: Implement the restriction)
+modules/s3db/cms.py,247,marker,@ToDo,@ToDo: Add deployment_setting if these need to be different in other templates
+modules/s3db/cms.py,272,marker,@ToDo,@ToDo: Move this to link table?
+modules/s3db/cms.py,274,marker,@ToDo,@ToDo: Move this to link table?
+modules/s3db/cms.py,306,marker,@ToDo,@ToDo: Also have a datetime for 'Expires On'
+modules/s3db/cms.py,316,marker,@ToDo,Multiple Roles (@ToDo: Implement the restriction)
+modules/s3db/cms.py,462,marker,@ToDo,@ToDo: deployment_setting
+modules/s3db/cms.py,467,marker,@ToDo,@ToDo: deployment_setting
+modules/s3db/cms.py,585,marker,@ToDo,Multiple Roles (@ToDo: Implement the restriction)
+modules/s3db/cms.py,648,marker,@ToDo,@ToDo: Attachments?
+modules/s3db/cms.py,724,marker,TODO,TODO if no name present => use cms_post_module component
+modules/s3db/cms.py,1368,marker,TODO,TODO filter by resource?
+modules/s3db/cms.py,2168,marker,TODO,TODO fallback to organisation email address?
+modules/s3db/cms.py,2576,marker,@ToDo,@ToDo: Replace this crude check with?
+modules/s3db/cms.py,2822,marker,TODO,TODO Support comments
+modules/s3db/cms.py,2863,marker,@ToDo,@ToDo: Replace this crude check with?
+modules/s3db/cms.py,3129,marker,@ToDo,@ToDo: Bulk lookup
+modules/s3db/cms.py,3150,marker,@ToDo,@ToDo: deployment_setting for controller to use?
+modules/s3db/cms.py,3465,marker,@ToDo,@ToDo: Customisable Date Range
+modules/s3db/cms.py,3467,marker,@ToDo,@ToDo: Interactive version
+modules/s3db/cms.py,3470,marker,@ToDo,@ToDo: PDF/XLS representations
+modules/s3db/cms.py,3515,marker,@ToDo,"@ToDo: Configurable fields (location_id not always relevant, but e.g. Author may be)"
+modules/s3db/cms.py,3576,marker,@ToDo,@ToDo: Make this configurable
+modules/s3db/cr.py,159,marker,@ToDo,@ToDo: code_requires
+modules/s3db/cr.py,286,marker,TODO,TODO CRUD form
+modules/s3db/cr.py,401,marker,TODO,TODO deprecate
+modules/s3db/cr.py,1784,marker,@ToDo,@ToDo: Generalise (this is EVASS-specific)
+modules/s3db/cr.py,3009,marker,@ToDo,@todo: implement
+modules/s3db/deploy.py,124,marker,@ToDo,@ToDo: Link to location via link table
+modules/s3db/deploy.py,129,marker,@ToDo,@ToDo: Link to event_type via event_id link table instead of duplicating
+modules/s3db/deploy.py,141,marker,@ToDo,@todo: change into real fields written onaccept?
+modules/s3db/deploy.py,376,marker,@ToDo,@ToDo: This makes a lot more sense as person_id not human_resource_id
+modules/s3db/deploy.py,403,marker,@ToDo,"@ToDo: Replace with pr_unavailability with ""use_time"": False"
+modules/s3db/deploy.py,589,marker,TODO,TODO docstring?
+modules/s3db/deploy.py,606,marker,TODO,TODO docstring?
+modules/s3db/deploy.py,1230,marker,@ToDo,= @ToDo: Use a Message Template to add Footer (very simple one for RDRT)
+modules/s3db/deploy.py,1594,marker,@ToDo,@ToDo: Label setting
+modules/s3db/deploy.py,1781,marker,@ToDo,@todo: user confirmation
+modules/s3db/deploy.py,1844,marker,TODO,TODO make workflow re-usable for manual assignments
+modules/s3db/deploy.py,2376,marker,@ToDo,@ToDo: deployment_setting for 'Member' label
+modules/s3db/deploy.py,2543,marker,@ToDo,@ToDo: deployment_setting for 'Member' label
+modules/s3db/deploy.py,2547,marker,@ToDo,@ToDo: Get fancier & auto-click if there is just a single Mission
+modules/s3db/deploy.py,2567,marker,@ToDo,@ToDo: Handle non-callable formstyles
+modules/s3db/deploy.py,2588,marker,@ToDo,@ToDo: Add Reply button
+modules/s3db/disease.py,27,marker,TODO,TODO Extend to Vector Tracking for Dengue/Malaria
+modules/s3db/disease.py,89,marker,@ToDo,@ToDo: Labels for i18n
+modules/s3db/disease.py,159,marker,@ToDo,@todo: refine to include disease name?
+modules/s3db/disease.py,588,marker,TODO,TODO better represent (site+date)
+modules/s3db/disease.py,927,marker,@ToDo,@todo: add treatment component?
+modules/s3db/disease.py,1004,marker,@ToDo,@todo: add site ID for registering site?
+modules/s3db/disease.py,1358,marker,@ToDo,@todo: make a lookup table in DiseaseDataModel:
+modules/s3db/disease.py,1756,marker,@ToDo,@todo: add site_id?
+modules/s3db/disease.py,1769,marker,@ToDo,@todo: implement specific S3Represent class
+modules/s3db/disease.py,1912,marker,TODO,TODO docstring
+modules/s3db/disease.py,1941,marker,TODO,TODO docstring
+modules/s3db/disease.py,2023,marker,TODO,TODO docstring
+modules/s3db/disease.py,2052,marker,TODO,TODO docstring
+modules/s3db/disease.py,2250,marker,@ToDo,@ToDo: Wrapper function to call this for the record linked
+modules/s3db/disease.py,2255,marker,@ToDo,@ToDo: deployment_setting
+modules/s3db/disease.py,2359,marker,@ToDo,@ToDo: deployment_setting to make this just the approved records
+modules/s3db/disease.py,2383,marker,@ToDo,@ToDo: onapprove/onaccept wrapper function.
+modules/s3db/disease.py,2398,marker,@ToDo,@ToDo: Add test cases to modules/unit_tests/s3db/disease.py
+modules/s3db/disease.py,2422,marker,@ToDo,@ToDo: Complete this
+modules/s3db/disease.py,2523,marker,FIXME,FIXME this ordering makes no real sense when building async
+modules/s3db/doc.py,207,marker,TODO,as/when required (TODO should be many-to-many?)
+modules/s3db/doc.py,250,marker,TODO,"list_layout = doc_document_list_layout, # TODO remove?"
+modules/s3db/doc.py,332,marker,TODO,as/when required (TODO should be many-to-many?)
+modules/s3db/doc.py,449,marker,TODO,TODO separate image/document
+modules/s3db/doc.py,649,marker,TODO,TODO remove?
+modules/s3db/dvi.py,365,marker,@ToDo,"Field(""clothing"", ""text""),  # @todo: elaborate"
+modules/s3db/dvi.py,366,marker,@ToDo,"Field(""jewellery"", ""text""), # @todo: elaborate"
+modules/s3db/dvi.py,367,marker,@ToDo,"Field(""footwear"", ""text""),  # @todo: elaborate"
+modules/s3db/dvi.py,368,marker,@ToDo,"Field(""watch"", ""text""),     # @todo: elaborate"
+modules/s3db/dvr.py,860,marker,TODO,TODO rename into advise_at_reception
+modules/s3db/dvr.py,871,marker,TODO,TODO deprecate in favor of single field
+modules/s3db/dvr.py,882,marker,TODO,TODO rename into advice_at_checkpoint
+modules/s3db/dvr.py,902,marker,TODO,TODO rename into deny_entry
+modules/s3db/dvr.py,913,marker,TODO,TODO rename into deny_leaving
+modules/s3db/dvr.py,924,marker,TODO,TODO rename into payments_suspended
+modules/s3db/dvr.py,929,marker,TODO,TODO setting to control this field
+modules/s3db/dvr.py,938,marker,TODO,TODO deprecate
+modules/s3db/dvr.py,964,marker,TODO,TODO Disabled until represent method is ready
+modules/s3db/dvr.py,968,marker,TODO,TODO Ambiguous field - deprecate or move into relevant template
+modules/s3db/dvr.py,2246,marker,TODO,TODO investigate if anything uses due_date
+modules/s3db/dvr.py,3358,marker,TODO,TODO adjust after settings
+modules/s3db/dvr.py,3827,marker,@ToDo,@ToDo: Populate this onaccept from imports
+modules/s3db/dvr.py,3835,marker,@ToDo,@todo: populate from case and hide in case perspective
+modules/s3db/dvr.py,4312,marker,@ToDo,@todo: populate from case and hide in case perspective
+modules/s3db/dvr.py,4317,marker,@ToDo,self.dvr_case_id(# @ToDo: Populate this onaccept from imports
+modules/s3db/dvr.py,4738,marker,@ToDo,@todo: populate from case and hide in case perspective
+modules/s3db/dvr.py,5543,marker,TODO,TODO expose in BETRA (tab or inline?)
+modules/s3db/dvr.py,5571,marker,TODO,TODO should not be updateable => prep
+modules/s3db/dvr.py,5587,marker,TODO,TODO should not be updateable => prep
+modules/s3db/dvr.py,5994,marker,TODO,TODO docstring
+modules/s3db/dvr.py,6041,marker,TODO,TODO docstring
+modules/s3db/dvr.py,6128,name/text,,"Hide person_id from form (shown in rheader instead), show as link to ToDo-tab"
+modules/s3db/dvr.py,6320,marker,TODO,"TODO investigate if anything uses this, make custom-only otherwise"
+modules/s3db/dvr.py,6463,marker,TODO,TODO docstring
+modules/s3db/dvr.py,8686,marker,TODO,TODO fix discrepancy between self.parse_code and QRInput
+modules/s3db/dvr.py,9963,marker,@ToDo,@todo: read date from formvars (utcnow as fallback)
+modules/s3db/dvr.py,10095,marker,@ToDo,@todo: read date from JSON data (utcnow as fallback)
+modules/s3db/event.py,348,marker,@ToDo,@ToDo: Filter for events which are open within a date range
+modules/s3db/event.py,886,marker,TODO,TODO Extend this to show multiple years if open for multiple?
+modules/s3db/event.py,913,marker,@ToDo,@ToDo: Hide the Event from the Map menu
+modules/s3db/event.py,1259,marker,@ToDo,@ToDo: Filter for events which are open within a date range
+modules/s3db/event.py,1312,marker,@ToDo,@ToDo: Move this workflow into Templates?
+modules/s3db/event.py,1612,marker,@ToDo,# @ToDo: Add to GIS Menu? Separate Menu?
+modules/s3db/event.py,1625,marker,@ToDo,# @ToDo: Add to GIS Menu? Separate Menu?
+modules/s3db/event.py,1732,marker,@ToDo,@ToDo: Hide the Incident from the Map menu
+modules/s3db/event.py,2063,marker,@ToDo,@ToDo: Deprecate IRS module by porting functionality here
+modules/s3db/event.py,2345,marker,@ToDo,@ToDo: Optional link to org_resource to e.g. mark resources as assigned
+modules/s3db/event.py,2416,marker,@ToDo,@ToDo: Make use of S3Track:
+modules/s3db/event.py,2422,marker,@ToDo,@ToDo: Deprecate once we start using S3Track
+modules/s3db/event.py,2823,marker,@ToDo,@ToDo: Optional links to CAP broker & Messaging
+modules/s3db/event.py,2957,marker,@ToDo,@ToDo: make this lookup Lazy (also in asset.py)
+modules/s3db/event.py,2992,marker,@ToDo,@ToDo: Filter widget based on Type
+modules/s3db/event.py,3280,marker,TODO,TODO rename into event_cms_tag for clarity (event_tag is easily
+modules/s3db/event.py,3552,marker,@ToDo,@ToDo: Populate these automatically from the master record
+modules/s3db/event.py,3689,marker,@ToDo,@ToDo: May need to categorise these by Organisation
+modules/s3db/event.py,3989,marker,@ToDo,@ToDo: Role?
+modules/s3db/event.py,4209,marker,@ToDo,@ToDo: make this lookup Lazy (also in asset.py)
+modules/s3db/event.py,4242,marker,@ToDo,@ToDo: Filter widget based on Type
+modules/s3db/event.py,4246,marker,@ToDo,@ToDo: Have a T+x time into Response for Start/End
+modules/s3db/event.py,4344,marker,@ToDo,@ToDo: Have a T+x time into Response for Start/End
+modules/s3db/event.py,4439,marker,@ToDo,@ToDo: Use Task Templates not Tasks
+modules/s3db/event.py,4519,marker,@ToDo,@ToDo: Filter Widgets
+modules/s3db/event.py,4719,marker,@ToDo,- @ToDo: aggregate by OU (ARC)
+modules/s3db/event.py,5005,marker,@ToDo,@ToDo: Task Templates
+modules/s3db/event.py,5942,marker,@ToDo,@ToDo: Filter for events which are open within a date range
+modules/s3db/event.py,6011,marker,@ToDo,"@ToDo: Popup (add class=""s3_modal"""
+modules/s3db/event.py,6029,marker,@ToDo,@ToDo: This is currently not working
+modules/s3db/event.py,6328,marker,@ToDo,@ToDo: Filter for events which are open within a date range
+modules/s3db/event.py,6396,marker,@ToDo,"@ToDo: Popup (add class=""s3_modal"""
+modules/s3db/event.py,6578,marker,@ToDo,@ToDo: deployment_setting
+modules/s3db/event.py,6649,marker,@ToDo,@ToDo: Consider using S3NavigationItem to hide the auth-related parts
+modules/s3db/event.py,6746,marker,@ToDo,@ToDo: use a dummy logo image
+modules/s3db/event.py,6753,marker,@ToDo,@ToDo: Consider using S3NavigationItem to hide the auth-related parts
+modules/s3db/event.py,6859,marker,@ToDo,@ToDo: use a dummy logo image
+modules/s3db/fin.py,220,marker,TODO,"requires = IS_NOT_EMPTY(), # TODO unique?"
+modules/s3db/fin.py,278,marker,TODO,TODO setting to expose?
+modules/s3db/fin.py,961,marker,TODO,TODO Bearer notes?
+modules/s3db/fin.py,2685,marker,TODO,TODO implement
+modules/s3db/fire.py,63,marker,@ToDo,@ToDo: Currently unused - apply in layer_feature for now
+modules/s3db/gis.py,294,marker,@ToDo,"@ToDo: If level is known, filter on higher than that?"
+modules/s3db/gis.py,642,marker,@ToDo,@ToDo: Precise (GIS function)
+modules/s3db/gis.py,807,marker,@ToDo,@ToDo: Import Log
+modules/s3db/gis.py,819,marker,@ToDo,@ToDo: check the the lat and lon if they exist?
+modules/s3db/gis.py,824,marker,@ToDo,@ToDo: Hook for possible duplicates vs definite?
+modules/s3db/gis.py,854,marker,@ToDo,@ToDo: Import Log
+modules/s3db/gis.py,881,marker,@ToDo,@ToDo: Import Log
+modules/s3db/gis.py,888,marker,@ToDo,@ToDo: Import Log
+modules/s3db/gis.py,904,marker,@ToDo,@ToDo: Maybe not any longer
+modules/s3db/gis.py,945,marker,@ToDo,@ToDo: Allow override
+modules/s3db/gis.py,971,marker,@ToDo,@todo: obsolete?
+modules/s3db/gis.py,1028,marker,@ToDo,@todo: obsolete?
+modules/s3db/gis.py,1051,marker,@ToDo,@todo: obsolete?
+modules/s3db/gis.py,1080,marker,@ToDo,@ToDo: Deprecate
+modules/s3db/gis.py,1272,marker,@ToDo,@ToDo: Include these in Search
+modules/s3db/gis.py,1620,marker,@ToDo,@ToDo: Make this be able to import/export OWS Context:
+modules/s3db/gis.py,1706,marker,@ToDo,@ToDo: Widget to include icons in dropdown: http://jqueryui.com/selectmenu/#custom_render
+modules/s3db/gis.py,1767,marker,@ToDo,@ToDo: Add a specialised validator
+modules/s3db/gis.py,1832,marker,@ToDo,@ToDo: Settings that apply will be the Site Settings modified
+modules/s3db/gis.py,1900,marker,@ToDo,@ToDo: Remove default once we have cascading working
+modules/s3db/gis.py,1905,marker,@ToDo,@ToDo: Remove default once we have cascading working
+modules/s3db/gis.py,1910,marker,@ToDo,@ToDo: Remove default once we have cascading working
+modules/s3db/gis.py,1915,marker,@ToDo,@ToDo: Remove default once we have cascading working
+modules/s3db/gis.py,1929,marker,@ToDo,@ToDo: Remove default once we have cascading working
+modules/s3db/gis.py,2038,marker,@ToDo,@ToDo: Check for OUs too
+modules/s3db/gis.py,2076,marker,@ToDo,"@ToDo: Need tooltips for projection, geocoder, zoom levels,"
+modules/s3db/gis.py,2505,marker,@ToDo,@ToDo: Scanned images
+modules/s3db/gis.py,2632,marker,@ToDo,"- @ToDo: can be standalone, named styles for re-use (link vs copy)"
+modules/s3db/gis.py,2636,marker,@ToDo,"@ToDo: Support elements in a common section (such as prop, graphic)"
+modules/s3db/gis.py,2637,marker,@ToDo,@ToDo: Import/Export SLD
+modules/s3db/gis.py,2687,marker,@ToDo,@ToDo: write style onaccept?
+modules/s3db/gis.py,2724,marker,@ToDo,@ToDo: Validate that a record-specific style just has a single entry in the array
+modules/s3db/gis.py,2728,marker,@ToDo,@ToDo: SLD XML which can be used by a GeoServer co-app:
+modules/s3db/gis.py,2835,marker,@ToDo,@ToDo: Support for different controller/function than the table
+modules/s3db/gis.py,2917,marker,@ToDo,@ToDo: Deprecate (replaced by popup_format)
+modules/s3db/gis.py,2926,marker,@ToDo,@ToDo: Deprecate (replaced by popup_format)
+modules/s3db/gis.py,2944,marker,@ToDo,@ToDo: Rename as no longer really 'style'
+modules/s3db/gis.py,3464,marker,@ToDo,@ToDo: Move to a Plugin (more flexible)
+modules/s3db/gis.py,3569,marker,@ToDo,@ToDo: Provide a catalogue of standard layers which are fully-defined
+modules/s3db/gis.py,3681,marker,@ToDo,@ToDo: Can we auto-populate this from the layer?
+modules/s3db/gis.py,3693,marker,@ToDo,"@ToDo: Switch type to ""json"" & Test"
+modules/s3db/gis.py,3701,marker,@ToDo,@ToDo
+modules/s3db/gis.py,3987,marker,@ToDo,@ToDo: Support Overlays with Opacity
+modules/s3db/gis.py,4049,marker,@ToDo,@ToDo: Migrate to DB instead (using above gis_cache)
+modules/s3db/gis.py,4274,marker,@ToDo,@ToDo:
+modules/s3db/gis.py,4380,marker,@ToDo,@ToDo: Bounds?
+modules/s3db/gis.py,4431,marker,@ToDo,@ToDo: Check if the file has changed & run the normal onaccept if-so
+modules/s3db/gis.py,4441,marker,@ToDo,@ToDo: Deprecate since we now have this functionality available for normal feature layers?
+modules/s3db/gis.py,4465,marker,@ToDo,@ToDo:
+modules/s3db/gis.py,4510,marker,@ToDo,@ToDo: Replace this with gis_location_tag?
+modules/s3db/gis.py,4552,marker,@ToDo,@ToDo: Divergent colour scheme option
+modules/s3db/gis.py,4553,marker,@ToDo,@ToDo: Select # of classes
+modules/s3db/gis.py,4554,marker,@ToDo,@ToDo: Select full range of colour schemes
+modules/s3db/gis.py,4555,marker,@ToDo,"@ToDo: Alternate class breaks mechanisms (pretty breaks, etc)"
+modules/s3db/gis.py,4617,marker,@ToDo,@ToDo: Optionally restrict by Feature Type?
+modules/s3db/gis.py,4675,marker,@ToDo,@ToDo: S3PoIWidget() to allow other resources to pickup the passed Lat/Lon/WKT
+modules/s3db/gis.py,4810,marker,@ToDo,@ToDo: deployment_setting to add a new Feature Layer for new PoI types
+modules/s3db/gis.py,5107,marker,@ToDo,@ToDo: Migrate to Context
+modules/s3db/gis.py,5490,marker,@ToDo,@ToDo: Don't assume no missing levels in PATH
+modules/s3db/gis.py,5492,marker,@ToDo,@ToDo: Support translate=True
+modules/s3db/gis.py,5522,marker,@ToDo,@ToDo: Don't assume no missing levels in PATH
+modules/s3db/gis.py,5524,marker,@ToDo,@ToDo: Support translate=True
+modules/s3db/gis.py,5637,marker,@ToDo,"@ToDo: should probably use os.sep here rather than ""/"""
+modules/s3db/gis.py,5752,marker,@ToDo,@ToDo: Move to InlineComponents
+modules/s3db/gis.py,5775,marker,@ToDo,"tabs = [(T(""Layer Details""), None), # @ToDo: Make this the layer instance not entity"
+modules/s3db/gis.py,5832,marker,@ToDo,@ToDo: Not showing as not a component yet
+modules/s3db/hms.py,134,marker,@ToDo,@ToDo: Move to a KV in org_site_tag table?
+modules/s3db/hms.py,165,marker,@ToDo,@ToDo: code_requires
+modules/s3db/hms.py,183,marker,@ToDo,@todo: Deprecate these & use location_id in HAVE export
+modules/s3db/hms.py,877,marker,@ToDo,Resources (multiple) - @todo: to be completed!
+modules/s3db/hrm.py,359,marker,@ToDo,@ToDo: Move Volunteers to a separate resource?: vol_volunteer
+modules/s3db/hrm.py,361,marker,@ToDo,@ToDo: Allocation Status for Events (link table)
+modules/s3db/hrm.py,507,marker,@ToDo,@ToDo: Move this configurability to templates rather than lots of deployment_settings
+modules/s3db/hrm.py,884,marker,@ToDo,@ToDo: Move these to the IFRC Template (PH RC only people to use this)
+modules/s3db/hrm.py,1452,marker,@ToDo,@ToDo: Allow one person to be the Site Contact for multiple sectors
+modules/s3db/hrm.py,1645,marker,@ToDo,@todo: implement
+modules/s3db/hrm.py,1650,marker,@ToDo,@todo: implement
+modules/s3db/hrm.py,1863,marker,@ToDo,@ToDo: If bringing back into use then Availability better as Person component not HR
+modules/s3db/hrm.py,1887,marker,@ToDo,@ToDo: Shifts for use in Scenarios & during Exercises & Events
+modules/s3db/hrm.py,1889,marker,@ToDo,@ToDo: Vacancies
+modules/s3db/hrm.py,1974,marker,@ToDo,# @ToDo Should this change per config?
+modules/s3db/hrm.py,2501,marker,@ToDo,@ToDo: Option to see multiple Training Centers even as non_admin
+modules/s3db/hrm.py,2743,marker,@ToDo,@ToDo: Auto-populate from course
+modules/s3db/hrm.py,3039,marker,@ToDo,@ToDo: configuration setting once-required
+modules/s3db/hrm.py,3045,marker,@ToDo,@ToDo: configuration setting once-required
+modules/s3db/hrm.py,3056,marker,@ToDo,@ToDo: Create a way to add new people to training as staff/volunteers
+modules/s3db/hrm.py,3398,marker,@ToDo,@ToDo: Option to auto-generate (like Waybills: SiteCode-CourseCode-UniqueNumber)
+modules/s3db/hrm.py,3462,marker,@ToDo,@ToDo: Workflow to make this easy for the person doing the credentialling
+modules/s3db/hrm.py,3505,marker,@ToDo,@ToDo: Build this onaccept of hrm_appraisal
+modules/s3db/hrm.py,3829,marker,@ToDo,@ToDo: Avoid this method as it will break Inline Component Updates
+modules/s3db/hrm.py,3836,marker,FIXME,FIXME unlimited select
+modules/s3db/hrm.py,3843,marker,FIXME,FIXME unlimited select inside loop
+modules/s3db/hrm.py,3844,marker,FIXME,FIXME multiple implicit db queries inside nested loop
+modules/s3db/hrm.py,3845,marker,FIXME,FIXME db.delete inside nested loop
+modules/s3db/hrm.py,3846,marker,FIXME,FIXME unnecessary select (sub-select in Python loop)
+modules/s3db/hrm.py,4283,marker,@ToDo,@ToDo: make this configurable
+modules/s3db/hrm.py,4795,marker,@ToDo,- @ToDo: setting to make them the same?
+modules/s3db/hrm.py,5263,marker,@ToDo,@ToDo: Replace with hrm_shift_person as it's the Person who should be
+modules/s3db/hrm.py,5353,marker,TODO,TODO tooltip depends on workflow
+modules/s3db/hrm.py,5633,marker,@ToDo,@ToDo: be able to filter by deployable status for the role
+modules/s3db/hrm.py,6607,marker,@ToDo,@ToDo: deployment_setting to allow multiple site contacts
+modules/s3db/hrm.py,6678,marker,@ToDo,@ToDo: Better rewritten as an CRUDMethod
+modules/s3db/hrm.py,6789,marker,@ToDo,@ToDo: Make this configurable - some deployments will only see
+modules/s3db/hrm.py,6887,marker,@ToDo,@ToDo: Support other Facility Types (Hospitals & Shelters)
+modules/s3db/hrm.py,7021,marker,@ToDo,@ToDo handle multiple HR records (which one are we looking at?)
+modules/s3db/hrm.py,7043,marker,@ToDo,@ToDo: Move to CSS
+modules/s3db/hrm.py,7155,marker,@ToDo,@ToDo: Move to CSS
+modules/s3db/hrm.py,7160,marker,@ToDo,@ToDo: Move to CSS
+modules/s3db/hrm.py,7165,marker,@ToDo,@ToDo: Move to CSS
+modules/s3db/hrm.py,7465,marker,@ToDo,@ToDo: Move to CSS
+modules/s3db/hrm.py,7493,marker,@ToDo,@ToDo: (ltable)
+modules/s3db/hrm.py,7516,marker,@ToDo,"@ToDo: Be able to see who has been messaged, whether messages bounced, receive confirmation responses, etc"
+modules/s3db/hrm.py,7767,marker,@ToDo,@ToDo: Create these if-required
+modules/s3db/hrm.py,7798,marker,@ToDo,@ToDo: Create these if-required
+modules/s3db/hrm.py,7828,marker,@ToDo,@ToDo: Create these if-required
+modules/s3db/hrm.py,8234,marker,@ToDo,credentials_widget = {# @ToDo: deployment_setting for Labels
+modules/s3db/hrm.py,8564,marker,@ToDo,"@ToDo: Allow this method too, if we can do so safely"
+modules/s3db/hrm.py,8774,marker,@ToDo,"@ToDo: Allow this method too, if we can do so safely"
+modules/s3db/hrm.py,8899,marker,@ToDo,@ToDo: Proper Widget to do this inline
+modules/s3db/hrm.py,8954,marker,@ToDo,@ToDo: Complete
+modules/s3db/hrm.py,9065,marker,@ToDo,# @ToDo: Restore once the other part is working
+modules/s3db/hrm.py,9115,marker,@ToDo,@ToDo: Smart Handling for emptying the Root if org == root
+modules/s3db/hrm.py,9116,marker,@ToDo,@ToDo: Smart Handling for when we have Sub-Branches
+modules/s3db/hrm.py,9162,marker,@ToDo,@ToDo: Make Importable
+modules/s3db/hrm.py,9188,marker,@ToDo,@ToDo: Make Importable
+modules/s3db/hrm.py,9676,marker,@ToDo,@ToDo: Check editable/deletable config if-necessary (see hrm_CV)
+modules/s3db/hrm.py,10750,marker,@ToDo,@ToDo: deployment_setting for label (this is RDRT-specific)
+modules/s3db/inv.py,502,marker,@ToDo,@ToDo: Move this into a Currency Widget for the pack_value field
+modules/s3db/inv.py,1016,marker,@ToDo,@ToDo: When is this actually wanted?
+modules/s3db/inv.py,2085,marker,@ToDo,@ToDo: S3Represent
+modules/s3db/inv.py,2248,marker,@ToDo,@ToDo: S3Represent
+modules/s3db/inv.py,2334,marker,@ToDo,@ToDo: lookup the type values from s3cfg.py instead of hardcoding it
+modules/s3db/inv.py,2635,marker,@ToDo,@ToDo: Save the results for the onaccept?
+modules/s3db/inv.py,2753,marker,@ToDo,@ToDo: Record which components are to be used for the kits
+modules/s3db/inv.py,2778,marker,@ToDo,@ToDo: Keep track of Donor? Owner?
+modules/s3db/inv.py,2779,marker,@ToDo,@ToDo: Update Pack Value
+modules/s3db/inv.py,3066,marker,@ToDo,@ToDo: Make these Expand/Contract without a server-side call
+modules/s3db/inv.py,4041,marker,@ToDo,@ToDo:
+modules/s3db/inv.py,4325,marker,TODO,TODO does not take manual stock adjustments into account
+modules/s3db/inv.py,4326,marker,TODO,TODO does not represent sites or Waybill/GRN as
+modules/s3db/inv.py,4793,marker,@ToDo,@ToDo: Check Permissions & Avoid DB updates in GETs
+modules/s3db/irs.py,228,marker,@ToDo,"@ToDo: If not using the Events module, we could have a 'lead incident' to track duplicates?"
+modules/s3db/irs.py,289,marker,@ToDo,@ToDo: Use Stats_Impact component instead
+modules/s3db/irs.py,317,marker,@ToDo,@ToDo: Move this to Events?
+modules/s3db/irs.py,422,marker,@ToDo,@ToDo: This workflow requires more work
+modules/s3db/irs.py,564,marker,@ToDo,@ToDo: Specialist teams
+modules/s3db/irs.py,565,marker,@ToDo,@ToDo: Make more generic (currently Porto-specific)
+modules/s3db/irs.py,594,marker,@ToDo,@ToDo: Filter by Org/Base
+modules/s3db/irs.py,595,marker,@ToDo,@ToDo: Filter by those which are under repair (asset_log)
+modules/s3db/irs.py,632,marker,@ToDo,@ToDo: We shouldn't assign people to vehicles automatically - this is done as people are ready
+modules/s3db/irs.py,634,marker,@ToDo,@ToDo: Filter by Base
+modules/s3db/irs.py,647,marker,@ToDo,@ToDo: Find Ranking person to be incident commander
+modules/s3db/irs.py,702,marker,@ToDo,@ToDo: deployment_setting
+modules/s3db/irs.py,709,marker,@ToDo,@ToDo: Check that we have valid contact details
+modules/s3db/irs.py,713,marker,@ToDo,@ToDo: This workflow requires more work
+modules/s3db/irs.py,765,marker,@ToDo,@ToDo: Deployment setting for Ushahidi instance URL
+modules/s3db/irs.py,865,marker,@ToDo,@ToDo: Replace with Deployment module
+modules/s3db/irs.py,909,marker,@ToDo,@ToDo: Limit Staff to those which are not already assigned to an Incident
+modules/s3db/irs.py,976,marker,@ToDo,@ToDo: Close all assignments when Incident closed
+modules/s3db/irs.py,992,marker,@ToDo,@ToDo: Limit Staff to those which are not already assigned to an Incident
+modules/s3db/irs.py,999,marker,@ToDo,@ToDo: Limit to Vehicles which are assigned to this Incident
+modules/s3db/irs.py,1013,marker,@ToDo,@ToDo: Close all assignments when Incident closed
+modules/s3db/irs.py,1038,marker,@ToDo,@ToDo: Filter by Org/Base
+modules/s3db/irs.py,1039,marker,@ToDo,@ToDo: Filter out those which are under repair
+modules/s3db/med.py,522,marker,TODO,TODO inbound route (where did the patient come from?)
+modules/s3db/med.py,523,marker,TODO,TODO outbound route (destination)
+modules/s3db/med.py,531,marker,TODO,- TODO have an archive-link (separate controller?) to access invalid records
+modules/s3db/med.py,586,marker,TODO,TODO make using areas a deployment setting
+modules/s3db/med.py,587,marker,TODO,TODO show unit if user can see multiple
+modules/s3db/med.py,609,marker,TODO,"TODO if not using areas, order by priority"
+modules/s3db/med.py,1332,marker,TODO,"TODO status (pending, partial, complete, )"
+modules/s3db/med.py,1359,marker,TODO,TODO label
+modules/s3db/med.py,1360,marker,TODO,TODO review fields
+modules/s3db/med.py,1422,marker,TODO,"TODO status (pending, taken, sent, arrived, analysed, discarded)"
+modules/s3db/med.py,1498,marker,TODO,TODO make status reason mandatory for all except preliminary/final
+modules/s3db/med.py,1508,marker,TODO,"Marker for abnormal values, TODO compute onaccept"
+modules/s3db/med.py,1530,marker,TODO,TODO reported_by
+modules/s3db/med.py,1534,marker,TODO,TODO assessed_by
+modules/s3db/med.py,1538,marker,TODO,TODO acknowledged_by
+modules/s3db/med.py,1539,marker,TODO,TODO vhash
+modules/s3db/med.py,1629,marker,TODO,"TODO inherit patient_id/person_id from analysis, if linked"
+modules/s3db/med.py,1688,marker,TODO,TODO there must be only one result per parameter per analysis/sample!
+modules/s3db/med.py,1874,marker,TODO,TODO age-adjust normal-ranges for representation (=>prep)
+modules/s3db/med.py,2960,marker,TODO,TODO m2m link vaccination_type <=> disease
+modules/s3db/med.py,3180,marker,TODO,TODO adjust for age
+modules/s3db/med.py,3298,marker,TODO,TODO formalize API with base class DataSeries in dseries.py
+modules/s3db/med.py,3299,marker,TODO,TODO extend with form data lookup
+modules/s3db/med.py,3300,marker,TODO,TODO extend with form data validation + processing
+modules/s3db/med.py,3304,marker,TODO,TODO docstring
+modules/s3db/med.py,3333,marker,TODO,TODO filter out records marked as invalid
+modules/s3db/med.py,3334,marker,TODO,TODO apply pagination
+modules/s3db/med.py,3344,marker,TODO,"row.date.isoformat(), # TODO localized representation"
+modules/s3db/med.py,3465,marker,TODO,TODO use result_numeric with parameter precision
+modules/s3db/med.py,4730,marker,TODO,TODO invalid-hint
+modules/s3db/member.py,434,marker,@ToDo,@ToDo: Formula should come from the deployment_template
+modules/s3db/member.py,531,marker,@ToDo,@ToDo
+modules/s3db/msg.py,107,marker,@ToDo,@ToDo: Indicate whether channel can be used for Inbound or Outbound
+modules/s3db/msg.py,139,marker,@ToDo,@ToDo: Make it per-channel
+modules/s3db/msg.py,1087,marker,@ToDo,@ToDo: Move this to a link table
+modules/s3db/msg.py,1100,marker,@ToDo,@ToDo: Make pe_id work for this
+modules/s3db/msg.py,1153,marker,@ToDo,@ToDo: Ensure only 1 Parser is connected to any Channel at a time
+modules/s3db/msg.py,1477,marker,@ToDo,- Modem (@ToDo: Restore this)
+modules/s3db/msg.py,1589,marker,@ToDo,@ToDo: Allow selection of different gateways based on destination Location
+modules/s3db/msg.py,1649,marker,@ToDo,@ToDo: Simplified dropdown of services which prepopulates entries & provides nice prompts for the config options
+modules/s3db/msg.py,1904,marker,@ToDo,"@ToDo: Calculate Coverage from Antenna Height, Radio Power and Terrain"
+modules/s3db/org.py,403,marker,@ToDo,@ToDo: Deprecate with Contact component
+modules/s3db/org.py,2590,marker,@ToDo,@ToDo: deployment_setting for Site vs Location
+modules/s3db/org.py,2946,marker,TODO,TODO Team status
+modules/s3db/org.py,2949,marker,TODO,TODO Team deployments
+modules/s3db/org.py,3066,marker,@ToDo,@ToDo: Make Sites Trackable (Mobile Hospitals & Warehouses)
+modules/s3db/org.py,3125,marker,@ToDo,@ToDo: One for HRMs
+modules/s3db/org.py,3466,marker,@ToDo,@todo: clean up records which RESTRICT the site_id
+modules/s3db/org.py,3748,marker,@ToDo,Possible @ToDo:
+modules/s3db/org.py,4331,marker,@ToDo,"@ToDo: Flexible Labelling: 'Facility, 'Place', 'Site'"
+modules/s3db/org.py,4493,marker,@ToDo,@ToDo: Introspect need for header based on # records
+modules/s3db/org.py,4508,marker,@ToDo,@ToDo: Introspect need for header based on # records
+modules/s3db/org.py,4515,marker,@ToDo,@ToDo: Display by default in Summary Views but not others?
+modules/s3db/org.py,4527,marker,@ToDo,@ToDo: Introspect need for header based on # records
+modules/s3db/org.py,4570,marker,@ToDo,@ToDo: Report should show Total Open/Closed Requests
+modules/s3db/org.py,4928,marker,@ToDo,@ToDo: Validate to ensure that rooms are unique per facility
+modules/s3db/org.py,5410,marker,@ToDo,@ToDo: The type can either be png or bmp and is the format of the saved image
+modules/s3db/org.py,5581,marker,TODO,TODO Option to remove Branches
+modules/s3db/org.py,5582,marker,TODO,TODO Option to only include Branches
+modules/s3db/org.py,5847,marker,@ToDo,@ToDo: Support for self.translate = True
+modules/s3db/org.py,5881,marker,@ToDo,@ToDo when-useful:
+modules/s3db/org.py,7848,marker,@ToDo,@ToDo: Make this configurable - some users will only see
+modules/s3db/org.py,8337,marker,@ToDo,@todo: make immune against circular references!
+modules/s3db/org.py,9074,marker,@ToDo,@ToDo: use a dummy logo image
+modules/s3db/patient.py,190,marker,@ToDo,"@ToDo: Default the Home Phone Number from the Person, if available"
+modules/s3db/patient.py,191,marker,@ToDo,@ToDo: Onvalidation to set the Relative's Contact
+modules/s3db/pr.py,811,marker,@ToDo,@ToDo: Remove this field from this core table
+modules/s3db/pr.py,1011,marker,@ToDo,@todo: when fully implemented this needs to allow
+modules/s3db/pr.py,1491,marker,@ToDo,@ToDo: Allow each name to be split into words in a different order
+modules/s3db/pr.py,1890,marker,@ToDo,@ToDo: Fuzzy Search
+modules/s3db/pr.py,1924,marker,@ToDo,@ToDo: Allow each name to be split into words in a different order
+modules/s3db/pr.py,1952,marker,@ToDo,@ToDo: deployment_setting for fully loose matching?
+modules/s3db/pr.py,2068,marker,@ToDo,@ToDo: Do these searches anyway & merge results together
+modules/s3db/pr.py,2116,marker,@ToDo,@ToDo: Separate lookup for Contacts
+modules/s3db/pr.py,2148,marker,@ToDo,@ToDo: Rank rows
+modules/s3db/pr.py,2240,marker,@ToDo,@ToDo: May need to categorise these by Group Type &/or Organisation
+modules/s3db/pr.py,2275,marker,@ToDo,@ToDo: deployment_setting if we need to support other usecases for this model
+modules/s3db/pr.py,2446,marker,@ToDo,@todo: when fully implemented this needs to allow
+modules/s3db/pr.py,3043,marker,@ToDo,@ToDo: Filter to just those with User Accounts
+modules/s3db/pr.py,3506,marker,@ToDo,@ToDo: Only update if not site_id 1st in list & a site_id exists!
+modules/s3db/pr.py,4257,marker,@ToDo,@todo: adapt deduplicator once we allow multiple
+modules/s3db/pr.py,4293,marker,TODO,TODO consider combining with pr_person_slot
+modules/s3db/pr.py,4294,marker,TODO,TODO make person component
+modules/s3db/pr.py,4298,marker,TODO,TODO require additional fields (see rrule):
+modules/s3db/pr.py,4397,marker,TODO,TODO setting to terminate (=set end_date) rather than delete?
+modules/s3db/pr.py,4439,marker,TODO,TODO add start date (today)
+modules/s3db/pr.py,5171,marker,TODO,"999: T(""Registration Card (system-generated)""), # TODO deprecate"
+modules/s3db/pr.py,5276,marker,TODO,TODO documentation + DRY
+modules/s3db/pr.py,6593,marker,TODO,TODO improve for email?
+modules/s3db/pr.py,6821,marker,@ToDo,"@ToDo: Be able to see who has been messaged, whether messages bounced, receive confirmation responses, etc"
+modules/s3db/pr.py,7093,marker,@ToDo,"@ToDo: be able to configure additional fields here, like:"
+modules/s3db/pr.py,7265,marker,TODO,TODO: Rewrite as CRUD method
+modules/s3db/pr.py,7614,marker,TODO,TODO make inline-editable this one too
+modules/s3db/pr.py,7774,marker,@ToDo,@ToDo
+modules/s3db/pr.py,8191,marker,TODO,TODO update descendant paths only if the role is a OU role
+modules/s3db/pr.py,8216,marker,TODO,TODO update descendant paths only if the role is a OU role
+modules/s3db/pr.py,8977,marker,TODO,- currently used by BulkImporter.import_feeds (TODO move there?)
+modules/s3db/pr.py,9445,marker,@ToDo,"@todo: support ""other"" gender"
+modules/s3db/proc.py,42,marker,@ToDo,@ToDo: Link Table to Projects
+modules/s3db/proc.py,94,marker,@ToDo,@ToDo: Do we want more than 1 supplier per Plan?
+modules/s3db/proc.py,95,marker,@ToDo,@ToDo: Filter to orgs of type 'supplier'
+modules/s3db/proc.py,103,marker,@ToDo,@ToDo: Add estimated shipping costs
+modules/s3db/proc.py,124,marker,@ToDo,@ToDo: Move these to controller r.interactive?
+modules/s3db/proc.py,160,marker,@ToDo,@ToDo: Move this into a Currency Widget
+modules/s3db/proc.py,267,marker,@ToDo,@ToDo: Link to inv_send
+modules/s3db/proc.py,268,marker,@ToDo,@ToDo: Link to req_req
+modules/s3db/proc.py,338,marker,@ToDo,@ToDo: Move these to controller r.interactive?
+modules/s3db/proc.py,379,marker,@ToDo,@ToDo: Move this into a Currency Widget
+modules/s3db/project.py,652,marker,@ToDo,@ToDo: Browse by Year
+modules/s3db/project.py,681,marker,@ToDo,@ToDo: Create a URL to the project_polygons custom method & use that
+modules/s3db/project.py,682,marker,@ToDo,@ToDo: Pass through attributes that we don't need for the 1st level of mapping
+modules/s3db/project.py,720,marker,@ToDo,@ToDo: complete
+modules/s3db/project.py,749,marker,@ToDo,@ToDo
+modules/s3db/project.py,930,marker,@ToDo,@ToDo: Split project_id & project_location_id to separate Link Tables
+modules/s3db/project.py,1194,marker,@ToDo,@ToDo: Bulk inc Translation
+modules/s3db/project.py,1595,marker,@ToDo,@ToDo: This is only suitable for deployments with a few projects
+modules/s3db/project.py,2616,marker,@ToDo,@ToDo: Move to compute using stats_year
+modules/s3db/project.py,2924,marker,@ToDo,@ToDo: Deprecate: replace with computed field
+modules/s3db/project.py,2972,marker,@ToDo,@ToDo: deployment_setting to allow project Locations to be
+modules/s3db/project.py,3348,marker,@ToDo,"@ToDo: When Activity is linked to a Project, ensure these stay in sync"
+modules/s3db/project.py,4708,marker,@ToDo,@ToDo: Migrate to stats_year_options()
+modules/s3db/project.py,4799,marker,@ToDo,@ToDo: Move to Static
+modules/s3db/project.py,5351,marker,@ToDo,@ToDo: use a dummy logo image
+modules/s3db/project.py,5358,marker,@ToDo,@ToDo: Consider using S3NavigationItem to hide the auth-related parts
+modules/s3db/project.py,5459,marker,@ToDo,@ToDo: use a dummy logo image
+modules/s3db/project.py,5472,marker,@ToDo,@ToDo: Consider using S3NavigationItem to hide the auth-related parts
+modules/s3db/project.py,5582,marker,@ToDo,@ToDo: Support more than just the Wrike/MCOP statuses
+modules/s3db/project.py,5607,marker,@ToDo,# @ToDo: use a dummy logo image
+modules/s3db/project.py,5614,marker,@ToDo,@ToDo: Consider using S3NavigationItem to hide the auth-related parts
+modules/s3db/req.py,137,marker,@ToDo,"@ToDo: Colour code the priority text - red, orange, green"
+modules/s3db/req.py,266,marker,TODO,TODO event_id (for multi-event management)
+modules/s3db/req.py,303,marker,TODO,TODO site_id (default site for item deliveries)
+modules/s3db/req.py,582,marker,TODO,TODO req_need_skill_person: Person assigned to specific skill requirement
+modules/s3db/req.py,621,marker,TODO,TODO alternative representation of need_id to include
+modules/s3db/req.py,624,marker,TODO,TODO date field
+modules/s3db/req.py,625,marker,TODO,TODO location_id
+modules/s3db/req.py,643,marker,TODO,TODO status history
+modules/s3db/req.py,654,marker,TODO,"TODO onaccept to update need status, and track changes"
+modules/s3db/req.py,663,marker,TODO,TODO CRUD Strings
+modules/s3db/req.py,664,marker,TODO,TODO rheader including assignments and actions performed
+modules/s3db/req.py,672,marker,TODO,TODO requires
+modules/s3db/req.py,673,marker,TODO,TODO represent
+modules/s3db/req.py,676,marker,TODO,TODO filter to teams
+modules/s3db/req.py,683,marker,TODO,TODO requires
+modules/s3db/req.py,684,marker,TODO,TODO represent
+modules/s3db/req.py,686,marker,TODO,"CommentsField(), # TODO use for feedback"
+modules/s3db/req.py,1069,marker,@ToDo,@ToDo: Set this in Update forms? Dedicated 'Receive' button?
+modules/s3db/req.py,1244,marker,@ToDo,@ToDo: id gets stripped in _select_field
+modules/s3db/req.py,1270,marker,@ToDo,@ToDo: Allow a single column to support different components based on type
+modules/s3db/req.py,1272,marker,@ToDo,@ToDo: Include Qty too (Computed VF in component?)
+modules/s3db/req.py,1427,marker,TODO,TODO document parameters
+modules/s3db/req.py,1428,marker,TODO,TODO S3Represent
+modules/s3db/req.py,1479,marker,@ToDo,@ToDo: figure out how!
+modules/s3db/req.py,1648,marker,@ToDo,@ToDo:
+modules/s3db/req.py,2199,marker,@ToDo,@ToDo: Think about branches
+modules/s3db/req.py,2342,marker,@ToDo,@ToDo: Widget
+modules/s3db/req.py,2438,marker,@ToDo,@ToDo: Move this into a Currency Widget for the pack_value field
+modules/s3db/req.py,2454,marker,@ToDo,@ToDo: Distinguish between:
+modules/s3db/req.py,2525,marker,@ToDo,@ToDo: Make this page a component of req_item
+modules/s3db/req.py,2571,marker,@ToDo,@ToDo: default realm to that of the req_id
+modules/s3db/req.py,2668,marker,FIXME,FIXME shouldn't this also update the committed/in-transit/fulfilled
+modules/s3db/req.py,2722,marker,TODO,TODO better docstring
+modules/s3db/req.py,2723,marker,TODO,TODO There should be better control of this feature - currently this only works
+modules/s3db/req.py,2833,marker,@ToDo,@ToDo: Add a minimum competency rating?
+modules/s3db/req.py,2888,marker,@ToDo,@ToDo: Activate based on a deployment_setting
+modules/s3db/req.py,2916,marker,@ToDo,@ToDo: Produce a custom controller like req_item_inv_item?
+modules/s3db/req.py,2923,marker,@ToDo,@ToDo: default realm to that of the req_id
+modules/s3db/req.py,3050,marker,@ToDo,@ToDo: Fire onaccept which may send them a notification?
+modules/s3db/req.py,3058,marker,@ToDo,@ToDo: S3Represent
+modules/s3db/req.py,3441,marker,@ToDo,@ToDo: Calculate this from line items in Item Commits
+modules/s3db/req.py,3447,marker,@ToDo,@ToDo: Move this into a Currency Widget for the value field
+modules/s3db/req.py,3532,marker,@ToDo,@ToDo: Allow a single column to support different components based on type
+modules/s3db/req.py,3533,marker,@ToDo,@ToDo: Include Qty too (Computed VF in component?)
+modules/s3db/req.py,3684,marker,@ToDo,@ToDo: Update the req_item_id in the commit_item if the req_id of the commit is changed
+modules/s3db/req.py,3723,marker,TODO,return {# Used by commit_req() controller (TODO make module-global then?)
+modules/s3db/req.py,3846,marker,@ToDo,@ToDo: Fix this before enabling
+modules/s3db/req.py,3859,marker,FIXME,FIXME not working
+modules/s3db/req.py,4018,marker,TODO,TODO document parameters
+modules/s3db/req.py,4019,marker,TODO,TODO S3Represent
+modules/s3db/req.py,4112,marker,TODO,Must check all items in the req (TODO really?)
+modules/s3db/req.py,4232,marker,@ToDo,@ToDo: Mark Person's allocation status as 'Committed'
+modules/s3db/req.py,4323,marker,@ToDo,@ToDo: Provide a way for the committer to specify this
+modules/s3db/req.py,4422,marker,TODO,TODO improve structure/readability
+modules/s3db/req.py,4562,marker,@ToDo,@ToDo: Create the 'incoming' function if we need this!
+modules/s3db/req.py,4745,marker,@ToDo,@ToDo: restrict to those which we've not already committed/sent?
+modules/s3db/req.py,4840,marker,@ToDo,@ToDo: Identify if we have stock items which match the commit items
+modules/s3db/req.py,5112,marker,@ToDo,@ToDo: Optionally Filter by Site
+modules/s3db/req.py,5114,marker,@ToDo,@ToDo: Check Availability
+modules/s3db/s3.py,124,marker,@ToDo,@todo
+modules/s3db/s3.py,532,marker,@ToDo,- @ToDo: Check for Reserved Words
+modules/s3db/sit.py,60,marker,@ToDo,situation_types = Storage(# @ToDo: Deprecate
+modules/s3db/sit.py,157,marker,@ToDo,@ToDo: Bulk
+modules/s3db/sit.py,158,marker,@ToDo,@ToDo: Also show Timestamp of when seen there
+modules/s3db/stats.py,77,marker,@ToDo,@ToDo; Deprecate
+modules/s3db/stats.py,136,marker,@ToDo,@ToDo: Deprecate
+modules/s3db/stats.py,171,marker,@ToDo,@ToDo: This will need to be a datetime for some usecases
+modules/s3db/stats.py,272,marker,@ToDo,@ToDo: Don't aggregate data for locations which don't exist in time window
+modules/s3db/stats.py,467,marker,@ToDo,@ToDo: Wrapper function to call this for the record linked
+modules/s3db/stats.py,473,marker,@ToDo,@ToDo: deployment_setting
+modules/s3db/stats.py,627,marker,@ToDo,@ToDo: deployment_setting for whether records need to be approved
+modules/s3db/stats.py,671,marker,@ToDo,@ToDo: onapprove/onaccept wrapper function for other workflows.
+modules/s3db/stats.py,686,marker,@ToDo,@ToDo: Add test cases to modules/unit_tests/s3db/stats.py
+modules/s3db/stats.py,744,marker,@ToDo,@ToDo: deployment_setting for whether records need to be approved
+modules/s3db/stats.py,1022,marker,@ToDo,@ToDo: Optimise by rewriting as custom routine rather than using this wrapper
+modules/s3db/stats.py,1101,marker,@ToDo,@ToDo: deployment_setting for whether records need to be approved
+modules/s3db/stats.py,1311,marker,@ToDo,@ToDo: Add Organisation?
+modules/s3db/stats.py,1389,marker,@ToDo,@ToDo: Deprecate
+modules/s3db/stats.py,1633,marker,@ToDo,@ToDo: use auth.s3_accessible_query
+modules/s3db/supply.py,62,marker,@ToDo,@ToDo: Put the most common patterns at the top to optimise
+modules/s3db/supply.py,100,marker,TODO,TODO not useful with org-specific catalogs:
+modules/s3db/supply.py,111,marker,TODO,TODO No point translating catalog names?
+modules/s3db/supply.py,115,marker,TODO,TODO Modify uniqueness requirement
+modules/s3db/supply.py,239,marker,TODO,TODO drop this field
+modules/s3db/supply.py,659,marker,TODO,TODO OptionsFilters for catalog/category
+modules/s3db/supply.py,668,marker,TODO,TODO this should be a range filter?
+modules/s3db/supply.py,770,marker,TODO,TODO should reference another table for normalising pack names
+modules/s3db/supply.py,794,marker,@ToDo,@ToDo: Move this into a Currency Widget for the pack_value field
+modules/s3db/supply.py,895,marker,@ToDo,"@ToDo: Enforce ""Required"" for imports"
+modules/s3db/supply.py,896,marker,@ToDo,@ToDo: Populate based on item_id in controller instead of IS_ONE_OF_EMPTY_SELECT
+modules/s3db/supply.py,1620,marker,TODO,TODO Drop add-link?
+modules/s3db/supply.py,2892,marker,@ToDo,@ToDo: Assets and req_items
+modules/s3db/supply.py,2955,marker,@ToDo,@ToDo: Assets and req_items
+modules/s3db/supply.py,3011,marker,@ToDo,@ToDo: Assets and req_items
+modules/s3db/supply.py,3115,marker,@ToDo,@ToDo: Assets and req_items
+modules/s3db/supply.py,3249,marker,@ToDo,@ToDo: Migrate JS to Static as part of migrating this to an
+modules/s3db/supply.py,3292,marker,@ToDo,@ToDo: Allow VirtualFields to be used to Group Reports
+modules/s3db/supply.py,3345,marker,@ToDo,@ToDo: Other Site types (how to do this as a big Join?)
+modules/s3db/supply.py,3358,marker,@ToDo,@ToDo: Assets & Req_Items
+modules/s3db/supply.py,3359,marker,@ToDo,@ToDo: Try to do this as a Join?
+modules/s3db/supply.py,3415,marker,@ToDo,5 = Status (@ToDo: Assets & Req Items)
+modules/s3db/supply.py,3420,marker,@ToDo,@ToDo: Hide options which are no longer relevant because
+modules/s3db/sync.py,436,marker,TODO,TODO use standard delete cascade
+modules/s3db/sync.py,451,marker,@ToDo,@todo: remove scheduler_task entry as well
+modules/s3db/sync.py,1222,marker,@ToDo,@ToDo: Migrate to S3Represent
+modules/s3db/sync.py,1543,marker,TODO,TODO perform archive creation async?
+modules/s3db/sync.py,1585,marker,TODO,"TODO if archive is currently being built (async),"
+modules/s3db/transport.py,177,marker,@ToDo,@ToDo: Expose Elevation & Lat/Lon to Widget
+modules/s3db/transport.py,254,marker,@ToDo,@ToDo: put storage type inline
+modules/s3db/transport.py,272,marker,@ToDo,@ToDo: put units inline
+modules/s3db/usr.py,147,marker,TODO,TODO
+modules/s3db/vehicle.py,64,marker,@ToDo,@ToDo: deployment_setting for use of Code
+modules/s3db/vol.py,1460,marker,@ToDo,@ToDo: Remove this now that we have it in Events?
+modules/s3db/vol.py,1515,marker,@ToDo,"@ToDo: Allow this method too, if we can do so safely"
+modules/s3db/vol.py,1660,marker,@ToDo,"@ToDo: Allow this method too, if we can do so safely"
+modules/s3db/vol.py,1789,marker,@ToDo,@ToDo: Re-implement using http://eden.sahanafoundation.org/wiki/S3SQLForm
+modules/s3db/vol.py,1822,marker,@ToDo,@ToDo: Proper Widget to do this inline
+modules/s3db/water.py,215,marker,@ToDo,@ToDo: Link together ones on same river with upstream/downstream relationships
+modules/s3migration.py,100,marker,@ToDo,@ToDo: Function to do selective additional prepop
+modules/s3migration.py,153,marker,@ToDo,@ToDo: Set to False until we migrate
+modules/s3migration.py,228,marker,@ToDo,@ToDo: Option to use a temporary DB in Postgres/MySQL as this takes
+modules/s3migration.py,551,marker,@ToDo,@ToDo: Do prepops of new tables
+modules/s3migration.py,585,marker,@ToDo,@ToDo: Support tuples
+modules/s3migration.py,610,marker,@ToDo,@ToDo: Support tuples
+modules/s3migration.py,723,marker,@ToDo,@ToDo: http://www.sqlite.org/lang_altertable.html
+modules/s3migration.py,827,marker,@ToDo,@ToDo: http://www.sqlite.org/lang_altertable.html
+modules/s3migration.py,903,marker,@ToDo,@ToDo: http://www.sqlite.org/lang_altertable.html
+modules/s3migration.py,942,marker,@ToDo,@ToDo: http://www.sqlite.org/lang_altertable.html
+modules/s3migration.py,987,marker,@ToDo,@ToDo: http://www.sqlite.org/lang_altertable.html
+modules/templates/BETRA/config.py,53,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/BETRA/customise/hrm.py,134,marker,TODO,TODO Adjust filters
+modules/templates/BETRA/customise/org.py,42,marker,TODO,TODO filter form
+modules/templates/BETRA/customise/org.py,43,marker,TODO,TODO CRUD string translations
+modules/templates/BETRA/rheaders.py,122,marker,TODO,TODO this should only be a link in Manage-perspective
+modules/templates/DIRECT/Sarvodaya/config.py,35,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/DIRECT/config.py,72,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/DIRECT/customise/hrm.py,133,marker,TODO,TODO Adjust filters
+modules/templates/DIRECT/customise/pr.py,28,marker,TODO,TODO limit to organisations the user can
+modules/templates/DIRECT/customise/pr.py,39,marker,TODO,TODO contact name
+modules/templates/DIRECT/customise/pr.py,40,marker,TODO,TODO contact phone#
+modules/templates/DIRECT/customise/pr.py,48,marker,TODO,"TODO Custom rheader exposing status, needs assignments and deployments (hrm/group only)"
+modules/templates/DIRECT/menus.py,387,marker,TODO,"M(""Map"", m=""map""), # TODO needs location context"
+modules/templates/DRKCM/anonymize.py,183,marker,TODO,TODO family membership
+modules/templates/DRKCM/config.py,77,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/DRKCM/customise/dvr.py,223,name/text,,"if r.component_name == ""todo"":"
+modules/templates/DRKCM/customise/pr.py,201,name/text,,def configure_person_components(use_todos=None):
+modules/templates/DRKCM/customise/pr.py,208,name/text,,if use_todos is None:
+modules/templates/DRKCM/customise/pr.py,209,name/text,,"use_todos = get_ui_options().get(""case_use_tasks"")"
+modules/templates/DRKCM/customise/pr.py,211,name/text,,if use_todos:
+modules/templates/DRKCM/customise/pr.py,212,name/text,,Add ToDo-list component
+modules/templates/DRKCM/customise/pr.py,218,name/text,,"dvr_note = {""name"": ""todo"","
+modules/templates/DRKCM/customise/pr.py,777,name/text,,"elif r.component_name == ""todo"":"
+modules/templates/DRKCM/customise/pr.py,808,name/text,,"configure_person_components(use_todos = ui_options_get(""case_use_tasks""))"
+modules/templates/DRKCM/customise/pr.py,872,name/text,,"elif r.component_name == ""todo"" and r.component_id:"
+modules/templates/DRKCM/customise/pr.py,895,name/text,,"""todo"": False,"
+modules/templates/DRKCM/customise/pr.py,898,name/text,,Set PDF export parameters for ToDos
+modules/templates/DRKCM/customise/pr.py,900,name/text,,"if len(args) > 1 and args[1][:4] == ""todo"":"
+modules/templates/DRKCM/customise/pr.py,901,name/text,,"attr[""pdf_title""] = ""ToDo"""
+modules/templates/DRKCM/customise/pr.py,902,name/text,,"attr[""pdf_filename""] = ""todos.pdf"""
+modules/templates/DRKCM/helpers.py,449,marker,@ToDo,@todo: generalize/move to core/tools?
+modules/templates/DRKCM/menus.py,61,name/text,,"MM(""ToDo"", c=""project"", f=""task""),"
+modules/templates/DRKCM/rheaders.py,105,name/text,,"tabs.append((T(""ToDo""), ""todo""))"
+modules/templates/Data/config.py,48,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/Disease/Ebola/ebola.cases.update.py,50,marker,@ToDo,@ToDo:
+modules/templates/Disease/Ebola/ebola.cases.update.py,62,marker,@ToDo,@todo write the remote file to a temp file and then pass to load_workbook
+modules/templates/Disease/Ebola/ebola.cases.update.py,291,marker,@ToDo,@ToDo: Diff to just more recent data
+modules/templates/Disease/config.py,49,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/Disease/controllers.py,108,marker,@ToDo,@ToDo: Move to CSS
+modules/templates/GIMS/config.py,85,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/GIMS/controllers.py,225,marker,TODO,TODO cancel-button?
+modules/templates/GIMS/controllers.py,291,marker,TODO,TODO redirect to the org instead?
+modules/templates/GIMS/customise/cr.py,402,marker,TODO,TODO need end date for proper timeplot report
+modules/templates/GIMS/models/cr.py,238,marker,TODO,TODO deprecate:
+modules/templates/GIMS/models/cr.py,457,marker,TODO,TODO deprecate:
+modules/templates/MRCMS/config.py,77,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/MRCMS/config.py,470,marker,TODO,TODO Remove since inv disabled?
+modules/templates/MRCMS/config.py,521,marker,TODO,TODO Remove since project disabled?
+modules/templates/MRCMS/config.py,550,marker,TODO,TODO Remove since REQ disabled
+modules/templates/MRCMS/customise/cr.py,818,marker,TODO,"TODO replace with default_case_shelter, using viewing"
+modules/templates/MRCMS/customise/dvr.py,109,marker,TODO,TODO replace this by a formal takeover-procedure
+modules/templates/MRCMS/customise/dvr.py,316,marker,TODO,TODO filter to open cases
+modules/templates/MRCMS/customise/dvr.py,605,marker,TODO,TODO add case status filter
+modules/templates/MRCMS/customise/dvr.py,1078,marker,TODO,TODO render as link to person if not XLS
+modules/templates/MRCMS/customise/dvr.py,1230,marker,TODO,TODO filter case event exclusion to types of same org
+modules/templates/MRCMS/customise/dvr.py,1397,marker,TODO,TODO integrate in pr_person_controller?
+modules/templates/MRCMS/customise/hrm.py,138,marker,TODO,TODO Adjust filters
+modules/templates/MRCMS/customise/org.py,43,marker,TODO,TODO filter form
+modules/templates/MRCMS/customise/org.py,44,marker,TODO,TODO CRUD string translations
+modules/templates/MRCMS/customise/pr.py,32,marker,TODO,TODO refactor with event class instead of event code
+modules/templates/MRCMS/customise/pr.py,469,marker,TODO,TODO Replace by suitable model:
+modules/templates/MRCMS/customise/pr.py,768,marker,TODO,"TODO age, # not default"
+modules/templates/MRCMS/customise/pr.py,773,marker,TODO,"TODO residence status / permit, # not default"
+modules/templates/MRCMS/customise/pr.py,782,marker,TODO,"TODO presence (at assigned shelter), # not default"
+modules/templates/MRCMS/customise/pr.py,1097,marker,TODO,TODO review + refactor
+modules/templates/MRCMS/customise/pr.py,1638,marker,TODO,TODO person-tab of patient file
+modules/templates/MRCMS/customise/pr.py,1651,marker,TODO,TODO review + refactor
+modules/templates/MRCMS/customise/project.py,4,marker,TODO,TODO Drop?
+modules/templates/MRCMS/customise/supply.py,280,marker,TODO,=> special multi-tenancy with catalog separation (TODO make this a generic option?)
+modules/templates/MRCMS/idcards.py,225,marker,TODO,entry_id = dtable.insert(**entry) # TODO postprocess create?
+modules/templates/MRCMS/idcards.py,360,marker,TODO,TODO docstring
+modules/templates/MRCMS/idcards.py,605,marker,TODO,TODO consider pair-formatting:
+modules/templates/MRCMS/idcards.py,1084,marker,TODO,TODO do not draw if transitory unit?
+modules/templates/MRCMS/idcards.py,1502,marker,TODO,TODO do not draw if transitory unit?
+modules/templates/MRCMS/idcards.py,1754,marker,TODO,TODO do not draw if transitory unit?
+modules/templates/MRCMS/patient.py,108,marker,TODO,TODO log this for audit
+modules/templates/MRCMS/reports.py,1067,marker,TODO,TODO move into tools/represent
+modules/templates/MRCMS/reports.py,1792,marker,TODO,TODO update docstring
+modules/templates/MRCMS/reports.py,1806,marker,TODO,"TODO Simplify (single table), or rename item/data variables"
+modules/templates/MRCMS/reports.py,1859,marker,TODO,TODO simplify (single table)
+modules/templates/MRCMS/reports.py,1905,marker,TODO,TODO update docstring
+modules/templates/MRCMS/reports.py,1923,marker,TODO,TODO update docstring
+modules/templates/MRCMS/reports.py,1959,marker,TODO,TODO Update docstring
+modules/templates/MRCMS/rheaders.py,205,marker,TODO,TODO hide restricted fields for non-privileged roles
+modules/templates/MRCMS/rheaders.py,206,marker,TODO,TODO include case organisation for users with cross-org permissions
+modules/templates/MRCMS/rheaders.py,209,marker,TODO,"(T(""Principal Ref.No.""), case_reference),    # TODO restricted"
+modules/templates/MRCMS/rheaders.py,217,marker,TODO,"(T(""Size of Family""), household_size),       # TODO restricted"
+modules/templates/MRCMS/rheaders.py,218,marker,TODO,"(T(""Last seen on""), last_seen_on),           # TODO restricted"
+modules/templates/MRCMS/rheaders.py,264,marker,TODO,TODO this should only be a link in Manage-perspective
+modules/templates/MRCMS/shelter.py,184,marker,TODO,TODO Move styles into theme
+modules/templates/MRCMS/shelter.py,346,marker,TODO,TODO verify user is permitted to read cases of the shelter org
+modules/templates/MRCMS/shelter.py,347,marker,TODO,"TODO if not permitted to read cases, show anonymous"
+modules/templates/MRCMS/shelter.py,348,marker,TODO,TODO show_links always true if permitted
+modules/templates/MRCMS/shelter.py,557,marker,TODO,TODO also show capacity/occupancy data
+modules/templates/MRCMS/shelter.py,1246,marker,TODO,TODO implement planning horizon?
+modules/templates/RLP/config.py,74,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/RLP/config.py,485,marker,TODO,TODO adjust list_fields to what is necessary
+modules/templates/RLP/config.py,486,marker,TODO,TODO use simplified form
+modules/templates/RLP/config.py,810,marker,TODO,TODO show pool type (needs S3Represent)
+modules/templates/RLP/controllers.py,360,marker,TODO,TODO cancel-button?
+modules/templates/RLP/controllers.py,747,marker,@ToDo,@ToDo: Either move Address into LocationSelector or make a variant of geocoder.js to match these IDs
+modules/templates/RLP/notifications.py,396,marker,TODO,TODO: unused - deprecate?
+modules/templates/RLP/notifications.py,1050,marker,TODO,TODO minify?
+modules/templates/RLPPTM/config.py,92,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/RLPPTM/controllers.py,845,marker,@ToDo,@todo: need a better algorithm to determine total_rows
+modules/templates/RLPPTM/controllers.py,972,marker,TODO,TODO cancel-button?
+modules/templates/RLPPTM/controllers.py,1902,marker,TODO,TODO cancel-button?
+modules/templates/RLPPTM/controllers.py,1968,marker,TODO,TODO redirect to the org instead?
+modules/templates/RLPPTM/customise/disease.py,136,marker,TODO,TODO move to lookup table?
+modules/templates/RLPPTM/customise/inv.py,330,marker,TODO,TODO allow editing but look up acceptable recipients
+modules/templates/RLPPTM/dcc.py,222,marker,TODO,TODO make sure these errors appear in the scheduler logs
+modules/templates/RLPPTM/helpers.py,1428,marker,TODO,TODO cancel-button?
+modules/templates/RLPPTM/helpers.py,1475,marker,TODO,TODO language => use default language
+modules/templates/RLPPTM/requests.py,388,marker,TODO,TODO must have a form key
+modules/templates/RLPPTM/requests.py,577,marker,TODO,- TODO generalize as supply_ShipmentCodeRepresent?
+modules/templates/SAFIRE/config.py,45,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/templates/SAFIRE/config.py,340,marker,@ToDo,@ToDo: Add Zone
+modules/templates/SAFIRE/config.py,546,marker,@ToDo,@ToDo: Move this to SAFIRE/SC
+modules/templates/SAFIRE/config.py,578,marker,@ToDo,@ToDo: i18n
+modules/templates/SAFIRE/config.py,827,marker,@ToDo,@ToDo: i18n
+modules/templates/SAFIRE/config.py,1147,marker,@ToDo,@ToDo: i18n
+modules/templates/default/config.py,106,marker,@ToDo,"@ToDo: Extend to all optional Profile settings: Homepage, Mobile Phone, Image"
+modules/templates/default/config.py,277,marker,@ToDo,@ToDo: Move into gis_config?
+modules/templates/default/config.py,1229,marker,@ToDo,@ToDo: Have the system automatically enable migrate if a module is enabled
+modules/templates/default/parser.py,396,marker,@ToDo,@ToDo: Check for an existing location in DB
+modules/templates/default/parser.py,417,marker,@ToDo,@ToDo: Include URL?
+modules/templates/default/parser.py,491,marker,@ToDo,@todo: parameter description?
+modules/templates/skeleton/config.py,52,marker,@ToDo,settings.gis.postcode_selector = False # @ToDo: Vary by country (include in the gis_config!)
+modules/toposortmf.py,8,marker,TODO,TODO: The use of this code needs to be okayed by someone.
+modules/toposortmf.py,47,marker,TODO,"TODO, actually do that..."
+modules/unit_tests/core/methods/anonymize.py,180,marker,TODO,TODO improve/extend
+modules/unit_tests/core/resource/resource.py,3000,marker,@ToDo,Disabled - @todo: must create test records (otherwise component can be
+modules/unit_tests/core/tools/utils.py,28,marker,@ToDo,@todo: restore with a different list:reference
+modules/unit_tests/core/tools/utils.py,42,marker,@ToDo,@todo: restore with a different list:reference
+modules/unit_tests/core/tools/utils.py,49,marker,@ToDo,@todo: restore with a different list:reference
+modules/unit_tests/core/tools/validators.py,295,marker,@ToDo,@todo: move into s3db/org tests?
+modules/unit_tests/core/tools/validators.py,393,marker,@ToDo,"@todo: this is still recognized as valid, as is ""-1"""
+static/scripts/tools/mergejs.py,38,marker,TODO,TODO: Allow files to be excluded. e.g. `Crossbrowser/DebugMode.js`?
+static/scripts/tools/mergejs.py,39,marker,TODO,TODO: Report error when dependency can not be found rather than KeyError.
+static/scripts/tools/mergejs.py,49,marker,TODO,"RE_REQUIRE = ""@requires:? (.*)\n"" # TODO: Ensure in comment?"
+static/scripts/tools/mergejs.py,73,marker,TODO,TODO: Cache?
+static/scripts/tools/mergejs.py,178,marker,TODO,TODO: Do import when we walk the directories above?
+static/scripts/tools/mergejs.py,184,marker,TODO,"content = open(fullpath, ""U"").read() # TODO: Ensure end of line @ EOF?"
+static/scripts/tools/mergejs.py,185,marker,TODO,"files[filepath] = SourceFile(filepath, content) # TODO: Chop path?"
+static/scripts/tools/mergejs.py,210,marker,TODO,"content = open(fullpath, ""U"").read() # TODO: Ensure end of line @ EOF?"
+static/scripts/tools/mergejs.py,211,marker,TODO,"files[path] = SourceFile(path, content) # TODO: Chop path?"
+static/scripts/tools/mergejsmf.py,74,marker,TODO,TODO: Allow files to be excluded. e.g. `Crossbrowser/DebugMode.js`?
+static/scripts/tools/mergejsmf.py,75,marker,TODO,TODO: Report error when dependency can not be found rather than KeyError.
+static/scripts/tools/mergejsmf.py,83,marker,TODO,"RE_REQUIRE = ""@requires (.*)\n"" # TODO: Ensure in comment?"
+static/scripts/tools/mergejsmf.py,103,marker,TODO,TODO: Cache?
+static/scripts/tools/mergejsmf.py,189,marker,TODO,TODO: Do import when we walk the directories above?
+static/scripts/tools/mergejsmf.py,201,marker,TODO,"content = open(fullpath, ""U"").read() # TODO: Ensure end of line @ EOF?"
+static/scripts/tools/mergejsmf.py,202,marker,TODO,"files[filepath] = SourceFile(filepath, content) # TODO: Chop path?"
+static/scripts/tools/mergejsmf.py,238,marker,TODO,"content = open(fullpath, ""U"").read() # TODO: Ensure end of line @ EOF?"
+static/scripts/tools/mergejsmf.py,239,marker,TODO,"files[filepath] = SourceFile(filepath, content) # TODO: Chop path?"
+static/scripts/tools/restore.py,64,marker,TODO,TODO parametrize
+static/scripts/tools/topo.py,93,marker,@ToDo,@ToDo: Add a warning to the wiki about not putting cycles in
+static/scripts/tools/topo.py,266,marker,@ToDo,@ToDo: Command line doesn't yet have args for direct MySQL version.
+static/scripts/tools/toposortmf.py,8,marker,TODO,TODO: The use of this code needs to be okayed by someone.
+static/scripts/tools/toposortmf.py,47,marker,TODO,"TODO, actually do that..."
