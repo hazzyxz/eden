@@ -3911,8 +3911,6 @@
 'Transported by': 'نقل بواسطة',
 'Tree and Mangrove Planting': 'زراعة الأشجار ومان غروف',
 'Tropical Storm': 'عاصفة استوائية',
-'Tropo Settings': 'إعداداتTropo',
-'Tropo settings updated': 'تم تحديث إعدادات Tropo',
 'Truck': 'شاحنة',
 'Tsunami': 'تسونامي',
 'Tuesday': 'الثلاثاء',

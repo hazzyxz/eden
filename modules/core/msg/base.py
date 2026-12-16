@@ -125,7 +125,6 @@ class S3Msg:
         # SMS Gateways
         self.GATEWAY_OPTS = {"MODEM":   T("Modem"),
                              "SMTP":    T("SMTP"),
-                             "TROPO":   T("Tropo"),
                              # Currently only available for Inbound
                              #"TWILIO":  T("Twilio"),
                              "WEB_API": T("Web API"),
@@ -492,7 +491,6 @@ class S3Msg:
         def dispatch_to_pe_id(pe_id,
                               subject,
                               message,
-                              outbox_id,
                               message_id,
                               attachments = [],
                               organisation_id = None,
@@ -509,7 +507,6 @@ class S3Msg:
                     pe_id: the pe_id
                     subject: the message subject
                     message: the message body
-                    outbox_id: the outbox record ID
                     message_id: the message_id
                     organisation_id: the organisation_id (for SMS)
                     contact_method: the contact method
@@ -570,13 +567,6 @@ class S3Msg:
                                                        message,
                                                        channel_id)
 
-                    elif outgoing_sms_handler == "msg_sms_tropo_channel":
-                        # NB This does not mean the message is sent
-                        return self.send_sms_via_tropo(outbox_id,
-                                                       message_id,
-                                                       address,
-                                                       message,
-                                                       channel_id)
             return False
 
         outbox = s3db.msg_outbox
@@ -726,7 +716,6 @@ class S3Msg:
                     status = dispatch_to_pe_id(pe_id,
                                                subject,
                                                message,
-                                               row.id,
                                                message_id,
                                                organisation_id = organisation_id,
                                                from_address = from_address,
@@ -1248,69 +1237,6 @@ class S3Msg:
             return result
         except:
             return False
-
-    #-------------------------------------------------------------------------------------------------
-    def send_sms_via_tropo(self,
-                           row_id,
-                           message_id,
-                           recipient,
-                           message,
-                           network = "SMS",
-                           channel_id = None,
-                           ):
-        """
-            Send a URL request to Tropo to pick a message up
-        """
-
-        db = current.db
-        s3db = current.s3db
-        table = s3db.msg_tropo_channel
-
-        base_url = "http://api.tropo.com/1.0/sessions"
-        action = "create"
-
-        if channel_id:
-            query = (table.channel_id == channel_id)
-        else:
-            query = (table.enabled == True)
-        tropo_settings = db(query).select(table.token_messaging,
-                                          limitby = (0, 1)
-                                          ).first()
-        if tropo_settings:
-            tropo_token_messaging = tropo_settings.token_messaging
-            #tropo_token_voice = tropo_settings.token_voice
-        else:
-            return
-
-        if network == "SMS":
-            recipient = self.sanitise_phone(recipient, channel_id)
-
-        try:
-            s3db.msg_tropo_scratch.insert(row_id = row_id,
-                                          message_id = message_id,
-                                          recipient = recipient,
-                                          message = message,
-                                          network = network)
-            params = urlencode([("action", action),
-                                ("token", tropo_token_messaging),
-                                ("outgoing", "1"),
-                                ("row_id", row_id)
-                                ])
-            xml = urlopen("%s?%s" % (base_url, params)).read()
-            # Parse Response (actual message is sent as a response to the POST which will happen in parallel)
-            #root = etree.fromstring(xml)
-            #elements = root.getchildren()
-            #if elements[0].text == "false":
-            #    session.error = T("Message sending failed! Reason:") + " " + elements[2].text
-            #    redirect(URL(f='index'))
-            #else:
-            #    session.flash = T("Message Sent")
-            #    redirect(URL(f='index'))
-        except:
-            pass
-
-        # Return False because the API needs to ask us for the messsage again.
-        return False
 
     # -------------------------------------------------------------------------
     def send_sms_by_pe_id(self,
