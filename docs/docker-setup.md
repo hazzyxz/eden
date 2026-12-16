@@ -11,7 +11,7 @@ Based on `docker-dev-setup` (commit `e520ab036`), using `Dockerfile`, `compose.y
 
 ## Run with Docker Compose
 
-From the repository root, run `docker compose up --build` and open `[http://127.0.0.1:8000/eden](http://127.0.0.1:8000/eden)` (demo accounts use password `testing`: `admin@example.com` and `normaluser@example.com`). Stop with `Ctrl+C` or `docker compose down`.
+From the repository root, run `docker compose up --build` and open [http://127.0.0.1:8000/eden](http://127.0.0.1:8000/eden) (demo accounts use password `testing`: `admin@example.com` and `normaluser@example.com`). Stop with `Ctrl+C` or `docker compose down`.
 
 ## Notes
 

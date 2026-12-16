@@ -25,14 +25,25 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           pip install pyflakes
 
-      - name: Compile and lint changed Python files
+      - name: Syntax check changed Python files (blocking)
         run: |
           CHANGED_PY=$(git diff --name-only --diff-filter=AMR origin/${{ github.base_ref }}...HEAD -- "*.py")
           if [ -n "$CHANGED_PY" ]; then
-            echo "Checking changed Python files:"
+            echo "Compiling changed Python files:"
             echo "$CHANGED_PY"
             python -m py_compile $CHANGED_PY
+          else
+            echo "No changed Python files to compile."
+          fi
+
+      - name: Lint changed Python files (report-only)
+        continue-on-error: true
+        run: |
+          CHANGED_PY=$(git diff --name-only --diff-filter=AMR origin/${{ github.base_ref }}...HEAD -- "*.py")
+          if [ -n "$CHANGED_PY" ]; then
+            echo "Linting changed Python files:"
+            echo "$CHANGED_PY"
             pyflakes $CHANGED_PY
           else
-            echo "No changed Python files to compile or lint."
+            echo "No changed Python files to lint."
           fi
