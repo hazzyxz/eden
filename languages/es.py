@@ -2951,7 +2951,6 @@
 'Good Condition': 'Buena Condición',
 'Good': 'Bueno',
 'Goods Received Note': 'Nota de Bienes Recibidos',
-'Google Cloud Messaging': 'Mensajería en la nube de Google',
 'Google Layer': 'Capa Google',
 'Government UID': 'UID de Gobierno',
 'Government UUID': 'Gobierno UUID',

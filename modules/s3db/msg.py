@@ -32,7 +32,6 @@ __all__ = ("MsgChannelModel",
            "MsgMessageTagModel",
            "MsgEmailModel",
            "MsgMCommonsModel",
-           "MsgGCMModel",
            "MsgParsingModel",
            "MsgRSSModel",
            "MsgSMSModel",
@@ -80,7 +79,6 @@ class MsgChannelModel(DataModel):
         # Super entity: msg_channel
         #
         channel_types = Storage(msg_email_channel = T("Email (Inbound)"),
-                                msg_gcm_channel = T("Google Cloud Messaging"),
                                 msg_mcommons_channel = T("Mobile Commons (Inbound)"),
                                 msg_rss_channel = T("RSS Feed"),
                                 msg_sms_modem_channel = T("SMS Modem"),
@@ -898,81 +896,6 @@ class MsgMCommonsModel(MsgChannelModel):
         # Pass names back to global scope (s3.*)
         #
         #return {}
-
-# =============================================================================
-class MsgGCMModel(MsgChannelModel):
-    """
-        Google Cloud Messaging
-            Channels
-
-        https://developers.google.com/cloud-messaging/
-    """
-
-    names = ("msg_gcm_channel",
-             )
-
-    def model(self):
-
-        T = current.T
-
-        set_method = self.set_method
-
-        # ---------------------------------------------------------------------
-        # GCM Channels
-        #
-        tablename = "msg_gcm_channel"
-        self.define_table(tablename,
-                          # Instance
-                          self.super_link("channel_id", "msg_channel"),
-                          Field("name"),
-                          Field("description"),
-                          Field("enabled", "boolean",
-                                default = True,
-                                label = T("Enabled?"),
-                                represent = s3_yes_no_represent,
-                                ),
-                          #Field("login", "boolean",
-                          #      default = False,
-                          #      label = T("Use for Login?"),
-                          #      represent = s3_yes_no_represent,
-                          #      ),
-                          Field("api_key",
-                                notnull = True,
-                                ),
-                          )
-
-        self.configure(tablename,
-                       onaccept = self.msg_gcm_channel_onaccept,
-                       super_entity = "msg_channel",
-                       )
-
-        set_method("msg_gcm_channel",
-                   method = "enable",
-                   action = self.msg_channel_enable_interactive)
-
-        set_method("msg_gcm_channel",
-                   method = "disable",
-                   action = self.msg_channel_disable_interactive)
-
-        #set_method("msg_gcm_channel",
-        #           method = "poll",
-        #           action = self.msg_channel_poll)
-
-        # ---------------------------------------------------------------------
-        # Pass names back to global scope (s3.*)
-        #
-        #return {}
-
-    # -------------------------------------------------------------------------
-    @classmethod
-    def msg_gcm_channel_onaccept(cls, form):
-
-        if form.vars.enabled:
-            # Ensure only a single account enabled
-            current.db(current.s3db.msg_gcm_channel.id != form.vars.id).update(enabled = False)
-
-        # Normal onaccept processing
-        cls.channel_onaccept(form)
 
 # =============================================================================
 class MsgParsingModel(DataModel):
