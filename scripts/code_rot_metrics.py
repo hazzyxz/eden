@@ -23,8 +23,8 @@ FILES = [
     "modules/pyparsing.py",
 ]
 
-# All tracked Python files, except this script (it must not count itself)
-PYTHON_FILES = ["*.py", ":(exclude)scripts/code_rot_metrics.py"]
+# All tracked Python files, except the scripts/ folder
+PYTHON_FILES = ["*.py", ":(exclude)scripts/"]
 
 
 def run(command):
