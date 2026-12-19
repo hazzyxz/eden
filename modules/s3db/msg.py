@@ -37,7 +37,6 @@ __all__ = ("MsgChannelModel",
            "MsgRSSModel",
            "MsgSMSModel",
            "MsgSMSOutboundModel",
-           "MsgTropoModel",
            "MsgTwilioModel",
            "MsgXFormsModel",
            "MsgBaseStationModel",
@@ -86,7 +85,6 @@ class MsgChannelModel(DataModel):
                                 msg_sms_modem_channel = T("SMS Modem"),
                                 msg_sms_webapi_channel = T("SMS WebAPI (Outbound)"),
                                 msg_sms_smtp_channel = T("SMS via SMTP (Outbound)"),
-                                msg_tropo_channel = T("Tropo"),
                                 msg_twilio_channel = T("Twilio (Inbound)"),
                                 )
 
@@ -1475,7 +1473,6 @@ class MsgSMSModel(DataModel):
         These can be received through a number of different gateways
         - MCommons
         - Modem (@ToDo: Restore this)
-        - Tropo
         - Twilio
     """
 
@@ -1543,7 +1540,6 @@ class MsgSMSOutboundModel(DataModel):
         These can be sent through a number of different gateways
         - Modem
         - SMTP
-        - Tropo
         - Web API (inc Clickatell, MCommons, mVaayoo)
     """
 
@@ -1705,76 +1701,6 @@ class MsgSMSOutboundModel(DataModel):
         configure(tablename,
                   super_entity = "msg_channel",
                   )
-
-        # ---------------------------------------------------------------------
-        # Pass names back to global scope (s3.*)
-        #
-        #return {}
-
-# =============================================================================
-class MsgTropoModel(DataModel):
-    """
-        Tropo can be used to send & receive SMS & XMPP
-
-        https://www.tropo.com
-    """
-
-    names = ("msg_tropo_channel",
-             "msg_tropo_scratch",
-             )
-
-    def model(self):
-
-        #T = current.T
-
-        define_table = self.define_table
-        set_method = self.set_method
-
-        # ---------------------------------------------------------------------
-        # Tropo Channels
-        #
-        tablename = "msg_tropo_channel"
-        define_table(tablename,
-                     self.super_link("channel_id", "msg_channel"),
-                     Field("name"),
-                     Field("description"),
-                     Field("enabled", "boolean",
-                           default = True,
-                           #label = T("Enabled?"),
-                           represent = s3_yes_no_represent,
-                           ),
-                     Field("token_messaging"),
-                     #Field("token_voice"),
-                     )
-
-        self.configure(tablename,
-                       super_entity = "msg_channel",
-                       )
-
-        set_method("msg_tropo_channel",
-                   method = "enable",
-                   action = self.msg_channel_enable_interactive)
-
-        set_method("msg_tropo_channel",
-                   method = "disable",
-                   action = self.msg_channel_disable_interactive)
-
-        set_method("msg_tropo_channel",
-                   method = "poll",
-                   action = self.msg_channel_poll)
-
-        # ---------------------------------------------------------------------
-        # Tropo Scratch pad for outbound messaging
-        #
-        tablename = "msg_tropo_scratch"
-        define_table(tablename,
-                     Field("row_id", "integer"),
-                     Field("message_id", "integer"),
-                     Field("recipient"),
-                     Field("message"),
-                     Field("network"),
-                     meta = False,
-                     )
 
         # ---------------------------------------------------------------------
         # Pass names back to global scope (s3.*)

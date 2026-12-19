@@ -457,69 +457,6 @@ def sms_inbox():
     return crud_controller(module, "sms")
 
 # =============================================================================
-def tropo():
-    """
-        Receive a JSON POST from the Tropo WebAPI
-
-        @see: https://www.tropo.com/docs/webapi/newhowitworks.htm
-    """
-
-    # Stored in modules/tropo.py
-    from tropo import Tropo, Session
-
-    try:
-        s = Session(request.body.read())
-        t = Tropo()
-        # This is their service contacting us, so parse their request
-        try:
-            row_id = s.parameters["row_id"]
-            # This is an Outbound message which we've requested Tropo to send for us
-            table = s3db.msg_tropo_scratch
-            query = (table.row_id == row_id)
-            row = db(query).select().first()
-            # Send the message
-            #t.message(say_obj={"say":{"value":row.message}},to=row.recipient,network=row.network)
-            t.call(to=row.recipient, network=row.network)
-            t.say(row.message)
-            # Update status to sent in Outbox
-            outbox = s3db.msg_outbox
-            db(outbox.id == row.row_id).update(status=2)
-            # @ToDo: Set message log to actioned
-            #log = s3db.msg_log
-            #db(log.id == row.message_id).update(actioned=True)
-            # Clear the Scratchpad
-            db(query).delete()
-            return t.RenderJson()
-        except:
-            # This is an Inbound message
-            try:
-                message = s.initialText
-                # This is an SMS/IM
-                # Place it in the InBox
-                uuid = s.id
-                recipient = s.to["id"]
-                try:
-                    fromaddress = s.fromaddress["id"]
-                except:
-                    # SyntaxError: s.from => invalid syntax (why!?)
-                    fromaddress = ""
-                # @ToDo: Update to new model
-                #s3db.msg_log.insert(uuid=uuid, fromaddress=fromaddress,
-                #                    recipient=recipient, message=message,
-                #                    inbound=True)
-                # Send the message to the parser
-                reply = msg.parse_message(message)
-                t.say([reply])
-                return t.RenderJson()
-            except:
-                # This is a Voice call
-                # - we can't handle these yet
-                raise HTTP(501)
-    except:
-        # GET request or some random POST
-        pass
-
-# =============================================================================
 @auth.requires_membership(1)
 def sms_outbound_gateway():
     """ SMS Outbound Gateway selection for the messaging framework """
@@ -1070,38 +1007,6 @@ def sms_webapi_channel():
         msg_record_modified=T("Web API Channel updated"),
         msg_record_deleted=T("Web API Channel deleted"),
         msg_list_empty=T("No Web API Channels currently registered"))
-
-    return crud_controller()
-
-# -----------------------------------------------------------------------------
-@auth.requires_membership(1)
-def tropo_channel():
-    """
-        RESTful CRUD controller for Tropo channels
-        - appears in the administration menu
-    """
-
-    tablename = "msg_tropo_channel"
-    table = s3db[tablename]
-
-    table.token_messaging.label = T("Tropo Messaging Token")
-    table.token_messaging.comment = DIV(DIV(_class="stickytip",
-                                            _title="%s|%s" % (T("Tropo Messaging Token"),
-                                                              T("The token associated with this application on") + " <a href='https://www.tropo.com/docs/scripting/troposessionapi.htm' target=_blank>Tropo.com</a>")))
-    #table.token_voice.label = T("Tropo Voice Token")
-    #table.token_voice.comment = DIV(DIV(_class="stickytip",_title=T("Tropo Voice Token") + "|" + T("The token associated with this application on") + " <a href='https://www.tropo.com/docs/scripting/troposessionapi.htm' target=_blank>Tropo.com</a>"))
-    # CRUD Strings
-    s3.crud_strings[tablename] = Storage(
-        label_create=T("Create Tropo Channel"),
-        title_display=T("Tropo Channel Details"),
-        title_list=T("Tropo Channels"),
-        title_update=T("Edit Tropo Channel"),
-        label_list_button=T("List Tropo Channels"),
-        label_delete_button=T("Delete Tropo Channel"),
-        msg_record_created=T("Tropo Channel added"),
-        msg_record_modified=T("Tropo Channel updated"),
-        msg_record_deleted=T("Tropo Channel deleted"),
-        msg_list_empty=T("No Tropo Channels currently registered"))
 
     return crud_controller()
 

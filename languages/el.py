@@ -1013,7 +1013,6 @@
 'Traffic Report': 'Αναφορά κυκλοφορίας',
 'Transit Status': 'Κατάσταση Μεταφόρτωσης-Διέλευσης',
 'Tropical Storm': 'Τροπική καταιγίδα',
-'Tropo settings updated': 'Αναθεωρήθηκαν οι ρυθμίσεις Καιρικών Συνθηκών',
 'Truck': 'Φορτηγό',
 'Try checking the URL for errors, maybe it was mistyped.': 'Ελέγξτε την διεύθυνση URL για τυπογραφικά σφάλματα',
 'Try hitting refresh/reload button or trying the URL from the address bar again.': 'Προσπάθηστε να κάνετε ανανέωση (refresh) ή ψάξτε την URL από το παράθυροτης διεύθυνσης ξανά',
