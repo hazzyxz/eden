@@ -1342,8 +1342,8 @@ class S3Permission:
 
             # Add Master Key Auth token if enabled + requested
             if current.deployment_settings.get_auth_masterkey():
-                from .masterkey import S3MasterKey
-                S3MasterKey.challenge(headers)
+                from .masterkey import MasterKey
+                MasterKey.challenge(headers)
 
             raise HTTP(401, body=self.AUTHENTICATION_REQUIRED, **headers)
 

@@ -3899,10 +3899,10 @@ Please go to %(url)s to approve this user."""
             # Already failed during this request cycle, no point trying again
             success = False
         else:
-            from .masterkey import S3MasterKey
-            access_key = S3MasterKey.get_access_key()
+            from .masterkey import MasterKey
+            access_key = MasterKey.get_access_key()
             if access_key is not None:
-                success = S3MasterKey.authenticate(access_key)
+                success = MasterKey.authenticate(access_key)
                 if not success:
                     s3.masterkey_auth_failed = True
 
