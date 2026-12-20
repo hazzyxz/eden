@@ -25,7 +25,7 @@
     OTHER DEALINGS IN THE SOFTWARE.
 """
 
-__all__ = ("S3Audit",
+__all__ = ("Audit", "S3Audit",
            )
 
 import datetime
@@ -37,7 +37,7 @@ from s3dal import Row, Field
 from ..tools import S3DateTime
 
 # =============================================================================
-class S3Audit:
+class Audit:
     """ S3 Audit Trail Writer Class """
 
     def __init__(self,
@@ -344,5 +344,8 @@ class S3Audit:
             oappend("\n".join(diff))
 
         return output
+
+# Deprecated alias, kept so template and custom code still works
+S3Audit = Audit
 
 # END =========================================================================
