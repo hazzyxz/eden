@@ -2768,7 +2768,7 @@ class S3Config(Storage):
             link alert_id in cap module to message_id in message module
             The function can be of form msg_send_postprocess(message_id, **data),
             where message_id is the msg_message_id and
-            **data is the additional arguments to pass to S3Msg.send_by_pe_id
+            **data is the additional arguments to pass to Msg.send_by_pe_id
         """
 
         return self.msg.get("send_postprocess")

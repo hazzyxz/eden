@@ -31,7 +31,7 @@
     OTHER DEALINGS IN THE SOFTWARE.
 """
 
-__all__ = ("S3Msg",
+__all__ = ("Msg", "S3Msg",
            "S3Compose",
            )
 
@@ -62,7 +62,7 @@ PHONECHARS = string.digits
 SENDER = re.compile(r"(.*)\s*\<(.+@.+)\>\s*")
 
 # =============================================================================
-class S3Msg:
+class Msg:
     """ Messaging framework """
 
     def __init__(self,
@@ -1209,7 +1209,7 @@ class S3Msg:
         # Launch the correct Poller
         function_name = "poll_%s" % channel_type
         try:
-            fn = getattr(S3Msg, function_name)
+            fn = getattr(Msg, function_name)
         except:
             error = "Unsupported Channel: %s" % channel_type
             current.log.error(error)
@@ -1581,7 +1581,7 @@ class S3Msg:
             error = "Error: %s" % e.code
             current.log.error(error)
             # Store status in the DB
-            S3Msg.update_channel_status(channel_id,
+            Msg.update_channel_status(channel_id,
                                         status = error,
                                         period = (300, 3600)
                                         )
@@ -1692,7 +1692,7 @@ class S3Msg:
             except URLError:
                 message = sys.exc_info()[1]
                 current.log.debug("Polling Feed %s failed: %s" % (channel.url, message))
-                S3Msg.update_channel_status(channel_id,
+                Msg.update_channel_status(channel_id,
                                             status = "ERROR: %s" % message,
                                             period = (300, 3600),
                                             )
@@ -1700,7 +1700,7 @@ class S3Msg:
         if d.bozo:
             # Something doesn't seem right
             status = "ERROR: %s" % d.bozo_exception
-            S3Msg.update_channel_status(channel_id,
+            Msg.update_channel_status(channel_id,
                                         status = status,
                                         period = (300, 3600),
                                         )
@@ -1877,7 +1877,7 @@ class S3Msg:
             if count_new == count_old:
                 # No new posts?
                 # Back-off in-case the site isn't respecting ETags/Last-Modified
-                S3Msg.update_channel_status(channel_id,
+                Msg.update_channel_status(channel_id,
                                             status = "+1",
                                             period = (300, 3600)
                                             )
@@ -2322,5 +2322,8 @@ class S3Compose(BasicCRUD):
         # @ToDo: Port SMS maxLength from alert_create_script() in controllers/deploy.py
 
         return form
+
+# Deprecated alias, kept so template and custom code still works
+S3Msg = Msg
 
 # END =========================================================================

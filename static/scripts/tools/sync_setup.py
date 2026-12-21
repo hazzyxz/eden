@@ -100,7 +100,7 @@ if site_type == "active":
     if not repository_id:
         raise RuntimeError("Cannot register or update peer repository")
     #else:
-    #    success = s3base.S3Sync().request_registration(repository)
+    #    success = s3base.Sync().request_registration(repository)
     #    if not success:
     #        sys.stderr.write("Could not auto-register repository, please register manually\n")
 

@@ -466,8 +466,8 @@ def audit():
 
     # Ensure table is visible
     settings.security.audit_write = True
-    from core import S3Audit
-    S3Audit().__init__()
+    from core import Audit
+    Audit().__init__()
 
     # Represent the user_id column
     db.s3_audit.user_id.represent = s3db.auth_UserRepresent()

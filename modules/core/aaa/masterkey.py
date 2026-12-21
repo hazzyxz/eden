@@ -25,7 +25,7 @@
     OTHER DEALINGS IN THE SOFTWARE.
 """
 
-__all__ = ("S3MasterKey",
+__all__ = ("MasterKey", "S3MasterKey",
            )
 
 import base64
@@ -40,7 +40,7 @@ from ..tools import s3_str
 DIGEST_ALG = "pbkdf2(1000,64,sha512)"
 
 # =============================================================================
-class S3MasterKey:
+class MasterKey:
     """ Master Key Verification and Authentication """
 
     # -------------------------------------------------------------------------
@@ -307,5 +307,8 @@ class S3MasterKey:
             response.headers["Content-Type"] = "application/json"
 
         return json.dumps(context)
+
+# Deprecated alias, kept so template and custom code still works
+S3MasterKey = MasterKey
 
 # END =========================================================================

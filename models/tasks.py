@@ -185,7 +185,7 @@ if has_module("msg"):
             Process Outbox
             - will normally be done Asynchronously if there is a worker alive
 
-            @param contact_method: one from S3Msg.MSG_CONTACT_OPTS
+            @param contact_method: one from Msg.MSG_CONTACT_OPTS
             @param user_id: calling request's auth.user.id or None
         """
         if user_id:
@@ -383,7 +383,7 @@ if has_module("sync"):
                 (rtable.id == repository_id)
         repository = db(query).select(limitby=(0, 1)).first()
         if repository:
-            sync = s3base.S3Sync()
+            sync = s3base.Sync()
             status = sync.get_status()
             if status.running:
                 message = "Synchronization already active - skipping run"

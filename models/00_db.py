@@ -101,7 +101,7 @@ if not session.s3:
 auth.settings.hmac_key = settings.get_auth_hmac_key()
 auth.define_tables(migrate=migrate, fake_migrate=fake_migrate)
 
-current.audit = audit = s3base.S3Audit(migrate=migrate, fake_migrate=fake_migrate)
+current.audit = audit = s3base.Audit(migrate=migrate, fake_migrate=fake_migrate)
 
 # Calendar
 current.calendar = s3base.S3Calendar()
@@ -134,10 +134,10 @@ FS = s3base.FS
 s3xml = current.xml = s3base.S3XML()
 
 # Messaging
-msg = current.msg = s3base.S3Msg()
+msg = current.msg = s3base.Msg()
 
 # Sync
-sync = current.sync = s3base.S3Sync()
+sync = current.sync = s3base.Sync()
 
 # -----------------------------------------------------------------------------
 def s3_clear_session():

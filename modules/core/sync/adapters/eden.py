@@ -63,7 +63,7 @@ class S3SyncAdapter(S3SyncBaseAdapter):
 
         # Construct the URL
         url = "%s/sync/repository/register.json" % repository.url
-        current.log.debug("S3Sync: register at %s" % url)
+        current.log.debug("Sync: register at %s" % url)
 
         # The registration parameters
         config = repository.config
@@ -207,13 +207,13 @@ class S3SyncAdapter(S3SyncBaseAdapter):
                     # Object exists in the archive but is not readable
                     # for some reason => log it, proceed to regular pull
                     # @todo: should this be logged in the sync log?
-                    current.log.error("S3Sync: %s" % sys.exc_info()[1])
+                    current.log.error("Sync: %s" % sys.exc_info()[1])
                 else:
                     use_archived = True
 
         if response is None:
 
-            debug("S3Sync: pull %s from %s" % (resource_name, repository.url))
+            debug("Sync: pull %s from %s" % (resource_name, repository.url))
 
             # Construct the URL
             url = "%s/sync/sync.xml?resource=%s&repository=%s" % \
@@ -390,7 +390,7 @@ class S3SyncAdapter(S3SyncBaseAdapter):
                   message = message,
                   )
 
-        debug("S3Sync: pull %s: %s" % (result, message))
+        debug("Sync: pull %s: %s" % (result, message))
         return (output, mtime)
 
     # -------------------------------------------------------------------------
@@ -855,7 +855,7 @@ class S3SyncAdapter(S3SyncBaseAdapter):
         repository = self.repository
 
         code = dataset.code
-        error_msg = "S3Sync: cannot update %s dataset from peer" % code
+        error_msg = "Sync: cannot update %s dataset from peer" % code
 
         # Update the data set from remote
         url = "%s/sync/dataset.xml?~.code=%s&mcomponents=None" % \
