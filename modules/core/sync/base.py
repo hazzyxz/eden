@@ -39,12 +39,12 @@ from ..methods import CRUDMethod, BasicCRUD
 from ..tools import s3_parse_datetime, s3_utc, s3_str
 
 # =============================================================================
-class S3Sync(CRUDMethod):
+class Sync(CRUDMethod):
     """ Synchronization Handler """
 
     def __init__(self):
 
-        super(S3Sync, self).__init__()
+        super(Sync, self).__init__()
 
         self.log = S3SyncLog()
         self._config = None
@@ -236,7 +236,7 @@ class S3Sync(CRUDMethod):
                                                  apitype = "eden",
                                                  ))
 
-        current.log.debug("S3Sync PULL from %s (%s)" % (connector.name,
+        current.log.debug("Sync PULL from %s (%s)" % (connector.name,
                                                         connector.apitype))
 
         # Additional export parameters
@@ -340,7 +340,7 @@ class S3Sync(CRUDMethod):
             # can track sync times and log operations properly
             r.error(403, "Registration required")
 
-        current.log.debug("S3Sync PUSH from %s (%s)" % (connector.name,
+        current.log.debug("Sync PUSH from %s (%s)" % (connector.name,
                                                         connector.apitype,
                                                         ))
 
@@ -440,7 +440,7 @@ class S3Sync(CRUDMethod):
                 True if successful, False if there was an error
         """
 
-        current.log.debug("S3Sync: synchronize %s" % repository.url)
+        current.log.debug("Sync: synchronize %s" % repository.url)
 
         log = self.log
         repository_id = repository.id
@@ -512,7 +512,7 @@ class S3Sync(CRUDMethod):
                                               )
             if error:
                 success = False
-                current.log.debug("S3Sync: %s PULL error: %s" %
+                current.log.debug("Sync: %s PULL error: %s" %
                                   (task.resource_name, error))
                 continue
             if mtime is not None:
@@ -524,13 +524,13 @@ class S3Sync(CRUDMethod):
                 error, mtime = connector.push(task)
             if error:
                 success = False
-                current.log.debug("S3Sync: %s PUSH error: %s" %
+                current.log.debug("Sync: %s PUSH error: %s" %
                                   (task.resource_name, error))
                 continue
             if mtime is not None:
                 task.update_record(last_push=mtime+delta)
 
-            current.log.debug("S3Sync.synchronize: %s done" % task.resource_name)
+            current.log.debug("Sync.synchronize: %s done" % task.resource_name)
 
         s3.synchronise_uuids = False
         db(s3db.sync_repository.id == repository_id).update(
@@ -1311,5 +1311,8 @@ class S3SyncDataArchive:
             fileobj.seek(0)
 
         return fileobj
+
+# Deprecated alias, kept so template and custom code still works
+S3Sync = Sync
 
 # End =========================================================================

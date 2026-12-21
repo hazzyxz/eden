@@ -137,7 +137,7 @@ s3xml = current.xml = s3base.S3XML()
 msg = current.msg = s3base.Msg()
 
 # Sync
-sync = current.sync = s3base.S3Sync()
+sync = current.sync = s3base.Sync()
 
 # -----------------------------------------------------------------------------
 def s3_clear_session():
