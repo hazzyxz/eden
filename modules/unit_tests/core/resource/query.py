@@ -14,12 +14,6 @@ from gluon.storage import Storage
 
 from core import *
 
-try:
-    import pyparsing
-except ImportError:
-    PYPARSING = False
-else:
-    PYPARSING = True
 
 from unit_tests import run_suite
 
@@ -2290,11 +2284,9 @@ class URLQueryParserTests(unittest.TestCase):
 
         p = S3URLQueryParser()
 
-        if PYPARSING:
-            self.assertNotEqual(p.parser, None)
-        else:
-            self.assertEqual(p.parser, None,
-                             msg = "Unexpected Parser Instance")
+        self.assertNotEqual(p.parser, None)
+
+        
 
     # -------------------------------------------------------------------------
     def testParser(self):
@@ -2324,11 +2316,8 @@ class URLQueryParserTests(unittest.TestCase):
             log_messages = log_recorder.read()
 
             assertTrue(isinstance(q, dict))
-            if PYPARSING:
-                assertTrue(None in q)
-                assertNotIn("Invalid URL Filter Expression", log_messages)
-            else:
-                assertEqual(q, {})
+            assertTrue(None in q)
+            assertNotIn("Invalid URL Filter Expression", log_messages)
 
             # Test with invalid expression
             # => should succeed, but not return any query
@@ -2339,8 +2328,7 @@ class URLQueryParserTests(unittest.TestCase):
             log_messages = log_recorder.read()
 
             assertEqual(q, {})
-            if PYPARSING:
-                assertIn("Invalid URL Filter Expression", log_messages)
+            assertIn("Invalid URL Filter Expression", log_messages)
 
             # Test with empty expression
             # => should succeed, but not return any query
@@ -2351,8 +2339,7 @@ class URLQueryParserTests(unittest.TestCase):
             log_messages = log_recorder.read()
 
             assertEqual(q, {})
-            if PYPARSING:
-                assertNotIn("Invalid URL Filter Expression", log_messages)
+            assertNotIn("Invalid URL Filter Expression", log_messages)
 
             # Test without expression
             # => should succeed, but not return any query
@@ -2363,8 +2350,7 @@ class URLQueryParserTests(unittest.TestCase):
             log_messages = log_recorder.stop()
 
             assertEqual(q, {})
-            if PYPARSING:
-                assertNotIn("Invalid URL Filter Expression", log_messages)
+            assertNotIn("Invalid URL Filter Expression", log_messages)
 
         finally:
             settings.base.debug = debug
@@ -2629,7 +2615,6 @@ class URLQueryParserTests(unittest.TestCase):
         assertEqual(query, q3)
 
     # -------------------------------------------------------------------------
-    @unittest.skipIf(not PYPARSING, "PyParsing not available")
     def testParsing(self):
         """ Test expression parsing (not comprehensive) """
 

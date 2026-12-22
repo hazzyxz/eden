@@ -30,9 +30,6 @@
 
 __all__ = ("S3Parser",)
 
-#import re
-
-#import pyparsing
 try:
     import nltk
     from nltk.corpus import wordnet as wn

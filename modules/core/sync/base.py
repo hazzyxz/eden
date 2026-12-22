@@ -25,6 +25,13 @@
     OTHER DEALINGS IN THE SOFTWARE.
 """
 
+__all__ = ("Sync", "S3Sync",
+           "S3SyncBaseAdapter",
+           "S3SyncDataArchive",
+           "S3SyncLog",
+           "S3SyncRepository",
+           )
+
 import json
 import sys
 import datetime
