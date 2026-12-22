@@ -167,8 +167,8 @@ This will give a console output similar to this:
 .. code-block:: bash
    :caption: Console output during first run
 
-   WARNING:  S3Msg unresolved dependency: pyserial required for Serial port modem usage
-   WARNING:  S3MSG unresolved dependency: sgmllib3k required for Feed import on Python 3.x
+   WARNING:  Msg unresolved dependency: pyserial required for Serial port modem usage
+   WARNING:  Msg unresolved dependency: sgmllib3k required for Feed import on Python 3.x
 
    *** FIRST RUN - SETTING UP DATABASE ***
 

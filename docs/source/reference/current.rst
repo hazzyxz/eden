@@ -18,7 +18,7 @@ The *current* object holds thread-local global variables. It can be imported int
    current.deployment_settings          S3Config           deployment settings
    :doc:`current.auth <services/auth>`  AuthS3             global authentication/authorisation service
    :doc:`current.gis <services/gis>`    GIS                global GIS service
-   :doc:`current.msg <services/msg>`    S3Msg              global messaging service
+   :doc:`current.msg <services/msg>`    Msg                global messaging service
    :doc:`current.xml <services/xml>`    S3XML              global XML decoder/encoder service
    current.request                      Request            web2py's global request object
    current.response                     Response           web2py's global response object
