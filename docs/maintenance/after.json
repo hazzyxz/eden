@@ -1,0 +1,20 @@
+{
+  "commit": "63fce094da60d56b054f9c487222cfc1dfddfebb",
+  "date": "2026-12-27",
+  "python": "3.12.10",
+  "pyflakes_version": "4.1.0 Python 3.12.10 on Windows",
+  "line_counts": {
+    "modules/s3db/hrm.py": 10814,
+    "modules/s3db/dvr.py": 10665,
+    "modules/s3db/pr.py": 9715,
+    "controllers/default.py": 1294,
+    "modules/gcm.py": 0,
+    "modules/tropo.py": 0,
+    "modules/pyparsing.py": 0
+  },
+  "todo_fixme_lines": 1528,
+  "todo_fixme_files": 209,
+  "s3_classes": 154,
+  "python_files": 810,
+  "pyflakes_warnings": 23891
+}
